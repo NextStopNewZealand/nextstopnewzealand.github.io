@@ -17,7 +17,7 @@ window.SELFDRIVE_FLEET_ITEMS = [
     id: "fleet-green-campervan",
     num: "01",
     type: "campervan",
-    img: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1200&q=85",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/Certified%20Self-Contained%20Campervan.jpg",
     altZh: "紐西蘭綠標認證自給自足露營車停靠自然營地實景",
     altEn: "Certified self-contained campervan parked in New Zealand",
     titleEn: "Certified Self-Contained Campervan",
@@ -31,7 +31,7 @@ window.SELFDRIVE_FLEET_ITEMS = [
     id: "fleet-sleepervan",
     num: "02",
     type: "campervan",
-    img: "https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1200&q=85",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/Certified%20Self-Contained%20.jpg",
     altZh: "紐西蘭輕型露營車行駛於開闊山谷公路實景",
     altEn: "Compact sleepervan touring a New Zealand mountain highway",
     titleEn: "Non-Self-Contained Sleepervan",
@@ -45,7 +45,7 @@ window.SELFDRIVE_FLEET_ITEMS = [
     id: "fleet-awd-suv",
     num: "03",
     type: "car",
-    img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=85",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/AWD-4WD%20SUV%20-%20Glacier%20%26%20Fjord%20Touring.jpg",
     altZh: "紐西蘭冰川與峽灣四輪驅動休旅車自駕公路實景",
     altEn: "AWD SUV touring New Zealand glacier and fiord highways",
     titleEn: "AWD / 4WD SUV — Glacier & Fjord Touring",
@@ -59,7 +59,7 @@ window.SELFDRIVE_FLEET_ITEMS = [
     id: "fleet-winter-chains",
     num: "04",
     type: "car",
-    img: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=85",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/Certified%20Self-Contained%20Campervan3.jpg",
     altZh: "紐西蘭冬季雪山隘口與雪鏈必備公路實景",
     altEn: "New Zealand winter alpine pass requiring snow chains",
     titleEn: "Winter Tyres & Snow Chains Setup",
@@ -73,7 +73,7 @@ window.SELFDRIVE_FLEET_ITEMS = [
 
 window.SELF_DRIVE_INTERLUDES = {
   interlude1: {
-    img: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/South%20Island%20Glaciers%20%26%20Alpine%20Lakes.jpg",
     altZh: "紐西蘭南島 80 號庫克山景觀公路",
     altEn: "State Highway 80 Mount Cook Scenic Road",
     microZh: "sh80 · mount cook road",
@@ -82,7 +82,12 @@ window.SELF_DRIVE_INTERLUDES = {
     captionEn: "Straight along glacial Lake Pukaki toward Aoraki — slowing down is part of the drive."
   },
   interlude2: {
-    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road.jpg",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road1.jpg",
+    imgs: [
+      "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road1.jpg",
+      "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road2.jpg",
+      "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road3.jpg"
+    ],
     altZh: "米爾福德峽灣高山雨林公路",
     altEn: "Milford Road SH94 Alpine Valley",
     microZh: "sh94 · milford road",

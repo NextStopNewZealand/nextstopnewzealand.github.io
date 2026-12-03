@@ -102,7 +102,7 @@ window.HOME_SELF_DRIVE_PILLARS = [
     titleEn: "Alpine Passes & NZTA Alerts",
     descZh: "林迪斯隘口（Lindis Pass）、皇冠山脈（Crown Range）與米佛公路天候變化迅速，冬季須備雪鏈並於每日出發前核對 Waka Kotahi NZTA 即時路況。",
     descEn: "Weather shifts rapidly across Lindis Pass, Crown Range, and Milford Road — carry winter chains and check Waka Kotahi NZTA before departing.",
-    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road.jpg",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road1.jpg",
     altZh: "紐西蘭南阿爾卑斯雪山隘口實景",
     altEn: "Snow-dusted Southern Alps pass in New Zealand"
   },

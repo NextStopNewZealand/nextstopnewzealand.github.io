@@ -546,9 +546,29 @@
     const mount = (elId, data) => {
       const el = document.getElementById(elId);
       if (!el || !data) return;
+      if (Array.isArray(data.imgs) && data.imgs.length === 3) {
+        el.innerHTML = `
+          <figure class="w-full bg-[#FFFFFF]">
+            <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-1.5 bg-[#FFFFFF]">
+              ${data.imgs
+                .map(
+                  (src, idx) => `
+                    <div class="w-full h-[260px] sm:h-[320px] lg:h-[380px] overflow-hidden bg-[#141514] rounded-none">
+                      <img src="${src}" alt="${isZh ? `${data.altZh} 0${idx + 1}` : `${data.altEn} 0${idx + 1}`}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                    </div>`
+                )
+                .join("")}
+            </div>
+            <figcaption class="max-w-6xl mx-auto px-6 sm:px-8 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] text-[#5E6260]">
+              <span class="font-serif-editorial italic text-xs text-[#141514]">${isZh ? data.microZh : data.microEn}</span>
+              <span>${isZh ? data.captionZh : data.captionEn}</span>
+            </figcaption>
+          </figure>`;
+        return;
+      }
       el.innerHTML = `
         <figure class="w-full bg-[#FFFFFF]">
-          <div class="w-full h-[280px] sm:h-[400px] lg:h-[500px] overflow-hidden bg-[#141514]">
+          <div class="w-full h-[300px] sm:h-[420px] lg:h-[520px] overflow-hidden bg-[#141514] rounded-none">
             <img src="${data.img}" alt="${isZh ? data.altZh : data.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
           </div>
           <figcaption class="max-w-6xl mx-auto px-6 sm:px-8 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] text-[#5E6260]">

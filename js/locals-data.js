@@ -133,7 +133,7 @@ window.LOCALS_CORNERS = [
     hotels: [
       {
         nameZh: "馬塔卡納鄉村莊園",
-        nameEn: "Matakana Country Park Lodge", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Locals/Matakana%20Estate%20Lodge%20with%20Indoor%20Pool.jpg",
+        nameEn: "Matakana Country Park Lodge", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Lake%20Okareka%20Cottage.jpg",
         townZh: "馬塔卡納村",
         townEn: "Matakana Village",
         noteZh: "被葡萄園與牧場環繞的靜謐莊園，車程 5 分鐘即達河畔市集，適合偏好安靜鄉間夜晚的雙人旅人。",
@@ -185,7 +185,7 @@ window.LOCALS_CORNERS = [
     hotels: [
       {
         nameZh: "拉納克城堡營地莊園",
-        nameEn: "Larnach Lodge & Stable Stay",
+        nameEn: "Larnach Lodge & Stable Stay", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Bay%20of%20Many%20Coves.jpg",
         townZh: "奧塔哥半島高地",
         townEn: "Otago Peninsula Ridge",
         noteZh: "座落於半島稜線花園之中，黃昏可俯瞰整片奧塔哥海港光影，清晨開車下切沙蠅灣僅需十分鐘。",
@@ -196,7 +196,7 @@ window.LOCALS_CORNERS = [
       },
       {
         nameZh: "半島海灣靜謐旅宿",
-        nameEn: "Fletcher Lodge Dunedin",
+        nameEn: "Fletcher Lodge Dunedin", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Delamore%20Lodge.jpg",
         townZh: "但尼丁港灣",
         townEn: "Dunedin Harbour",
         noteZh: "愛德華時期歷史洋房改建，保有老木作壁爐與安靜書室，呈現南島老城溫潤的居住氣質。",
@@ -300,7 +300,7 @@ window.LOCALS_CORNERS = [
       },
       {
         nameZh: "阿卡羅阿法式歷史旅宿",
-        nameEn: "La Rochelle Motel & Heritage Suites",
+        nameEn: "La Rochelle Motel & Heritage Suites", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Wharekauhau%20Country%20Estate.jpg",
         townZh: "阿卡羅阿靜巷",
         townEn: "Akaroa Village",
         noteZh: "保留法式小鎮木構建築比例，步行可至海港碼頭，同時方便當日往返東部奧凱恩斯灣與勒邦斯灣。",
@@ -311,7 +311,7 @@ window.LOCALS_CORNERS = [
       },
       {
         nameZh: "班克斯半島海港家庭別墅",
-        nameEn: "Akaroa Waterfront Motels & Family Suites",
+        nameEn: "Akaroa Waterfront Motels & Family Suites", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Hapuku%20Lodge%20%26%20Tree%20Houses.jpg",
         townZh: "阿卡羅阿港灣",
         townEn: "Akaroa Waterfront",
         noteZh: "位於平緩海濱旁，雙房家庭套房附全套廚房與洗烘衣機，推開門即可帶孩子沿港灣散步並就近採買生鮮。",
@@ -352,7 +352,7 @@ window.LOCALS_CORNERS = [
       },
       {
         nameZh: "史都華島靜謐海景莊園",
-        nameEn: "Stewart Island Lodge",
+        nameEn: "Stewart Island Lodge", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Woodhouse%20Mountain%20Lodge.jpg",
         townZh: "奧本鎮山坡",
         townEn: "Oban Hillside",
         noteZh: "被原生灌木花園環繞，清晨在陽台吃早餐時就能看見卡卡鸚鵡與圖伊鳥在樹梢活動。",
@@ -363,7 +363,7 @@ window.LOCALS_CORNERS = [
       },
       {
         nameZh: "海灣家庭木屋公寓",
-        nameEn: "Bay Motel Stewart Island",
+        nameEn: "Bay Motel Stewart Island", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Mudbrick%20Vineyard%20Cottages.jpg",
         townZh: "奧本中心",
         townEn: "Central Oban",
         noteZh: "步行 3 分鐘即達渡輪碼頭與超市，獨立家庭套房附完整廚房、洗衣機與寬敞玄關，方便整理雨衣與登山鞋。",
@@ -393,7 +393,7 @@ window.LOCALS_CORNERS = [
     hotels: [
       {
         nameZh: "塔拉威拉湖畔靜謐莊園",
-        nameEn: "Solitaire Lodge Lake Tarawera",
+        nameEn: "Solitaire Lodge Lake Tarawera", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Lake%20Okareka%20Cottage.jpg",
         townZh: "塔拉威拉湖",
         townEn: "Lake Tarawera",
         noteZh: "隱身於火山湖半島尖端，從落地窗望出去即是原生森林與澄澈湖面，是北島最具代表性的靜謐湖畔旅宿之一。",

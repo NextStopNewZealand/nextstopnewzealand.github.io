@@ -82,7 +82,7 @@ window.SELF_DRIVE_INTERLUDES = {
     captionEn: "Straight along glacial Lake Pukaki toward Aoraki — slowing down is part of the drive."
   },
   interlude2: {
-    img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&q=85",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Self-Drive/sh94%20%C2%B7%20milford%20road.jpg",
     altZh: "米爾福德峽灣高山雨林公路",
     altEn: "Milford Road SH94 Alpine Valley",
     microZh: "sh94 · milford road",

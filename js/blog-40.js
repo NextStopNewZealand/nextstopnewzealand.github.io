@@ -400,6 +400,25 @@
                    </div>
                    <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260] text-center">${isZh ? photos[8].captionZh : photos[8].captionEn}</figcaption>
                  </figure>
+                 ${
+                   photos.length > 9
+                     ? `<!-- 10+: Closing 3-Column Magazine Gallery Strip -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                          ${photos
+                            .slice(9)
+                            .map(
+                              (p) => `
+                                <figure>
+                                  <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                                    <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                                  </div>
+                                  <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? p.captionZh : p.captionEn}</figcaption>
+                                </figure>`
+                            )
+                            .join("")}
+                        </div>`
+                     : ""
+                 }
                </div>`
             : photos.length > 5
             ? `<!-- EXTRA EDITORIAL PHOTOS (6+) -->

@@ -174,7 +174,7 @@
     encodeURI("紐西蘭照片/Expeditions/Milford Sound Nature Cruise.jpg"),
     encodeURI("紐西蘭照片/Expeditions/Hooker Valley Track Guided Walk.jpg"),
     encodeURI("紐西蘭照片/Expeditions/Mt John Observatory Stargazing.jpg"),
-    encodeURI("紐西蘭照片/Expeditions/Roy's Peak Sunrise Guided Hike.png"),
+    encodeURI("紐西蘭照片/Expeditions/Roy's Peak Sunrise Guided Hike.jpg"),
     encodeURI("紐西蘭照片/Expeditions/Franz Josef Glacier Heli-Hike.jpg"),
     encodeURI("紐西蘭照片/首頁/Rotorua geothermal valleys.jpg"),
     encodeURI("紐西蘭照片/Expeditions/Redwoods Treewalk Day & Nightlights.jpg")

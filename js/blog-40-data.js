@@ -3515,6 +3515,55 @@ const EXTRA_FAMILY_41_45 = [
         altEn: "Jam Organic Cafe relaxed Takapuna coastal morning",
         captionZh: "05 · Takapuna · Jam Organic Cafe",
         captionEn: "05 · Takapuna · Jam Organic Cafe"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/1Remedy Coffee.jpg"),
+        altZh: "奧克蘭市中心 Remedy Coffee 溫暖窗邊單人座位",
+        altEn: "Remedy Coffee cozy central window seat in Auckland",
+        captionZh: "06 · Auckland CBD · Remedy Coffee",
+        captionEn: "06 · Auckland CBD · Remedy Coffee"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/Espresso Workshop2.jpg"),
+        altZh: "奧克蘭 Espresso Workshop 精準手沖與義式吧台",
+        altEn: "Espresso Workshop precision pour-over and espresso bar",
+        captionZh: "07 · Britomart · Espresso Workshop",
+        captionEn: "07 · Britomart · Espresso Workshop"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/Red Rabbit Coffee Co3.jpg"),
+        altZh: "帕內爾 Red Rabbit Coffee Co 靜謐烘焙庭院",
+        altEn: "Red Rabbit Coffee Co quiet Parnell roastery courtyard",
+        captionZh: "08 · Parnell · Red Rabbit Coffee Co",
+        captionEn: "08 · Parnell · Red Rabbit Coffee Co"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/Bestie Cafe3.jpg"),
+        altZh: "聖凱文拱廊 Bestie Cafe 午後閱讀光影",
+        altEn: "Bestie Cafe afternoon light inside St Kevin's Arcade",
+        captionZh: "09 · K Road · Bestie Cafe",
+        captionEn: "09 · K Road · Bestie Cafe"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/Chuffed3.jpg"),
+        altZh: "高街巷內 Chuffed 靜謐天井與木桌細節",
+        altEn: "Chuffed quiet High Street courtyard details",
+        captionZh: "10 · High Street · Chuffed",
+        captionEn: "10 · High Street · Chuffed"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/Atomic Coffee Roasters32.jpg"),
+        altZh: "金斯蘭 Atomic Coffee Roasters 烘焙空間實景",
+        altEn: "Atomic Coffee Roasters Kingsland roastery interior",
+        captionZh: "11 · Kingsland · Atomic Coffee Roasters",
+        captionEn: "11 · Kingsland · Atomic Coffee Roasters"
+      },
+      {
+        url: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/cafe/Jam Organic Cafe3.jpg"),
+        altZh: "北岸塔卡普納 Jam Organic Cafe 海岸早午餐餐桌",
+        altEn: "Jam Organic Cafe North Shore brunch table",
+        captionZh: "12 · Takapuna · Jam Organic Cafe",
+        captionEn: "12 · Takapuna · Jam Organic Cafe"
       }
     ],
     titleZh: "奧克蘭咖啡館慢讀：在旅居、獨旅與海風之間，找一張屬於自己的桌子",

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>路線旅宿 Seasons, Routes &amp; Stays｜下一站，紐西蘭 NEXT STOP: NEW ZEALAND</title>
+  <meta name="description" content="整合紐西蘭四季氣候與 1–12 月節氣、南北島多日行旅路線與沿線精選旅宿。" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="icon" type="image/png" href="./assets/nz-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/nz-logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NEXT STOP: NEW ZEALAND" />
+  <meta property="og:title" content="路線旅宿 Seasons, Routes &amp; Stays｜下一站，紐西蘭 NEXT STOP: NEW ZEALAND" />
+  <meta property="og:description" content="整合紐西蘭四季氣候與 1–12 月節氣、南北島多日行旅路線與沿線精選旅宿。" />
+  <meta property="og:image" content="./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://himydream.github.io/NewZealand/journeys.html" />
+</head>
+<body class="bg-[#FFFFFF] text-[#141514] antialiased selection:bg-[#141514] selection:text-white">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- FULL-BLEED ZERO-RADIUS HERO -->
+    <section class="relative w-full min-h-[54vh] sm:min-h-[64vh] flex items-center justify-center overflow-hidden bg-[#141514]">
+      <img
+        src="%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/South%20Island%20Glaciers%20%26%20Alpine%20Lakes.jpg"
+        alt="New Zealand alpine valley and scenic route"
+        class="absolute inset-0 w-full h-full object-cover object-center rounded-none"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#141514]/45 via-[#141514]/35 to-[#141514]/65"></div>
+
+      <div class="relative z-10 max-w-3xl mx-auto px-6 py-20 text-center text-white">
+        <p class="font-serif-editorial italic text-sm tracking-[0.14em] text-white/85 mb-4">
+          light, pace &amp; places to stay
+        </p>
+        <h1 class="bilingual-hero-heading text-white">
+          <span class="heading-en">SEASONS, ROUTES &amp; STAYS</span>
+          <span class="heading-zh">四季月曆、行程路線與精選旅宿</span>
+        </h1>
+        <p id="journeys-hero-lead" class="mt-5 text-sm sm:text-base text-white/90 max-w-xl mx-auto leading-relaxed">
+          從月份光影出發，挑一條合拍的南北島多日路線，再把沿途最值得停留的旅宿收進行囊。
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 1: SEASONS & MONTHLY RHYTHMS -->
+    <section id="journeys-seasons" class="py-16 sm:py-22 bg-[#F5F6F5]">
+      <div class="max-w-5xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141514]">
+            <span class="heading-en">SEASONS &amp; MONTHLY RHYTHMS</span>
+            <span class="heading-zh">四季與月份節氣</span>
+          </h2>
+        </div>
+
+        <div id="journeys-season-pills" class="flex flex-wrap items-center justify-center gap-2 mb-5"></div>
+        <div id="journeys-month-pills" class="flex flex-wrap items-center justify-center gap-1.5 mb-8"></div>
+        <div id="journeys-climate-summary"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FOUR SIGNATURE ROUTES -->
+    <section id="journeys-routes" class="py-16 sm:py-24 bg-[#FFFFFF]">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141514]">
+            <span class="heading-en">FOUR SIGNATURE ROUTES</span>
+            <span class="heading-zh">四款主題路線</span>
+          </h2>
+        </div>
+
+        <div id="journeys-route-tabs" class="flex flex-wrap items-center justify-center gap-2 mb-12"></div>
+        <div id="journeys-routes-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SIGNATURE STAYS & SANCTUARIES (Full-Bleed 50/50 Editorial Spreads) -->
+    <section id="journeys-stays" class="pt-16 sm:pt-24 bg-[#FFFFFF]">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141514]">
+            <span class="heading-en">SIGNATURE STAYS &amp; SANCTUARIES</span>
+            <span class="heading-zh">紐西蘭特有旅宿與空間選集</span>
+          </h2>
+        </div>
+      </div>
+
+      <div id="journeys-stays-grid" class="w-full border-b border-[#E2E4E3]"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="text-[#141514] font-semibold border-b-[1.5px] border-[#141514]/80"></footer>
+
+  <script src="./js/alerts-data.js"></script>
+  <script src="./js/shared-header.js"></script>
+  <script src="./js/unified-journeys-data.js"></script>
+  <script src="./js/unified-journeys.js"></script>
+</body>
+</html>

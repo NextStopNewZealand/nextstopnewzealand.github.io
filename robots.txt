@@ -1,0 +1,31 @@
+# NEXT STOP: NEW ZEALAND — Search Engine Indexing & Anti-Scraping Policy
+# Allow standard search engines to index public editorial pages
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Disallow unauthorized AI training & bulk scraping crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://himydream.github.io/NewZealand/sitemap.xml

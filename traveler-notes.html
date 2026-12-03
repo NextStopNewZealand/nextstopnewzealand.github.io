@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>旅人留言紀錄 TRAVELER NOTES｜下一站，紐西蘭 NEXT STOP: NEW ZEALAND</title>
+  <meta name="description" content="來自世界各地旅人的紐西蘭現場筆記與實景照片分享，支援依國家國旗篩選與發布旅途紀錄。" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="icon" type="image/png" href="./assets/nz-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/nz-logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NEXT STOP: NEW ZEALAND" />
+  <meta property="og:title" content="旅人留言紀錄 TRAVELER NOTES｜下一站，紐西蘭 NEXT STOP: NEW ZEALAND" />
+  <meta property="og:description" content="來自世界各地旅人的紐西蘭現場筆記與實景照片分享，支援依國家國旗篩選與發布旅途紀錄。" />
+  <meta property="og:image" content="./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://himydream.github.io/NewZealand/traveler-notes.html" />
+</head>
+<body class="bg-[#FFFFFF] text-[#141514] antialiased selection:bg-[#141514] selection:text-white">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- CLEAN EDITORIAL HEADER -->
+    <section class="pt-16 sm:pt-24 pb-12 sm:pb-16 bg-[#F5F6F5] border-b border-[#E2E4E3]">
+      <div class="max-w-4xl mx-auto px-6 sm:px-8 text-center">
+        <h1 class="bilingual-section-heading text-[#141514]">
+          <span class="heading-en">TRAVELER NOTES</span>
+          <span class="heading-zh">旅人留言紀錄</span>
+        </h1>
+        <p class="mt-5 text-sm sm:text-base text-[#5E6260] max-w-2xl mx-auto leading-relaxed">
+          來自不同國家的紐西蘭現場筆記與實景照片。歡迎選擇您的國家國旗，留下真實的季節觀察與旅途片段。
+        </p>
+      </div>
+    </section>
+
+    <!-- SHARE YOUR NOTE FORM -->
+    <section class="py-14 sm:py-18 bg-[#FFFFFF] border-b border-[#E2E4E3]">
+      <div class="max-w-4xl mx-auto px-6 sm:px-8">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#5E6260] mb-6">
+          SHARE A FIELD NOTE / 留下您的紐西蘭筆記
+        </p>
+        <form id="traveler-note-form" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <input id="note-author" type="text" required placeholder="暱稱（例：Lin H.）" class="px-3.5 py-2.5 rounded-none bg-[#F5F6F5] border border-[#E2E4E3] text-xs sm:text-sm text-[#141514] focus:outline-none focus:border-[#141514]" />
+            <select id="note-country-select" class="px-3.5 py-2.5 rounded-none bg-[#F5F6F5] border border-[#E2E4E3] text-xs sm:text-sm text-[#141514] focus:outline-none focus:border-[#141514]"></select>
+            <input id="note-month" type="text" placeholder="月份／季節（例：4 月・秋季）" class="px-3.5 py-2.5 rounded-none bg-[#F5F6F5] border border-[#E2E4E3] text-xs sm:text-sm text-[#141514] focus:outline-none focus:border-[#141514]" />
+            <input id="note-place" type="text" required placeholder="地點或路線（例：庫克山胡克谷）" class="px-3.5 py-2.5 rounded-none bg-[#F5F6F5] border border-[#E2E4E3] text-xs sm:text-sm text-[#141514] focus:outline-none focus:border-[#141514]" />
+          </div>
+
+          <textarea id="note-body" rows="3" required placeholder="分享這趟行程的天氣實況、路況觀察或最難忘的片段..." class="w-full px-3.5 py-2.5 rounded-none bg-[#F5F6F5] border border-[#E2E4E3] text-xs sm:text-sm text-[#141514] focus:outline-none focus:border-[#141514]"></textarea>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+            <div>
+              <label for="note-photo-file" class="block text-[11px] text-[#5E6260] mb-1">上傳旅途照片（選填，上限 2MB）</label>
+              <input id="note-photo-file" type="file" accept="image/*" class="text-xs text-[#5E6260] file:mr-3 file:py-1.5 file:px-3 file:rounded-none file:border file:border-[#141514] file:bg-white file:text-xs file:text-[#141514] cursor-pointer" />
+            </div>
+            <div>
+              <label for="note-photo-url" class="block text-[11px] text-[#5E6260] mb-1">或貼上照片網址（https://...）</label>
+              <input id="note-photo-url" type="url" placeholder="https://..." class="w-full px-3.5 py-2 rounded-none bg-[#F5F6F5] border border-[#E2E4E3] text-xs text-[#141514] focus:outline-none focus:border-[#141514]" />
+            </div>
+          </div>
+
+          <div id="note-photo-preview-wrap" class="hidden w-48 h-32 overflow-hidden bg-[#F5F6F5]">
+            <img id="note-photo-preview" src="" alt="Preview" class="w-full h-full object-cover rounded-none" />
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <p id="note-form-status" class="text-xs text-[#5E6260]"></p>
+            <button type="submit" class="px-7 py-2.5 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-xs font-medium tracking-[0.16em] uppercase transition-colors cursor-pointer">
+              發布旅途筆記
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- COUNTRY FILTER & NOTES WALL -->
+    <section class="py-14 sm:py-20 bg-[#F5F6F5]">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8">
+        <div id="notes-country-filters" class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mb-8"></div>
+        <p id="notes-wall-count" class="text-xs tracking-[0.12em] text-[#5E6260] mb-8 text-center"></p>
+        <div id="notes-wall-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="bg-[#111211] text-[#F5F6F5]/80"></footer>
+
+  <script src="./js/alerts-data.js"></script>
+  <script src="./js/shared-header.js"></script>
+  <script src="./js/traveler-notes-data.js"></script>
+  <script src="./js/traveler-notes.js"></script>
+</body>
+</html>

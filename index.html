@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>下一站，紐西蘭 | NEXT STOP: NEW ZEALAND</title>
+  <meta name="description" content="發現 Aotearoa 的美麗，在於用心感受每一陣風與山光；以旅誌的溫度記錄路線、自駕、旅宿與行前，陪你走向下一站。" />
+
+  <!-- SEO & GEO Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "下一站，紐西蘭",
+        "alternateName": "NEXT STOP: NEW ZEALAND",
+        "inLanguage": ["zh-Hant", "en"],
+        "description": "發現 Aotearoa 的美麗，在於用心感受每一陣風與山光；以旅誌的溫度記錄路線、自駕、旅宿與行前，陪你走向下一站。"
+      },
+      {
+        "@type": "Organization",
+        "name": "NEXT STOP: NEW ZEALAND",
+        "alternateName": "下一站，紐西蘭",
+        "email": "himydream.studio0220@gmail.com",
+        "description": "發現 Aotearoa 的美麗，在於用心感受每一陣風與山光；以旅誌的溫度記錄路線、自駕、旅宿與行前，陪你走向下一站。"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Cormorant Garamond + Noto Serif TC + Inter + Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="icon" type="image/png" href="./assets/nz-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/nz-logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NEXT STOP: NEW ZEALAND" />
+  <meta property="og:title" content="下一站，紐西蘭 | NEXT STOP: NEW ZEALAND" />
+  <meta property="og:description" content="發現 Aotearoa 的美麗，在於用心感受每一陣風與山光；以旅誌的溫度記錄路線、自駕、旅宿與行前，陪你走向下一站。" />
+  <meta property="og:image" content="./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://himydream.github.io/NewZealand/" />
+</head>
+<body class="bg-[#F5F6F5] text-[#111815] antialiased selection:bg-[#0F2D22]/20 selection:text-[#0F2D22]">
+
+  <!-- =====================================================================
+       HEADER — Boutique Ivory/White Bar, Gold-Bronze Accent & Deep Teal CTA
+       ===================================================================== -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- ===================================================================
+         1. HERO BANNER — Sunlit Boutique Editorial + Overlapping White Bar
+         =================================================================== -->
+    <section class="relative">
+      <div class="relative min-h-[500px] sm:min-h-[580px] flex items-center justify-center overflow-hidden bg-[#E5E7E6]">
+        <img
+          src="%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg"
+          alt="Southern Alps and glacial lake in New Zealand"
+          class="absolute inset-0 w-full h-full object-cover object-center rounded-none"
+        />
+        <!-- Warm sunlit ivory mist overlay so dark serif typography reads like a luxury print magazine -->
+        <div class="absolute inset-0 bg-gradient-to-b from-[#0D1210]/70 via-[#0D1210]/45 to-[#0D1210]/65"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-6 py-16 text-center">
+          <h1 class="bilingual-hero-heading mb-5">
+            <span class="heading-en">SOUTHERN ALPS &amp; GLACIAL ROADS</span>
+            <span class="heading-zh">南半球公路與冰川的真實刻度</span>
+          </h1>
+
+          <p class="text-sm sm:text-base text-white/90 leading-relaxed max-w-2xl mx-auto mb-8" data-i18n="hero.subtitle">
+            從庫克山冰河、米佛峽灣到南島荒野海岸，記錄自由行旅人會遇到的天氣、路況與行程取捨。
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-4">
+            <a href="#routes" class="px-7 py-3 rounded-md bg-[#0F2D22] hover:bg-[#0A1F17] text-white text-xs font-medium tracking-[0.16em] uppercase shadow-sm transition-colors" data-i18n="hero.link1">
+              探索南島路線
+            </a>
+            <a href="#journal" class="px-7 py-3 rounded-md bg-white/85 hover:bg-white text-[#111815] text-xs font-medium tracking-[0.16em] uppercase border border-[#E5E7E6] transition-colors" data-i18n="hero.link2">
+              閱讀深度旅誌
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. SIGNATURE ROUTES — Borderless 3-Second Editorial Grid
+         =================================================================== -->
+    <section id="routes" class="bg-[#FFFFFF] py-16 sm:py-22">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141514]">
+            <span class="heading-en">SIGNATURE ROUTES</span>
+            <span class="heading-zh">核心探險路線</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#5E6260] leading-relaxed mt-3" data-i18n="routes.sub"></p>
+        </div>
+
+        <div id="home-signature-routes" class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-14"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SELF-DRIVE & HIGHWAYS — Borderless Glacier Cool Gray Editorial Strip
+         =================================================================== -->
+    <section id="driving" class="bg-[#F5F6F5] border-y border-[#E2E4E3] py-16 sm:py-22">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141514]">
+            <span class="heading-en">SELF-DRIVE &amp; HIGHWAYS</span>
+            <span class="heading-zh">公路自駕與移動節奏</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#5E6260] leading-relaxed mt-3" data-i18n="driving.sub"></p>
+        </div>
+
+        <div id="home-self-drive-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 items-start"></div>
+
+        <div class="mt-12 text-center">
+          <a id="home-self-drive-cta" href="./self-drive.html" class="editorial-link text-sm font-medium text-[#141514]">
+            閱讀完整公路自駕手冊與即時路況
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3.5 COMPACT FULL-BLEED MOBILE CONNECTIVITY & eSIM BANNER
+         =================================================================== -->
+    <section id="home-esim-banner" class="relative w-full min-h-[190px] sm:min-h-[220px] flex items-center justify-center overflow-hidden bg-[#141514] rounded-none">
+      <img
+        src="%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg"
+        alt="New Zealand alpine highway and mountain pass connectivity"
+        class="absolute inset-0 w-full h-full object-cover object-center rounded-none"
+        loading="lazy"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#141514]/75 via-[#141514]/65 to-[#141514]/80"></div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-6 py-8 sm:py-10 text-center text-white space-y-4">
+        <h2 class="bilingual-hero-heading text-white">
+          <span class="heading-en !text-2xl sm:!text-3xl">MOBILE CONNECTIVITY &amp; eSIM</span>
+          <span class="heading-zh !text-xs sm:!text-sm">紐西蘭行動網路與 eSIM</span>
+        </h2>
+        <div id="home-esim-buttons" class="pt-1 flex flex-wrap items-center justify-center gap-2.5">
+          <a href="https://trip.tpk.lu/5lJiJcRC" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-1.5 rounded-none bg-white hover:bg-[#F5F6F5] text-[#141514] text-xs font-semibold tracking-wider whitespace-nowrap shrink-0 transition-colors">
+            Trip.com eSIM
+          </a>
+          <a href="https://www.klook.com/zh-TW/search/result/?query=New+Zealand+eSIM" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-1.5 rounded-none border border-white/80 text-white hover:bg-white hover:text-[#141514] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">
+            Klook eSIM
+          </a>
+          <a href="https://airalo.tpk.lu/6vcPZlFF" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-1.5 rounded-none border border-white/80 text-white hover:bg-white hover:text-[#141514] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">
+            Airalo
+          </a>
+          <a href="https://saily.tpk.lu/u9oYyzqx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-1.5 rounded-none border border-white/80 text-white hover:bg-white hover:text-[#141514] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">
+            Saily
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. GLACIERS & NATURAL WONDERS — Clean Mineral Cool White Editorial
+         =================================================================== -->
+    <section id="wonders" class="bg-[#EEF1F3] py-16 sm:py-22">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141618]">
+            <span class="heading-en">GLACIERS &amp; NATURAL WONDERS</span>
+            <span class="heading-zh">冰川與紐西蘭必去特色</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#5E6260] leading-relaxed mt-3" data-i18n="wonders.sub"></p>
+        </div>
+
+        <div id="home-wonders-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10"></div>
+
+        <div class="mt-12 text-center text-sm text-[#5E6260] flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+          <span data-i18n="wonders.localsPrompt"></span>
+          <a href="./locals-corners.html" class="editorial-link font-medium text-[#141618]" data-i18n="wonders.localsLink">走進在地角落 Locals' Corners</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. ALPINE & LAKE STAYS — 4 Borderless Landscape Stays + 50 Stays Link
+         =================================================================== -->
+    <section id="stays" class="bg-[#FFFFFF] border-t border-[#E2E4E3] py-16 sm:py-22">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading text-[#141514]">
+            <span class="heading-en">ALPINE &amp; LAKE STAYS</span>
+            <span class="heading-zh">絕美景觀旅宿精選</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#5E6260] leading-relaxed mt-3" data-i18n="stays.sub"></p>
+        </div>
+
+        <div id="home-alpine-stays-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12"></div>
+
+        <div class="mt-12 text-center">
+          <a id="home-alpine-stays-more" href="./hotels-50.html" class="editorial-link text-sm font-medium text-[#141514]">
+            瀏覽全部紐西蘭住宿
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5.5 AURORA AUSTRALIS & SOUTHERN SKIES — Full-Bleed 50/50 Split
+         =================================================================== -->
+    <section id="home-aurora" class="w-full grid grid-cols-1 lg:grid-cols-2 overflow-hidden rounded-none">
+      <!-- Left: Full-bleed Aurora Photo -->
+      <div class="relative min-h-[300px] sm:min-h-[400px] lg:min-h-[480px] w-full overflow-hidden bg-[#0F1B24] rounded-none">
+        <img
+          src="%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/AURORA%20AUSTRALIS%20%26%20SOUTHERN%20SKIES.jpg"
+          alt="紐西蘭南島低光害夜空與南極光觀測實景"
+          class="absolute inset-0 w-full h-full object-cover object-center rounded-none"
+          loading="lazy"
+        />
+      </div>
+      <!-- Right: Aurora-Tinted Dark Sky Editorial Panel -->
+      <div class="relative flex items-center justify-center px-6 sm:px-12 lg:px-16 py-16 sm:py-20 text-white rounded-none bg-gradient-to-br from-[#0E1A22] via-[#132A2E] to-[#24182D]">
+        <div class="max-w-xl w-full text-center space-y-5">
+          <p id="home-aurora-eyebrow" class="text-[11px] font-semibold tracking-[0.26em] uppercase text-[#9EEAD6]">
+            MARCH – SEPTEMBER · DARK SKY WINDOW
+          </p>
+          <h2 class="bilingual-section-heading">
+            <span class="heading-en" style="color: #FFFFFF;">AURORA AUSTRALIS &amp; SOUTHERN SKIES</span>
+            <span class="heading-zh" id="home-aurora-title-zh" style="color: rgba(255, 255, 255, 0.82);">南半球夜空與南極光觀測窗口</span>
+          </h2>
+          <p id="home-aurora-fact" class="text-sm sm:text-[15px] text-white/85 leading-relaxed">
+            紐西蘭南極光（Aurora Australis）以 3 月至 9 月長夜期機率較高，南島蒂卡波湖、庫克山、斯圖爾特島與卡特林斯海岸皆屬低光害觀測帶。實際現場多呈肉眼微弱光暈、相機長曝才顯露層次色彩，能否遇見高度取決於當晚雲量與地磁活動。
+          </p>
+          <div class="pt-5 flex flex-wrap items-center justify-center gap-8">
+            <a
+              id="home-aurora-seasons-link"
+              href="./journeys.html#seasons-calendar"
+              class="pb-1.5 border-b border-white/35 text-white/90 hover:text-[#9EEAD6] hover:border-[#9EEAD6] text-xs sm:text-sm font-medium tracking-[0.12em] whitespace-nowrap inline-flex items-center shrink-0 transition-all duration-300"
+            >
+              查看秋冬夜空與季節月曆
+            </a>
+            <a
+              id="home-aurora-article-link"
+              href="./article.html?slug=aurora-australis-new-zealand-viewing-notes"
+              class="pb-1.5 border-b border-white/35 text-white/90 hover:text-[#9EEAD6] hover:border-[#9EEAD6] text-xs sm:text-sm font-medium tracking-[0.12em] whitespace-nowrap inline-flex items-center shrink-0 transition-all duration-300"
+            >
+              閱讀南極光觀測筆記
+            </a>
+          </div>
+        </div>
+      </div>
+      <script>
+        (function () {
+          function syncHomeAurora(lang) {
+            var isZh = lang !== "en";
+            var tZh = document.getElementById("home-aurora-title-zh");
+            var fact = document.getElementById("home-aurora-fact");
+            var sLink = document.getElementById("home-aurora-seasons-link");
+            var aLink = document.getElementById("home-aurora-article-link");
+            if (tZh) tZh.style.display = isZh ? "" : "none";
+            if (fact) {
+              fact.textContent = isZh
+                ? "紐西蘭南極光（Aurora Australis）以 3 月至 9 月長夜期機率較高，南島蒂卡波湖、庫克山、斯圖爾特島與卡特林斯海岸皆屬低光害觀測帶。實際現場多呈肉眼微弱光暈、相機長曝才顯露層次色彩，能否遇見高度取決於當晚雲量與地磁活動。"
+                : "Aurora Australis is most active across New Zealand's longer nights from March to September in low-light South Island skies such as Lake Tekapo, Aoraki / Mount Cook, Stewart Island, and The Catlins. To the naked eye it often appears as a subtle glow before long-exposure cameras reveal colour—clear skies and geomagnetic activity remain essential.";
+            }
+            if (sLink) sLink.textContent = isZh ? "查看秋冬夜空與季節月曆" : "View Autumn–Winter Sky Calendar";
+            if (aLink) aLink.textContent = isZh ? "閱讀南極光觀測筆記" : "Read Aurora Australis Field Notes";
+          }
+          document.addEventListener("DOMContentLoaded", function () {
+            syncHomeAurora(localStorage.getItem("nsnz_lang") || "zh");
+          });
+          document.addEventListener("nsnz:langchange", function (e) {
+            syncHomeAurora((e.detail && e.detail.lang) || localStorage.getItem("nsnz_lang") || "zh");
+          });
+        })();
+      </script>
+    </section>
+
+    <!-- ===================================================================
+         6. FIELD JOURNAL — Full-Width Alternating Left/Right Editorial Rows
+         =================================================================== -->
+    <section id="journal" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading">
+            <span class="heading-en">FIELD JOURNAL</span>
+            <span class="heading-zh">深度旅誌紀錄</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#5C6661] leading-relaxed mt-3" data-i18n="journal.sub"></p>
+        </div>
+      </div>
+
+      <!-- Full-Width Alternating Left/Right Rows -->
+      <div class="border-y border-[#E5E7E6] bg-white">
+        <!-- Row 1: Image Left | Text Right -->
+        <article class="photo-card group grid grid-cols-1 lg:grid-cols-2 border-b border-[#E5E7E6]">
+          <div class="relative min-h-[300px] sm:min-h-[380px] lg:min-h-[440px] overflow-hidden bg-[#E5E7E6] cursor-pointer" data-journal-open="0">
+            <img data-media="blog1" src="" alt="10-Day South Island Drive Review" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div class="flex items-center p-8 sm:p-12 lg:p-16 xl:p-20">
+            <div class="max-w-lg">
+              <div class="flex items-center gap-3 text-xs mb-3">
+                <span class="font-semibold uppercase tracking-[0.16em] text-[#0F2D22]" data-i18n="journal.items.0.tag"></span>
+                <span class="text-slate-400" data-i18n="journal.items.0.meta"></span>
+              </div>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#111815] leading-snug mb-4 group-hover:text-[#0F2D22] transition-colors cursor-pointer" data-journal-open="0" data-i18n="journal.items.0.title"></h3>
+              <p class="text-sm sm:text-base text-[#5C6661] leading-relaxed mb-7" data-i18n="journal.items.0.excerpt"></p>
+              <button type="button" data-journal-open="0" class="editorial-link text-xs font-semibold uppercase tracking-[0.16em] cursor-pointer" data-i18n="journal.readMore">閱讀全文</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Row 2: Text Left | Image Right -->
+        <article class="photo-card group grid grid-cols-1 lg:grid-cols-2 border-b border-[#E5E7E6]">
+          <div class="order-2 lg:order-1 flex items-center lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-20">
+            <div class="max-w-lg">
+              <div class="flex items-center gap-3 text-xs mb-3">
+                <span class="font-semibold uppercase tracking-[0.16em] text-[#0F2D22]" data-i18n="journal.items.1.tag"></span>
+                <span class="text-slate-400" data-i18n="journal.items.1.meta"></span>
+              </div>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#111815] leading-snug mb-4 group-hover:text-[#0F2D22] transition-colors cursor-pointer" data-journal-open="1" data-i18n="journal.items.1.title"></h3>
+              <p class="text-sm sm:text-base text-[#5C6661] leading-relaxed mb-7" data-i18n="journal.items.1.excerpt"></p>
+              <button type="button" data-journal-open="1" class="editorial-link text-xs font-semibold uppercase tracking-[0.16em] cursor-pointer" data-i18n="journal.readMore">閱讀全文</button>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2 relative min-h-[300px] sm:min-h-[380px] lg:min-h-[440px] overflow-hidden bg-[#E5E7E6] cursor-pointer" data-journal-open="1">
+            <img data-media="blog2" src="" alt="Driving in Fog and Crosswinds" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- Row 3: Image Left | Text Right -->
+        <article class="photo-card group grid grid-cols-1 lg:grid-cols-2">
+          <div class="relative min-h-[300px] sm:min-h-[380px] lg:min-h-[440px] overflow-hidden bg-[#E5E7E6] cursor-pointer" data-journal-open="2">
+            <img data-media="blog3" src="" alt="New Zealand Supermarkets and Road Meals" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div class="flex items-center p-8 sm:p-12 lg:p-16 xl:p-20">
+            <div class="max-w-lg">
+              <div class="flex items-center gap-3 text-xs mb-3">
+                <span class="font-semibold uppercase tracking-[0.16em] text-[#0F2D22]" data-i18n="journal.items.2.tag"></span>
+                <span class="text-slate-400" data-i18n="journal.items.2.meta"></span>
+              </div>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#111815] leading-snug mb-4 group-hover:text-[#0F2D22] transition-colors cursor-pointer" data-journal-open="2" data-i18n="journal.items.2.title"></h3>
+              <p class="text-sm sm:text-base text-[#5C6661] leading-relaxed mb-7" data-i18n="journal.items.2.excerpt"></p>
+              <button type="button" data-journal-open="2" class="editorial-link text-xs font-semibold uppercase tracking-[0.16em] cursor-pointer" data-i18n="journal.readMore">閱讀全文</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. TRAVELER NOTES — Fixed 4 Curated Notes
+         =================================================================== -->
+    <section id="notes" class="bg-white border-t border-[#E5E7E6] py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-header">
+          <h2 class="bilingual-section-heading">
+            <span class="heading-en">TRAVELER NOTES</span>
+            <span class="heading-zh">旅人留言紀錄</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#5C6661] leading-relaxed mt-3" data-i18n="notes.sub"></p>
+        </div>
+
+        <div id="home-traveler-notes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 items-start"></div>
+
+        <div class="mt-12 text-center">
+          <a id="home-traveler-notes-more" href="./traveler-notes.html" class="editorial-link text-sm font-medium text-[#141514]">
+            前往完整旅人留言與照片分享
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. FULL-BLEED 100% EDGE-TO-EDGE LOCALS BANNER
+         =================================================================== -->
+    <section class="relative w-full h-[340px] sm:h-[460px] lg:h-[520px] flex items-center justify-center overflow-hidden bg-[#141514]">
+      <img
+        data-media="footerBg"
+        src="%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Remote%20Stay/INSTANT%20ESIM%20%26%20CONNECTIVITY.jpg"
+        alt="New Zealand coastal horizon"
+        class="absolute inset-0 w-full h-full object-cover object-center rounded-none"
+        loading="lazy"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#141514]/45 via-[#141514]/40 to-[#141514]/65"></div>
+
+      <div class="relative z-10 max-w-3xl mx-auto px-6 text-center text-white space-y-5">
+        <p class="font-serif-editorial italic text-sm tracking-[0.14em] text-white/85">
+          quiet places &amp; slow mornings
+        </p>
+        <h2 class="bilingual-hero-heading text-white">
+          <span class="heading-en !text-3xl sm:!text-5xl">LOCALS' CORNERS</span>
+          <span class="heading-zh">走進當地人日常會去的角落</span>
+        </h2>
+        <div class="pt-3">
+          <a
+            href="./locals-corners.html"
+            class="inline-flex items-center px-8 py-3 rounded-none border border-white/85 text-white hover:bg-white hover:text-[#141514] text-xs font-medium tracking-[0.2em] uppercase transition-colors"
+            data-i18n="nav.locals"
+          >
+            在地角落
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       CLASSIC 4-COLUMN DEEP TEAL FOOTER (#0F2D22)
+       ===================================================================== -->
+  <footer class="bg-[#0D1210] text-white/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <div class="lg:col-span-4 space-y-3">
+          <p class="font-serif-editorial text-lg font-semibold uppercase tracking-[0.18em] text-white">NEXT STOP: NEW ZEALAND</p>
+          <p class="text-xs text-white/70 leading-relaxed" data-i18n="footer.about"></p>
+        </div>
+
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A3B8AE]" data-i18n="footer.linksTitle">站內核心資源</h3>
+          <ul class="space-y-2 text-xs">
+            <li><a href="./index.html" class="hover:text-white transition-colors" data-i18n="nav.home">首頁</a></li>
+            <li><a href="#routes" class="hover:text-white transition-colors" data-i18n="nav.routes">探險路線</a></li>
+            <li><a href="#wonders" class="hover:text-white transition-colors" data-i18n="nav.wonders">自然奇景</a></li>
+            <li><a href="#driving" class="hover:text-white transition-colors" data-i18n="nav.driving">公路自駕</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A3B8AE]">DISCOVER</h3>
+          <ul class="space-y-2 text-xs">
+            <li><a href="./locals-corners.html" class="hover:text-white transition-colors" data-i18n="nav.locals">在地角落</a></li>
+            <li><a href="./remote-stay.html" class="hover:text-white transition-colors" data-i18n="nav.remote">遠端旅居</a></li>
+            <li><a href="#journal" class="hover:text-white transition-colors" data-i18n="nav.journal">深度旅誌</a></li>
+            <li><a href="#notes" class="hover:text-white transition-colors">旅人留言紀錄</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A3B8AE]" data-i18n="footer.socialTitle">編輯部與社群</h3>
+          <ul class="space-y-2 text-xs text-white/70">
+            <li><a href="mailto:himydream.studio0220@gmail.com" class="hover:text-white transition-colors">himydream.studio0220@gmail.com</a></li>
+            <li>Instagram ・ YouTube</li>
+            <li>Aotearoa / New Zealand</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[11px] text-white/60">
+        <p class="shrink-0" data-i18n="footer.copyright"></p>
+        <p class="sm:text-right" data-i18n="footer.updateNote"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Editorial Journal Reader Modal -->
+  <div id="journal-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="journal-modal-title">
+    <div id="journal-modal-backdrop" class="absolute inset-0 bg-[#0D1210]/70 backdrop-blur-sm"></div>
+    <article class="relative z-10 bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl border border-[#E5E7E6]">
+      <div class="aspect-[16/9] w-full overflow-hidden bg-[#E5E7E6]">
+        <img id="journal-modal-img" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-6 sm:p-8">
+        <div class="flex items-center justify-between gap-4 mb-4">
+          <div class="flex items-center gap-3 text-xs">
+            <span id="journal-modal-tag" class="font-semibold uppercase tracking-[0.14em] text-[#0F2D22]"></span>
+            <span id="journal-modal-meta" class="text-slate-400"></span>
+          </div>
+          <button id="journal-modal-close" type="button" class="editorial-link text-xs font-medium cursor-pointer" data-i18n="journal.closeReader">關閉閱讀視窗</button>
+        </div>
+
+        <h3 id="journal-modal-title" class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#111815] leading-snug mb-6"></h3>
+        <div id="journal-modal-body" class="space-y-6"></div>
+      </div>
+    </article>
+  </div>
+
+  <script src="./js/alerts-data.js"></script>
+  <script src="./js/shared-header.js"></script>
+  <script src="./js/traveler-notes-data.js"></script>
+  <script src="./js/home-routes-data.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

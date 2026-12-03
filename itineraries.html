@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>行程規劃 ITINERARIES | NEXT STOP: NEW ZEALAND</title>
+  <meta name="description" content="依親子家庭、情侶雙人與獨旅探索三大情境，切換 5 天、7 天與 10 天紐西蘭單日行程、當日包車入口與對應旅宿推薦。" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="icon" type="image/png" href="./assets/nz-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/nz-logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NEXT STOP: NEW ZEALAND" />
+  <meta property="og:title" content="行程規劃 ITINERARIES | NEXT STOP: NEW ZEALAND" />
+  <meta property="og:description" content="依親子家庭、情侶雙人與獨旅探索三大情境，切換 5 天、7 天與 10 天紐西蘭單日行程、當日包車入口與對應旅宿推薦。" />
+  <meta property="og:image" content="./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://himydream.github.io/NewZealand/itineraries.html" />
+</head>
+<body class="bg-[#F8F9F8] text-[#111815] antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- FULL-BLEED HERO BANNER -->
+    <section class="relative min-h-[420px] sm:min-h-[480px] flex items-center justify-center overflow-hidden bg-[#0F2E26]">
+      <img
+        data-media="routeSouthLoop"
+        src=""
+        alt="New Zealand tailored road trip itineraries"
+        class="absolute inset-0 w-full h-full object-cover object-center"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0F2E26]/70 via-[#0F2E26]/45 to-[#0F2E26]/70"></div>
+      <div class="relative z-10 max-w-4xl mx-auto px-6 py-16 text-center">
+        <h1 class="bilingual-hero-heading mb-4">
+          <span class="heading-en">TAILORED JOURNEYS &amp; PACING</span>
+          <span class="heading-zh">依旅伴與天數設計的紐西蘭路線</span>
+        </h1>
+        <p class="text-sm sm:text-base text-white/90 leading-relaxed max-w-2xl mx-auto">
+          切換旅伴情境與天數，即時檢視左側單日時段行程、當日包車入口與右側對應旅宿推薦。
+        </p>
+      </div>
+    </section>
+
+    <!-- TWO-TIER SWITCHER BAR -->
+    <section class="bg-white border-b border-[#E5E7E6] py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4338] mb-2.5">TRAVELERS / 旅伴分群</p>
+          <div id="group-tabs" class="flex flex-wrap gap-2.5"></div>
+        </div>
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4338] mb-2.5">DURATION / 行程天數</p>
+          <div id="day-tabs" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL-DAYS VERTICAL TIMELINE: Per-Day Left Route / Right Matched Stay -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div id="itinerary-full-list" class="space-y-5"></div>
+    </section>
+  </main>
+
+  <footer class="bg-[#0F2E26] text-white/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-white/70">
+      <p data-i18n="footer.copyright">© 2026 NEXT STOP: NEW ZEALAND. All rights reserved.</p>
+      <p data-i18n="footer.updateNote">資料更新說明：本站路線、步道與公路實況依紐西蘭當地季節與官方公告定期校對更新。</p>
+    </div>
+  </footer>
+
+  <script src="./js/alerts-data.js"></script>
+  <script src="./js/shared-header.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/itineraries-data.js"></script>
+  <script src="./js/itineraries.js"></script>
+</body>
+</html>

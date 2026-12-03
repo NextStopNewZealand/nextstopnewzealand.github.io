@@ -1,0 +1,196 @@
+/* ==========================================================================
+   NEXT STOP: NEW ZEALAND — Crisp Pure White & Deep Forest Emerald Palette
+   (Inspired by Havenly Luxury Editorial Aesthetic)
+   Canvas: Pure White (#FFFFFF) & Cool Soft Gray (#F5F6F5)
+   Primary: Deep Forest Emerald (#0F2D22) & Obsidian Footer (#0D1210)
+   Ink: Charcoal (#111815) & Slate Gray (#5C6661) | Border: (#E5E7E6)
+   ========================================================================== */
+
+:root {
+  --bg-pure: #ffffff;
+  --bg-soft: #f5f6f5;
+  --emerald-deep: #141514;
+  --emerald-hover: #2b2d2b;
+  --obsidian: #111211;
+  --ink-primary: #141514;
+  --ink-secondary: #5e6260;
+  --border-light: #e2e4e3;
+
+  /* Gallery White × Basalt Black × Glacier Cool Gray */
+  --editorial-linen: #f5f6f5;
+  --editorial-white: #ffffff;
+  --editorial-stone: #f5f6f5;
+  --editorial-ink: #141514;
+  --editorial-muted: #5e6260;
+  --editorial-hairline: #e2e4e3;
+  --editorial-accent: #141514;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-pure);
+  color: var(--ink-primary);
+  font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+}
+
+/* ==========================================================================
+   Reusable Bilingual Centered Heading System (High-Craft Luxury Editorial)
+   Ultra-fine Cormorant Garamond (weight 300/400) + airy tracking + hairline
+   ========================================================================== */
+
+.section-header {
+  max-width: 46rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  margin-bottom: 3.25rem;
+}
+
+.bilingual-hero-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bilingual-hero-heading .heading-en {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.25rem, 5.2vw, 4.15rem);
+  font-weight: 300;
+  letter-spacing: 0.16em;
+  line-height: 1.12;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 0 2px 24px rgba(13, 18, 16, 0.25);
+}
+
+.bilingual-hero-heading .heading-en::after {
+  display: none;
+}
+
+.bilingual-hero-heading .heading-zh {
+  display: block;
+  margin-top: 1rem;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(1rem, 1.65vw, 1.25rem);
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.bilingual-section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bilingual-section-heading .heading-en {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.75rem, 3.2vw, 2.65rem);
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  line-height: 1.18;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+}
+
+.bilingual-section-heading .heading-en::after {
+  display: none;
+}
+
+.bilingual-section-heading .heading-zh {
+  display: block;
+  margin-top: 0.75rem;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(0.9375rem, 1.25vw, 1.0625rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  line-height: 1.5;
+  color: var(--emerald-deep);
+}
+
+/* Editorial Underlined Links */
+.editorial-link {
+  color: var(--ink-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--emerald-deep);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.editorial-link:hover {
+  color: var(--emerald-deep);
+  opacity: 0.8;
+}
+
+.editorial-link-light {
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.55);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.editorial-link-light:hover {
+  color: #e5e7e6;
+  text-decoration-color: #ffffff;
+}
+
+/* Smooth FAQ Accordion */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s ease;
+}
+
+.faq-item[data-open="true"] .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-inner {
+  overflow: hidden;
+}
+
+.faq-icon {
+  transition: transform 0.25s ease;
+}
+
+.faq-item[data-open="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Subtle Image Hover */
+.photo-card img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.photo-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Dark Editorial Page Heading Overrides (e.g. pre-trip.html) */
+.dark-editorial-page .bilingual-section-heading .heading-en {
+  color: #f4f1ea;
+}
+
+.dark-editorial-page .bilingual-section-heading .heading-en::after {
+  background-color: rgba(212, 196, 168, 0.5);
+}
+
+.dark-editorial-page .bilingual-section-heading .heading-zh {
+  color: #c9cec9;
+}

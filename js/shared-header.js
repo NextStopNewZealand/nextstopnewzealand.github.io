@@ -38,7 +38,7 @@
 
   window.resolveHotelTripUrl = function (hotelOrUrl) {
     const fallback = (window.NSNZ_PARTNER_LINKS && window.NSNZ_PARTNER_LINKS.hotelTripFallback) || "https://trip.tpk.lu/bOWMb12T";
-    const genericOld = "https://trip.tpk.lu/RTRN16G6";
+    const blockedEsimPattern = /(esim|RTRN16G6|airalo|saily|yesim|keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim)/i;
     let candidate = "";
     if (typeof hotelOrUrl === "string") {
       candidate = hotelOrUrl.trim();
@@ -51,7 +51,7 @@
         ""
       ).trim();
     }
-    if (!candidate || candidate === "#" || candidate === genericOld) {
+    if (!candidate || candidate === "#" || blockedEsimPattern.test(candidate)) {
       return fallback;
     }
     return window.sanitizeHotelUrl(candidate) || fallback;
@@ -304,6 +304,7 @@
       case "booking":
         return links.booking || "https://booking.tpk.lu/lxERA9sG";
       case "trip_hotel":
+        return window.resolveHotelTripUrl(clean);
       case "trip_esim":
       case "trip_car":
       case "trip":

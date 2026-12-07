@@ -547,9 +547,9 @@
     const staysHtml = (art.stays || [])
       .slice(0, 3)
       .map((st) => {
-        const tripHref = window.resolveAffiliateUrl
-          ? window.resolveAffiliateUrl("trip_hotel", st.tripUrl, `${st.nameEn} ${st.regionEn}`)
-          : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(h) : "https://trip.tpk.lu/bOWMb12T");
+        const tripHref = window.resolveHotelTripUrl
+          ? window.resolveHotelTripUrl(st)
+          : "https://trip.tpk.lu/bOWMb12T";
         const bookingHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("booking", st.bookingUrl, `${st.nameEn} ${st.regionEn}`)
           : "https://booking.tpk.lu/lxERA9sG";

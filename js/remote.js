@@ -227,7 +227,7 @@
           const oneLine = (isZh ? h.noteZh : h.noteEn).split(/[。.]/)[0] + (isZh ? "。" : ".");
           const tripHref = window.resolveAffiliateUrl
             ? window.resolveAffiliateUrl("trip_hotel", h.tripUrl || h.tpTripUrl, `${h.nameEn || h.nameZh} ${h.cityEn || ""}`)
-            : "https://trip.tpk.lu/RTRN16G6";
+            : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(s) : "https://trip.tpk.lu/bOWMb12T");
           const bookingHref = window.resolveAffiliateUrl
             ? window.resolveAffiliateUrl("booking", h.bookingUrl || h.tpBookingUrl, `${h.nameEn || h.nameZh} ${h.cityEn || ""}`)
             : "https://booking.tpk.lu/lxERA9sG";

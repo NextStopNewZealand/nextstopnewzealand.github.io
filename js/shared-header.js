@@ -18,8 +18,43 @@
     yesim: "https://yesim.tpk.lu/avP6PK4b",
     // 預留欄位：日後取得紐西蘭專屬 Klook 短連結後填入此處即可全站自動切換
     klookUrl: "https://klook.tpk.lu/UKQVN67Q",
+    // 飯店無個別專屬連結時之 Trip.com 統一備援短連結
+    hotelTripFallback: "https://trip.tpk.lu/bOWMb12T",
     // 預留欄位：Motorhome Republic 申請通過前先以 Expedia 紐西蘭專案短連結過渡
     motorhomeRepublicUrl: "https://expedia.tpk.lu/wUUxd1BI"
+  };
+
+  window.sanitizeHotelUrl = function (rawUrl) {
+    const str = String(rawUrl || "").trim();
+    if (!str || str === "#") return "";
+    try {
+      const u = new URL(str);
+      ["checkin", "checkout", "checkIn", "checkOut"].forEach((k) => u.searchParams.delete(k));
+      return u.toString();
+    } catch (_) {
+      return str.replace(/([?&])(checkin|checkout|checkIn|checkOut)=[^&]*/gi, "$1").replace(/[?&]+$/, "");
+    }
+  };
+
+  window.resolveHotelTripUrl = function (hotelOrUrl) {
+    const fallback = (window.NSNZ_PARTNER_LINKS && window.NSNZ_PARTNER_LINKS.hotelTripFallback) || "https://trip.tpk.lu/bOWMb12T";
+    const genericOld = "https://trip.tpk.lu/RTRN16G6";
+    let candidate = "";
+    if (typeof hotelOrUrl === "string") {
+      candidate = hotelOrUrl.trim();
+    } else if (hotelOrUrl && typeof hotelOrUrl === "object") {
+      candidate = (
+        hotelOrUrl.tripDetailUrl ||
+        hotelOrUrl.customTripUrl ||
+        hotelOrUrl.tripUrl ||
+        hotelOrUrl.tpTripUrl ||
+        ""
+      ).trim();
+    }
+    if (!candidate || candidate === "#" || candidate === genericOld) {
+      return fallback;
+    }
+    return window.sanitizeHotelUrl(candidate) || fallback;
   };
 
   window.NSNZ_FLIGHTS_CONFIG = {

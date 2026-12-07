@@ -203,7 +203,7 @@
   function resolveSpotTripUrl(spot) {
     if (spot.tripUrl && spot.tripUrl.trim()) return spot.tripUrl.trim();
     const q = spot.en || spot.zh;
-    return "https://trip.tpk.lu/RTRN16G6";
+    return window.resolveHotelTripUrl ? window.resolveHotelTripUrl(url) : "https://trip.tpk.lu/bOWMb12T";
   }
 
   function renderRoutes() {
@@ -236,7 +236,7 @@
               ${
                 d.inlineUrlZh || d.gygUrl || d.tripUrl
                   ? `<div class="mt-2.5 flex flex-wrap items-center gap-2">
-                       <a href="${(d.tripUrl && d.tripUrl.trim()) || "https://trip.tpk.lu/RTRN16G6"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">Trip.com</a>
+                       <a href="${(d.tripUrl && d.tripUrl.trim()) || "https://trip.tpk.lu/bOWMb12T"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">Trip.com</a>
                        <a href="${d.gygUrl || d.inlineUrlEn || "https://getyourguide.tpk.lu/6HupJNot"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">GetYourGuide</a>
                      </div>`
                   : ""
@@ -245,7 +245,7 @@
                 <div class="flex flex-wrap items-center gap-2 mb-1">
                   <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260]">${isZh ? "當晚住宿" : "Stay"}</span>
                   <span class="font-semibold text-[#141514]">${d.stay.name}</span>
-                  <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("trip_hotel", d.stay.tripUrl, d.stay.name) : "https://trip.tpk.lu/RTRN16G6"}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Trip.com</a>
+                  <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("trip_hotel", d.stay.tripUrl, d.stay.name) : "https://trip.tpk.lu/bOWMb12T"}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Trip.com</a>
                   <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("booking", d.stay.bookingUrl || d.stay.url, d.stay.name) : "https://booking.tpk.lu/lxERA9sG"}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-white border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Booking.com</a>
                 </div>
                 <p class="text-[#5E6260]">${isZh ? d.stay.noteZh : d.stay.noteEn}</p>
@@ -268,7 +268,7 @@
       .map((st) => {
         const tripHref = window.resolveHotelTripUrl
           ? window.resolveHotelTripUrl(st.tripUrl, st.name, "")
-          : "https://trip.tpk.lu/RTRN16G6";
+          : "https://trip.tpk.lu/bOWMb12T";
         const bookingHref = window.resolveHotelBookingUrl
           ? window.resolveHotelBookingUrl(st.bookingUrl, st.name, "")
           : "https://booking.tpk.lu/lxERA9sG";
@@ -355,7 +355,7 @@
       const bodyOrder = reverse ? "lg:order-1" : "lg:order-2";
       const tripHref = window.resolveHotelTripUrl
         ? window.resolveHotelTripUrl(s.tripUrl || s.tpTripUrl, s.nameEn, s.regionEn || "")
-        : "https://trip.tpk.lu/RTRN16G6";
+        : "https://trip.tpk.lu/bOWMb12T";
       const bookingHref = window.resolveHotelBookingUrl
         ? window.resolveHotelBookingUrl(s.bookingUrl || s.tpBookingUrl, s.nameEn, s.regionEn || "")
         : "https://booking.tpk.lu/lxERA9sG";

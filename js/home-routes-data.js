@@ -177,7 +177,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Peppers%20Bluewater%20Resort%20Tekapo.jpg",
     altZh: "紐西蘭蒂卡波湖畔景觀套房實景",
     altEn: "Lake Tekapo alpine resort room interior",
-    tripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tripUrl: "https://trip.tpk.lu/bOWMb12T",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -192,7 +192,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/The%20Hermitage%20Hotel%20Mount%20Cook.jpg",
     altZh: "紐西蘭庫克山國家公園雪山景觀旅宿",
     altEn: "Aoraki Mount Cook alpine lodge architecture",
-    tripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tripUrl: "https://trip.tpk.lu/bOWMb12T",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -207,7 +207,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/The%20Rees%20Hotel%20Queenstown.jpg",
     altZh: "紐西蘭皇后鎮湖畔現代設計套房",
     altEn: "Queenstown lakefront modern hotel suite",
-    tripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tripUrl: "https://trip.tpk.lu/bOWMb12T",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -222,7 +222,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/Hilton%20Queenstown%20Resort%20%26%20Spa%20.jpg",
     altZh: "紐西蘭瓦納卡湖畔木質景觀旅宿",
     altEn: "Lake Wānaka waterfront lodge surrounded by nature",
-    tripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tripUrl: "https://trip.tpk.lu/bOWMb12T",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   }

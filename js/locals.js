@@ -136,7 +136,7 @@
 
             const tripHref = window.resolveHotelTripUrl
               ? window.resolveHotelTripUrl(h.tripUrl || h.tpTripUrl, h.nameEn || h.nameZh, h.townEn || "")
-              : "https://trip.tpk.lu/RTRN16G6";
+              : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(s) : "https://trip.tpk.lu/bOWMb12T");
             const bookingHref = window.resolveHotelBookingUrl
               ? window.resolveHotelBookingUrl(h.bookingUrl || h.tpBookingUrl, h.nameEn || h.nameZh, h.townEn || "")
               : "https://booking.tpk.lu/lxERA9sG";

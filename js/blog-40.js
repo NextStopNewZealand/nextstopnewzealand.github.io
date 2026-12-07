@@ -549,7 +549,7 @@
       .map((st) => {
         const tripHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("trip_hotel", st.tripUrl, `${st.nameEn} ${st.regionEn}`)
-          : "https://trip.tpk.lu/RTRN16G6";
+          : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(h) : "https://trip.tpk.lu/bOWMb12T");
         const bookingHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("booking", st.bookingUrl, `${st.nameEn} ${st.regionEn}`)
           : "https://booking.tpk.lu/lxERA9sG";
@@ -577,7 +577,7 @@
     const esimPortals =
       (window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals) || [
         { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/RTRN16G6" },
-        { name: "Klook eSIM", fallbackUrl: "https://trip.tpk.lu/RTRN16G6" },
+        { name: "Klook eSIM", fallbackUrl: "https://klook.tpk.lu/UKQVN67Q" },
         { name: "Airalo", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
         { name: "Saily", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" }
       ];
@@ -653,8 +653,8 @@
             art.slug === "flights-compare"
               ? (() => {
                   const isAsia = activeFlightTab === "asia";
-                  const tripAsiaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "asia", currentLang) : "https://trip.tpk.lu/RTRN16G6";
-                  const tripWestUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "western", currentLang) : "https://trip.tpk.lu/RTRN16G6";
+                  const tripAsiaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "asia", currentLang) : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(h) : "https://trip.tpk.lu/bOWMb12T");
+                  const tripWestUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "western", currentLang) : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(h) : "https://trip.tpk.lu/bOWMb12T");
                   const expediaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("expedia", "western", currentLang) : "https://expedia.tpk.lu/wUUxd1BI";
                   return `
                   <section class="pt-12 border-t border-[#141514]/20">

@@ -117,8 +117,8 @@ window.SPORTS_LOGISTICS = {
     descEn: "Arriving rested matters when tee times or race days follow your flight. From Asia, Air New Zealand, Singapore Airlines, and Cathay Pacific lead; from North America and Europe, United, Air Canada, Qantas, and Emirates offer smooth premium-cabin hubs via LAX, SFO, YVR, or Dubai into Auckland and Christchurch.",
     ctaZh: "前往 Trip 航班查詢與預訂",
     ctaEn: "Search Global Flights",
-    urlZh: "https://trip.tpk.lu/RTRN16G6",
-    urlEn: "https://trip.tpk.lu/RTRN16G6"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   gear: {
     eyebrowZh: "02 / OVERSIZED SPORTS BAGGAGE",
@@ -154,8 +154,8 @@ window.SPORTS_LOGISTICS = {
     descEn: "Skip taxi limits—private spacious vans deliver your bike boxes and golf bags straight to your lodge.",
     ctaZh: "預約機場包車直送飯店",
     ctaEn: "Reserve Private Gear Transfer",
-    urlZh: "https://trip.tpk.lu/RTRN16G6",
-    urlEn: "https://trip.tpk.lu/RTRN16G6"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   }
 };
 
@@ -193,7 +193,7 @@ window.SPORTS_HOTELS = [
     recoveryZh: "附設戶外恆溫泳池、日式湯泉區、水療中心與清早開球早餐服務",
     recoveryEn: "Heated outdoor pool, Japanese hot pools, spa, and early tee-time breakfast",
     // Travelpayouts Trip.com 追蹤網址（請替換為實際 deep link 並附帶 subid）
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     // Travelpayouts Booking.com 追蹤網址（請替換為實際 deep link 並附帶 subid）
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -213,7 +213,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "4-minute estate shuttle directly to the Tom Doak clifftop clubhouse",
     recoveryZh: "崖景無邊際恆溫池、深層運動按摩芳療與當地酒莊晚間餐桌",
     recoveryEn: "Clifftop infinity pool, deep-tissue sports massage, and Hawke's Bay estate dining",
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
@@ -232,7 +232,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "Bordering The Kinloch Club fairways, within walking distance of the clubhouse",
     recoveryZh: "房內深浸浴缸、莊園有機餐飲與高蛋白賽前早餐客製",
     recoveryEn: "Deep soaking tubs, estate-to-plate dining, and tailored early golfer breakfasts",
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
@@ -251,7 +251,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "2-minute pedal to both the Otago Central Rail Trail and Lake Dunstan Trail",
     recoveryZh: "附設手工烘焙早午餐、精釀啤酒餐館與自助洗衣烘衣設備",
     recoveryEn: "Artisan bakery breakfasts, craft brewery dining, and rider laundry facilities",
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
@@ -270,7 +270,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "8-minute drive to Whakarewarewa Forest MTB trailheads and rental hubs",
     recoveryZh: "館內設有地熱恆溫泳池、私人溫泉泡池與自助洗衣間",
     recoveryEn: "On-site geothermal heated pool, private spa pools, and guest laundry",
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
@@ -289,7 +289,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "Steps from the lakeside running track and 5 minutes from marathon shuttle hubs",
     recoveryZh: "公寓房附全套廚房與洗烘衣機，另設健身房與賽前早鳥早餐盒",
     recoveryEn: "In-room kitchens and washer-dryers, fitness room, and early race-morning breakfast",
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
@@ -308,7 +308,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "7-minute drive to Lake Taupō transition zones and race start/finish",
     recoveryZh: "戶外天然地熱恆溫泳池、桑拿烤箱、網球場與高碳水賽前餐食",
     recoveryEn: "Geothermal heated outdoor pool, sauna, tennis courts, and pre-race dining",
-    tpTripUrl: "https://trip.tpk.lu/RTRN16G6",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   }
 ];

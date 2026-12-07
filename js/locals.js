@@ -79,7 +79,7 @@
     const camper = window.LOCALS_MOBILITY[1];
 
     const links = window.NSNZ_PARTNER_LINKS || {};
-    const carUrl = (car && (isZh ? car.urlZh : car.urlEn)) || links.trip || "https://trip.tpk.lu/RTRN16G6";
+    const carUrl = (car && (isZh ? car.urlZh : car.urlEn)) || links.trip || "https://trip.tpk.lu/5lJiJcRC";
     const camperUrl = (camper && (isZh ? camper.urlZh : camper.urlEn)) || links.expedia || "https://expedia.tpk.lu/wUUxd1BI";
     const expUrl = (window.LOCALS_MOBILITY[2] && (isZh ? window.LOCALS_MOBILITY[2].urlZh : window.LOCALS_MOBILITY[2].urlEn)) || links.getyourguide || "https://getyourguide.tpk.lu/6HupJNot";
 

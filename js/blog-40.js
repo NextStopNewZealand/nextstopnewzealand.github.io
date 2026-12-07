@@ -282,7 +282,7 @@
     // Auto-enrich unlinked high-intent keywords across all 47 articles (max 1 per keyword per article, never nesting inside existing <a>)
     const PL = window.NSNZ_PARTNER_LINKS || {
       booking: "https://booking.tpk.lu/lxERA9sG",
-      trip: "https://trip.tpk.lu/RTRN16G6",
+      trip: "https://trip.tpk.lu/5lJiJcRC",
       expedia: "https://expedia.tpk.lu/wUUxd1BI",
       getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
       airalo: "https://airalo.tpk.lu/6vcPZlFF",
@@ -576,8 +576,8 @@
     // Module 3: Full-Bleed eSIM Banner + 4 Portals
     const esimPortals =
       (window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals) || [
-        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/RTRN16G6" },
-        { name: "Klook eSIM", fallbackUrl: "https://klook.tpk.lu/UKQVN67Q" },
+        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
+        { name: "Klook eSIM", fallbackUrl: "https://klook.tpk.lu/3Ih3N5Fl" },
         { name: "Airalo", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
         { name: "Saily", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" }
       ];
@@ -628,8 +628,8 @@
               ? (() => {
                   const lCfg = window.BLOG_LOUNGE_CONFIG || {};
                   const loungeHref = isZh
-                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/RTRN16G6"
-                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/RTRN16G6";
+                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/5lJiJcRC"
+                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/5lJiJcRC";
                   return `
                   <section class="bg-[#F5F6F5] border border-[#E2E4E3] p-6 sm:p-8 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                     <div class="space-y-1.5 max-w-xl">

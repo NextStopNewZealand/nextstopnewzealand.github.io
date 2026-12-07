@@ -10,14 +10,15 @@
   // Centralized New Zealand Partner Short Links (Strictly isolated from Iceland)
   window.NSNZ_PARTNER_LINKS = {
     booking: "https://booking.tpk.lu/lxERA9sG",
-    trip: "https://trip.tpk.lu/RTRN16G6",
+    trip: "https://trip.tpk.lu/5lJiJcRC",
     expedia: "https://expedia.tpk.lu/wUUxd1BI",
     getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
     airalo: "https://airalo.tpk.lu/6vcPZlFF",
     saily: "https://saily.tpk.lu/u9oYyzqx",
     yesim: "https://yesim.tpk.lu/avP6PK4b",
     // 預留欄位：日後取得紐西蘭專屬 Klook 短連結後填入此處即可全站自動切換
-    klookUrl: "https://klook.tpk.lu/UKQVN67Q",
+    klookUrl: "https://klook.tpk.lu/3Ih3N5Fl",
+    agoda: "https://agoda.tpk.lu/q5oL9cYJ",
     // 飯店無個別專屬連結時之 Trip.com 統一備援短連結
     hotelTripFallback: "https://trip.tpk.lu/bOWMb12T",
     // 預留欄位：Motorhome Republic 申請通過前先以 Expedia 紐西蘭專案短連結過渡
@@ -125,68 +126,68 @@
   // 集中管理 16 家精選紐西蘭飯店無日期專屬網址對照表（全站自動匹配）
   window.HOTEL_AFFILIATE_MAP = {
     "peppers bluewater resort": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
-      tripDetailUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+      tripDetailUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the hermitage hotel": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "aoraki mount cook alpine lodge": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "mt cook lodge": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "mantra lake tekapo": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "grand suites lake tekapo": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "room with lake and mountain views": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the rees hotel": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "edgewater": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "millbrook resort": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the observatory hotel christchurch": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "distinction te anau": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "scenic hotel franz josef": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "quest on queen": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "sudima lake rotorua": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "hilton lake taupo": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "one o one cabins": {
@@ -210,49 +211,49 @@
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "avalon": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG",
       referenceBookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - christchurch": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG",
       referenceBookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - ohiwa": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "woodhouse mountain lodge": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - coromandel": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - miranda": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks picton": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "cosy palm beach cottage": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "intercontinental auckland": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the carlin boutique hotel": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "bond estate luxury accommodation": {
-      tripUrl: "https://trip.tpk.lu/RTRN16G6",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     }
   };
@@ -291,7 +292,7 @@
     if (customUrl && /^https?:\/\/trip\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
       return customUrl;
     }
-    return links.trip || "https://trip.tpk.lu/RTRN16G6";
+    return links.trip || "https://trip.tpk.lu/5lJiJcRC";
   };
 
   window.resolveAffiliateUrl = function (platform, customUrl) {
@@ -310,10 +311,10 @@
       case "trip":
       case "discovercars":
       case "motorhome":
-        return links.trip || "https://trip.tpk.lu/RTRN16G6";
+        return links.trip || "https://trip.tpk.lu/5lJiJcRC";
       case "klook":
       case "klook_esim":
-        return (links.klookUrl && links.klookUrl.trim()) || links.trip || "https://trip.tpk.lu/RTRN16G6";
+        return (links.klookUrl && links.klookUrl.trim()) || links.trip || "https://trip.tpk.lu/5lJiJcRC";
       case "expedia":
         return links.expedia || "https://expedia.tpk.lu/wUUxd1BI";
       case "gyg":
@@ -328,7 +329,7 @@
       case "yesim":
         return links.yesim || "https://yesim.tpk.lu/avP6PK4b";
       default:
-        return links.trip || "https://trip.tpk.lu/RTRN16G6";
+        return links.trip || "https://trip.tpk.lu/5lJiJcRC";
     }
   };
 
@@ -808,13 +809,13 @@
   }
 
   const BRAND_PARTNERS = [
-    { name: "Trip.com", trackingUrl: "https://trip.tpk.lu/RTRN16G6", fallbackUrl: "https://trip.tpk.lu/RTRN16G6" },
+    { name: "Trip.com", trackingUrl: "https://trip.tpk.lu/5lJiJcRC", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
     { name: "Booking.com", trackingUrl: "https://booking.tpk.lu/lxERA9sG", fallbackUrl: "https://booking.tpk.lu/lxERA9sG" },
     { name: "Expedia", trackingUrl: "https://expedia.tpk.lu/wUUxd1BI", fallbackUrl: "https://expedia.tpk.lu/wUUxd1BI" },
     { name: "GetYourGuide", trackingUrl: "https://getyourguide.tpk.lu/6HupJNot", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
-    { name: "Agoda", trackingUrl: "", fallbackUrl: "https://booking.tpk.lu/lxERA9sG" },
+    { name: "Agoda", trackingUrl: "https://agoda.tpk.lu/q5oL9cYJ", fallbackUrl: "https://agoda.tpk.lu/q5oL9cYJ" },
     { name: "KKday", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
-    { name: "Klook", trackingUrl: "https://klook.tpk.lu/UKQVN67Q", fallbackUrl: "https://klook.tpk.lu/UKQVN67Q" },
+    { name: "Klook", trackingUrl: "https://klook.tpk.lu/3Ih3N5Fl", fallbackUrl: "https://klook.tpk.lu/3Ih3N5Fl" },
     { name: "Viator", trackingUrl: "", fallbackUrl: "https://www.viator.com/New-Zealand/d35-ttd" },
     { name: "Airalo", trackingUrl: "https://airalo.tpk.lu/6vcPZlFF", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
     { name: "Saily", trackingUrl: "https://saily.tpk.lu/u9oYyzqx", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" },

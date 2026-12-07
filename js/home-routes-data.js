@@ -93,8 +93,8 @@ window.HOME_SELF_DRIVE_PILLARS = [
     // 預留合作追蹤網址欄位（未填時自動帶入 New Zealand 租車／露營車備援網址）
     rentalLabelZh: "查詢租車與露營車",
     rentalLabelEn: "Browse Rentals",
-    rentalUrlZh: "https://trip.tpk.lu/RTRN16G6",
-    rentalUrlEn: "https://trip.tpk.lu/RTRN16G6"
+    rentalUrlZh: "https://trip.tpk.lu/5lJiJcRC",
+    rentalUrlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   {
     num: "03",
@@ -238,7 +238,7 @@ window.HOME_ALPINE_STAYS = [
 
   function resolveRouteTripUrl(r) {
     if (r.tripUrl && r.tripUrl.trim()) return r.tripUrl.trim();
-    return "https://trip.tpk.lu/RTRN16G6";
+    return "https://trip.tpk.lu/5lJiJcRC";
   }
 
   function renderHomeRoutes() {
@@ -331,7 +331,7 @@ window.HOME_ALPINE_STAYS = [
           ${
             item.rentalLabelZh
               ? `<div class="mt-3">
-                   <a href="${isZh ? item.rentalUrlZh || "https://trip.tpk.lu/RTRN16G6" : item.rentalUrlEn || "https://trip.tpk.lu/RTRN16G6"}" target="_blank" rel="noopener noreferrer" class="editorial-link text-xs font-medium tracking-wider text-[#141514]">
+                   <a href="${isZh ? item.rentalUrlZh || "https://trip.tpk.lu/5lJiJcRC" : item.rentalUrlEn || "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" class="editorial-link text-xs font-medium tracking-wider text-[#141514]">
                      ${isZh ? item.rentalLabelZh : item.rentalLabelEn}
                    </a>
                  </div>`
@@ -420,7 +420,7 @@ window.HOME_ALPINE_STAYS = [
     grid.innerHTML = window.HOME_ALPINE_STAYS.map((s) => {
       const tripHref = window.resolveHotelTripUrl
         ? window.resolveHotelTripUrl(s.tripUrl, s.nameEn, s.regionEn || "")
-        : "https://trip.tpk.lu/RTRN16G6";
+        : "https://trip.tpk.lu/5lJiJcRC";
       const bookingHref = window.resolveHotelBookingUrl
         ? window.resolveHotelBookingUrl(s.bookingUrl, s.nameEn, s.regionEn || "")
         : "https://booking.tpk.lu/lxERA9sG";

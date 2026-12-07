@@ -132,7 +132,7 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "Ensure your passport remains valid at least 3 months beyond your planned departure from New Zealand.",
     ctaZh: "線上護照換發與代辦查詢",
     ctaEn: "Check Passport Renewal Services",
-    urlZh: "https://trip.tpk.lu/RTRN16G6",
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
     urlEn: "https://www.boca.gov.tw/mp-2.html"
   },
   {
@@ -145,8 +145,8 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "Compare open-jaw routes into Auckland, Christchurch, or Queenstown across long-haul carriers.",
     ctaZh: "Trip.com 查詢紐西蘭機票",
     ctaEn: "Search New Zealand Flights on Trip.com",
-    urlZh: "https://trip.tpk.lu/RTRN16G6",
-    urlEn: "https://trip.tpk.lu/RTRN16G6"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   {
     num: "03",
@@ -184,8 +184,8 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "After an overnight flight, consider a private airport transfer on Day 1 and pick up your rental vehicle fresh the next morning.",
     ctaZh: "預約機場接送與租車方案",
     ctaEn: "Book Airport Transfer & Car Hire",
-    urlZh: "https://trip.tpk.lu/RTRN16G6",
-    urlEn: "https://trip.tpk.lu/RTRN16G6"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   {
     num: "06",

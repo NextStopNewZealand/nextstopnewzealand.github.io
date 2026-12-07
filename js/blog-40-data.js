@@ -2579,35 +2579,47 @@ const FEATURED_11_15_MAP = {
     geoFactEn: "Central Otago excels in alpine Pinot Noir, Marlborough in crisp Sauvignon Blanc, and Hawke's Bay in orchards and Art Deco charm—always arrange safe, car-free transport when tasting.",
     sections: [
       {
-        headingZh: "不趕場、不酒駕的酒莊移動方式",
-        headingEn: "Unhurried Cellar Doors Without Driving Stress",
-        bodyZh: "逛酒莊最怕「趕場式試飲」與「開車與品飲衝突」。如果同行者都想小酌，預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">酒莊導覽與區域美食行程</a> 或選擇步行／接駁可達的據點，比自己開車還要安心許多；就算不喝酒，酒莊的葡萄園景致、庭園與餐桌料理也很值得坐下來慢慢吃頓午飯。",
-        bodyEn: "Rushing five tastings with a designated driver misses the point. Book a <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">guided winery and culinary tour</a> so everyone can relax over vineyard lunches."
+        headingZh: "霍克斯灣三大亮點：酒莊產區、果園農產與 Art Deco 街區",
+        headingEn: "Hawke's Bay's Three Pillars: Wineries, Orchards & Art Deco Streets",
+        bodyZh: "· <strong>酒莊與產區氛圍</strong>：霍克斯灣日照充足、氣候溫暖，涵蓋納皮爾（Napier）、黑斯廷斯（Hastings）、哈夫洛克諾斯（Havelock North）與 Te Awanga 海岸一帶。許多酒莊結合葡萄園庭園與餐廳，品酒務必事前安排包車、酒莊導覽接駁或單車路線，嚴守酒後不駕車。<br>· <strong>果園、農產與週末市集</strong>：盛產蘋果、梨子、核果與蜂蜜，週末農夫市集適合採買當季水果與酸種麵包野餐；實際造訪果園時留意開放季節與採摘規範。<br>· <strong>1931 Art Deco 建築街區</strong>：納皮爾市中心保存密集的裝飾藝術（Art Deco）幾何立面與色彩，漫步市區並接續 Marine Parade 海濱步道，就能感受海濱小城的歷史溫度。可提前瀏覽 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 北島與霍克斯灣體驗</a> 與 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 行程票券</a>。",
+        bodyEn: "· <strong>Wineries</strong>: Sunlit estates across Napier, Hastings, Havelock North, and Te Awanga pair cellar doors with garden dining—always arrange shuttles or guided tours.<br>· <strong>Orchards & markets</strong>: Weekend farmers' markets showcase apples, stone fruit, honey, and sourdough.<br>· <strong>Art Deco Napier</strong>: Stroll 1931 geometric facades and Marine Parade, pairing with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide Hawke's Bay tours</a> and <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com tickets</a>."
       },
       {
-        headingZh: "旺季預約、產區旅宿與隨身網路",
-        headingEn: "Seasonal Bookings, Vineyard Stays & eSIM",
-        bodyZh: "不同產區的開放月份與試飲預約規定不同，旺季或假日建議提前確認是否需要預約，並留意當地飲酒與道路安全規範。留宿酒鄉可挑選 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 產區與城鎮旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 精選莊園</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM。",
-        bodyEn: "Reserve cellar-door lunches ahead during peak months, stay overnight via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready."
+        headingZh: "霍克斯灣一日遊怎麼走？建築、酒莊與高處觀景動線",
+        headingEn: "One-Day Hawke's Bay Flow: Napier, Vineyards & Te Mata Peak",
+        bodyZh: "· <strong>上午｜Art Deco 街區散步與早咖啡</strong>：從納皮爾市中心出發，看建築立面配一杯 Flat White，順便確認當日酒莊與步道開放狀況。<br>· <strong>中午｜酒莊午餐或產區餐桌</strong>：往黑斯廷斯、哈夫洛克諾斯或海岸酒莊區移動，透過接駁或指定不開車駕駛悠閒享用庭園午餐。<br>· <strong>下午｜果園市集、Te Mata Peak 與海濱吹風</strong>：依季節逛農產市集或登高 Te Mata Peak 俯瞰平原與海岸，傍晚前回到 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 納皮爾與霍克斯灣旅宿</a> 休息。",
+        bodyEn: "· <strong>Morning</strong>: Coffee and Art Deco architecture walk in central Napier.<br>· <strong>Midday</strong>: Sober-transport vineyard lunch around Hastings or Havelock North.<br>· <strong>Afternoon</strong>: Seasonal orchard stops, Te Mata Peak views, and Marine Parade breezes before returning to <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com stays</a>."
+      },
+      {
+        headingZh: "親子路線與在地餐桌：海濱放電、寬敞草地酒莊與港灣晚餐",
+        headingEn: "Family Pacing & Local Dining: Marine Parade, Estates & Ahuriri",
+        bodyZh: "· <strong>帶孩子怎麼玩</strong>：納皮爾 Marine Parade 海濱步道平坦開闊，可搭配當地水族館、溫水泳池、公園野餐或特定季節的海岸生態導覽；挑有寬敞草地與戶外座位的親子友善酒莊，大人用餐時孩子也能自在活動。<br>· <strong>在地餐桌方向</strong>：酒莊餐桌可留意 Mission Estate Winery、Church Road Winery、Clearview Estate Winery 或 Black Barn（週末建議提前預約）；傍晚則推薦到納皮爾 Ahuriri 港灣周邊或哈夫洛克諾斯鎮中心吃晚餐。途中備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 隨時確認酒莊與餐廳訂位。",
+        bodyEn: "· <strong>Families</strong>: Pair flat Marine Parade walks, the aquarium, and park picnics with lawn-equipped wineries so kids have room to play.<br>· <strong>Dining</strong>: Book estate tables at Mission Estate, Church Road, Clearview, or Black Barn ahead, and enjoy evening meals around Ahuriri harbour or Havelock North—backed by <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs."
       }
     ],
     faqs: [
       {
-        qZh: "紐西蘭酒莊通常需要提前預約嗎？",
-        qEn: "Do New Zealand wineries require advance reservations?",
-        aZh: "部分熱門酒莊或餐酒搭配時段建議提前預約，一般試飲吧台則依各酒莊當日營運與座位狀況而定。",
-        aEn: "Popular estate restaurants and seated tastings are best booked ahead, while casual tasting bars vary by season and walk-in space."
+        qZh: "霍克斯灣一天可以同時逛 Art Deco 街區與酒莊嗎？",
+        qEn: "Can I visit both Napier's Art Deco district and Hawke's Bay wineries in one day?",
+        aZh: "可以，納皮爾市中心、酒莊產區與周邊小鎮距離相對集中，只要把移動路線串順、提前預約熱門餐廳並安排好不酒駕的交通方式，一天就能兼顧建築散步與餐酒節奏。",
+        aEn: "Yes—Napier, nearby estates, and Havelock North sit close together; book lunch ahead and arrange sober transport to enjoy both comfortably in a day."
+      },
+      {
+        qZh: "帶小孩去霍克斯灣會不會覺得都在逛酒莊？",
+        qEn: "Is Hawke's Bay enjoyable for families with kids?",
+        aZh: "不會，只要把酒莊午餐搭配海濱步道、公園草地、水族館或自然景觀等親子友善點位，就能兼顧大人想吃的美食與孩子需要的活動空間。",
+        aEn: "Very much so—pairing lawn-friendly winery lunches with Marine Parade, parks, the aquarium, and coastal sights keeps everyone happy."
       }
     ],
     dining: [
-      { nameEn: "Amisfield Bistro", nameZh: "中奧塔哥酒莊餐酒館", area: "Queenstown / Lake Hayes", img: B_IMGS.dining, noteZh: "結合葡萄園景致與季節餐桌料理的代表酒莊餐館。", noteEn: "Signature Central Otago vineyard bistro for slow seasonal lunches." },
-      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.locals, noteZh: "中奧塔哥產區移動途中喝咖啡與吃點心的順路站。", noteEn: "Handy Cromwell coffee and pastry stop between vineyards." },
-      { nameEn: "Local Artisan Bakery & Cafe", nameZh: "產區小鎮在地烘焙與咖啡據點", area: "Central Otago", img: B_IMGS.routes, noteZh: "早晨出發逛酒莊前補充麵包與咖啡的輕鬆選擇。", noteEn: "Easy morning sourdough and espresso stop in wine country." }
+      { nameEn: "Mission Estate Winery", nameZh: "霍克斯灣歷史酒莊餐飲", area: "Napier / Hawke's Bay", img: B_IMGS.dining, noteZh: "結合歷史建築、葡萄園景觀與餐酒體驗的經典據點。", noteEn: "Historic Napier estate pairing heritage architecture with vineyard dining." },
+      { nameEn: "Ahuriri Waterfront Dining", nameZh: "納皮爾海港區海濱咖啡與餐館", area: "Ahuriri, Napier", img: B_IMGS.locals, noteZh: "適合午後散步吹海風、喝杯咖啡或安排晚餐的順路區段。", noteEn: "Relaxed waterfront cafes and bistros along Napier's harbour." },
+      { nameEn: "Havelock North & Hastings Bakeries", nameZh: "哈夫洛克諾斯／黑斯廷斯街區烘焙", area: "Havelock North / Hastings", img: B_IMGS.routes, noteZh: "串聯產區與山坡景觀時喝咖啡、吃輕食的好去處。", noteEn: "Village bakeries and coffee stops between wineries and Te Mata Peak." }
     ],
     stays: [
-      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
-      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
-      { nameEn: "Edgewater Lake Wānaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
+      { nameEn: "Napier & Hawke's Bay Selected Stays", nameZh: "納皮爾／霍克斯灣精選旅宿", regionZh: "霍克斯灣", regionEn: "Hawke's Bay" },
+      { nameEn: "Pullman Rotorua", nameZh: "羅托魯瓦鉑爾曼飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" },
+      { nameEn: "Sofitel Wellington", nameZh: "威靈頓索菲特飯店", regionZh: "威靈頓", regionEn: "Wellington" }
     ]
   }
 };

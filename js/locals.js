@@ -134,9 +134,8 @@
             const stayImg = h.img || STAY_PHOTO_POOL[(idx * 3 + hIdx) % STAY_PHOTO_POOL.length];
             const oneLine = (isZh ? h.noteZh : h.noteEn).split(/[。.]/)[0] + (isZh ? "。" : ".");
 
-            const tripHref = window.resolveHotelTripUrl
-              ? window.resolveHotelTripUrl(h.tripUrl || h.tpTripUrl, h.nameEn || h.nameZh, h.townEn || "")
-              : (window.resolveHotelTripUrl ? window.resolveHotelTripUrl(s) : "https://trip.tpk.lu/bOWMb12T");
+            const hotelKw = `${h.nameEn || h.nameZh}${h.townEn ? " " + h.townEn : ""} New Zealand`;
+            const tripHref = `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(hotelKw)}&allianceid=1094387&SID=2209817&trip_sub1=locals_stay`;
             const bookingHref = window.resolveHotelBookingUrl
               ? window.resolveHotelBookingUrl(h.bookingUrl || h.tpBookingUrl, h.nameEn || h.nameZh, h.townEn || "")
               : "https://booking.tpk.lu/lxERA9sG";

@@ -267,32 +267,60 @@
     return null;
   };
 
-  window.resolveHotelBookingUrl = function (hotelOrUrl) {
+  const NZ_BOOKING_AID = "818288";
+  const NZ_BOOKING_LABEL =
+    "affnetcj-11916287_pub-5108952_site-101922000_pname-Go+Travel+Un+Limited_clkid-c133a92446c140039b684f5df-801416_cjevent-af62d526f21311f1824402d70a82b839";
+  const NZ_TRIP_ALLIANCE = "1094387";
+  const NZ_TRIP_SID = "2209817";
+
+  window.resolveHotelBookingUrl = function (hotelOrUrl, nameEnArg, regionEnArg) {
     const links = window.NSNZ_PARTNER_LINKS || {};
     let customUrl = "";
+    let name = nameEnArg || "";
+    let region = regionEnArg || "";
     if (hotelOrUrl && typeof hotelOrUrl === "object") {
       customUrl = hotelOrUrl.bookingUrl || hotelOrUrl.tpBookingUrl || hotelOrUrl.customBookingUrl || "";
+      name = name || hotelOrUrl.nameEn || hotelOrUrl.nameZh || "";
+      region = region || hotelOrUrl.regionEn || hotelOrUrl.townEn || "";
     } else {
       customUrl = String(hotelOrUrl || "").trim();
     }
     if (customUrl && /^https?:\/\/booking\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
       return customUrl;
     }
+    if (name) {
+      const ss = encodeURIComponent(`${name}${region ? ", " + region : ""}, New Zealand`);
+      const isEn = typeof document !== "undefined" && document.documentElement && document.documentElement.lang === "en";
+      const bkLang = isEn ? "en-us" : "zh-tw";
+      return `https://www.booking.com/searchresults.${bkLang}.html?ss=${ss}&aid=${NZ_BOOKING_AID}&label=${NZ_BOOKING_LABEL}&lang=${bkLang}&sb=1&src_elem=sb&src=index&group_adults=2&no_rooms=1&group_children=0`;
+    }
     return links.booking || "https://booking.tpk.lu/lxERA9sG";
   };
 
-  window.resolveHotelTripUrl = function (hotelOrUrl) {
+  window.resolveHotelTripUrl = function (hotelOrUrl, nameEnArg, regionEnArg) {
     const links = window.NSNZ_PARTNER_LINKS || {};
     let customUrl = "";
+    let name = nameEnArg || "";
+    let region = regionEnArg || "";
     if (hotelOrUrl && typeof hotelOrUrl === "object") {
       customUrl = hotelOrUrl.tripUrl || hotelOrUrl.tpTripUrl || hotelOrUrl.customTripUrl || "";
+      name = name || hotelOrUrl.nameEn || hotelOrUrl.nameZh || "";
+      region = region || hotelOrUrl.regionEn || hotelOrUrl.townEn || "";
     } else {
       customUrl = String(hotelOrUrl || "").trim();
     }
-    if (customUrl && /^https?:\/\/trip\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
+    if (
+      customUrl &&
+      /^https?:\/\/trip\.tpk\.lu\//i.test(customUrl) &&
+      !/iceland|RTRN16G6|esim/i.test(customUrl)
+    ) {
       return customUrl;
     }
-    return links.trip || "https://trip.tpk.lu/5lJiJcRC";
+    if (name) {
+      const kw = encodeURIComponent(`${name}${region ? " " + region : ""} New Zealand`);
+      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${kw}&allianceid=${NZ_TRIP_ALLIANCE}&SID=${NZ_TRIP_SID}&trip_sub1=nsnz_stay`;
+    }
+    return links.hotelTripFallback || "https://trip.tpk.lu/bOWMb12T";
   };
 
   window.resolveAffiliateUrl = function (platform, customUrl) {

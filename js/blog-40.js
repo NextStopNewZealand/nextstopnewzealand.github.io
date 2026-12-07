@@ -350,13 +350,11 @@
             <img src="${photos[0].url}" alt="${isZh ? photos[0].altZh : photos[0].altEn}" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center rounded-none" />
             ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-${art.slug}`, titleZh: art.titleZh, titleEn: art.titleEn, categoryZh: catLabel, categoryEn: getCatLabel(art.cat, false), pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
           </div>
-          <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">
-            ${isZh ? photos[0].captionZh : photos[0].captionEn}${
-              photos[0].creditUrl
-                ? ` · <a href="${photos[0].creditUrl}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0">${isZh ? "查看原始出處" : "Source"}</a>`
-                : ""
-            }
-          </figcaption>
+          ${
+            photos[0].creditUrl
+              ? `<figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]"><a href="${photos[0].creditUrl}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0">${isZh ? "查看原始出處" : "Source"}</a></figcaption>`
+              : ""
+          }
         </figure>
       </div>
 
@@ -381,7 +379,6 @@
             <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[1].url}" alt="${isZh ? photos[1].altZh : photos[1].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
-            <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[1].captionZh : photos[1].captionEn}</figcaption>
           </figure>
           <section class="lg:col-span-5 lg:pt-16 space-y-4">
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s2.headingZh : s2.headingEn}</h2>
@@ -395,7 +392,6 @@
             <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[2].url}" alt="${isZh ? photos[2].altZh : photos[2].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
-            <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[2].captionZh : photos[2].captionEn}</figcaption>
           </figure>
           <div class="max-w-2xl mx-auto space-y-6">
             <blockquote class="font-serif-editorial italic text-xl sm:text-2xl text-[#141514] leading-relaxed border-y border-[#E2E4E3] py-6 text-center">
@@ -418,7 +414,6 @@
             <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
-            <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[3].captionZh : photos[3].captionEn}</figcaption>
           </figure>
         </div>
 
@@ -427,7 +422,6 @@
           <div class="aspect-[16/10] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
             <img src="${photos[4].url}" alt="${isZh ? photos[4].altZh : photos[4].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
           </div>
-          <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[4].captionZh : photos[4].captionEn}</figcaption>
         </figure>
 
         ${
@@ -440,13 +434,11 @@
                      <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                        <img src="${photos[5].url}" alt="${isZh ? photos[5].altZh : photos[5].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                      </div>
-                     <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[5].captionZh : photos[5].captionEn}</figcaption>
                    </figure>
                    <figure class="lg:col-span-5">
                      <div class="aspect-[4/5] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                        <img src="${photos[6].url}" alt="${isZh ? photos[6].altZh : photos[6].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                      </div>
-                     <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[6].captionZh : photos[6].captionEn}</figcaption>
                    </figure>
                  </div>
                  <!-- 8: Full-Width Panoramic Cinema Spread -->
@@ -454,28 +446,25 @@
                    <div class="aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                      <img src="${photos[7].url}" alt="${isZh ? photos[7].altZh : photos[7].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                    </div>
-                   <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[7].captionZh : photos[7].captionEn}</figcaption>
                  </figure>
-                 <!-- 9: Centered Gallery Print Finale -->
-                 <figure class="max-w-4xl mx-auto">
+                 <!-- 9: Full-Width Editorial Spread -->
+                 <figure class="w-full">
                    <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                      <img src="${photos[8].url}" alt="${isZh ? photos[8].altZh : photos[8].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                    </div>
-                   <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260] text-center">${isZh ? photos[8].captionZh : photos[8].captionEn}</figcaption>
                  </figure>
                  ${
                    photos.length > 9
-                     ? `<!-- 10+: Closing 3-Column Magazine Gallery Strip -->
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                     ? `<!-- 10+: Large Full-Width Editorial Plates (No Captions) -->
+                        <div class="space-y-12 sm:space-y-16">
                           ${photos
                             .slice(9)
                             .map(
                               (p) => `
-                                <figure>
-                                  <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                                <figure class="w-full">
+                                  <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                                     <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                                   </div>
-                                  <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? p.captionZh : p.captionEn}</figcaption>
                                 </figure>`
                             )
                             .join("")}
@@ -484,17 +473,16 @@
                  }
                </div>`
             : photos.length > 5
-            ? `<!-- EXTRA EDITORIAL PHOTOS (6+) -->
-               <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            ? `<!-- EXTRA EDITORIAL PHOTOS (6+, Large Full-Width Plates, No Captions) -->
+               <div class="space-y-12 sm:space-y-16">
                  ${photos
                    .slice(5)
                    .map(
                      (p) => `
-                       <figure>
-                         <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                       <figure class="w-full">
+                         <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                            <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                          </div>
-                         <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? p.captionZh : p.captionEn}</figcaption>
                        </figure>`
                    )
                    .join("")}

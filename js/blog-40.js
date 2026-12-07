@@ -355,11 +355,22 @@
       { key: "car", re: /\b(rental car|car hire)\b/i, url: PL.expedia },
       { key: "flights", re: /\b(airport lounge|domestic flights)\b/i, url: PL.trip }
     ];
+    const buildTripExpUrl = (kw) =>
+      `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent(String(kw || "New Zealand").trim() + " New Zealand")}&allianceid=1094387&SID=2209817&trip_sub1=blog_exp`;
     const linkedKeys = new Set();
     const enrichBody = (raw) => {
       if (!raw) return "";
       const rules = isZh ? zhRules : enRules;
-      const parts = String(raw).split(/(<a\b[^>]*>[\s\S]*?<\/a>|<[^>]+>)/gi);
+      // Upgrade generic GetYourGuide homepage links on specific attractions to exact per-experience Trip.com affiliate search URLs
+      const upgraded = String(raw).replace(
+        /<a\b([^>]*?)href="https:\/\/getyourguide\.tpk\.lu\/6HupJNot"([^>]*)>([\s\S]*?)<\/a>/gi,
+        (full, pre, post, label) => {
+          const cleanLabel = label.replace(/<[^>]+>/g, "").trim();
+          if (!cleanLabel || /getyourguide/i.test(cleanLabel)) return full;
+          return `<a${pre}href="${buildTripExpUrl(cleanLabel)}"${post}>${label}</a>`;
+        }
+      );
+      const parts = upgraded.split(/(<a\b[^>]*>[\s\S]*?<\/a>|<[^>]+>)/gi);
       return parts
         .map((chunk) => {
           if (!chunk || chunk.startsWith("<")) return chunk;
@@ -368,9 +379,13 @@
             if (linkedKeys.has(r.key)) continue;
             if (r.re.test(out)) {
               linkedKeys.add(r.key);
+              const isExpRule = ["glacier", "thrill", "fjord", "attractions", "onsen"].includes(r.key);
               out = out.replace(
                 r.re,
-                (m) => `<a href="${r.url}" target="_blank" rel="noopener noreferrer" class="${linkCls}">${m}</a>`
+                (m) => {
+                  const targetUrl = isExpRule ? buildTripExpUrl(m) : r.url;
+                  return `<a href="${targetUrl}" target="_blank" rel="noopener noreferrer" class="${linkCls}">${m}</a>`;
+                }
               );
             }
           }

@@ -202,8 +202,8 @@
 
   function resolveSpotTripUrl(spot) {
     if (spot.tripUrl && spot.tripUrl.trim()) return spot.tripUrl.trim();
-    const q = spot.en || spot.zh;
-    return window.resolveHotelTripUrl ? window.resolveHotelTripUrl(url) : "https://trip.tpk.lu/bOWMb12T";
+    const q = spot.en || spot.zh || "New Zealand";
+    return `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent(q + " New Zealand")}&allianceid=1094387&SID=2209817&trip_sub1=route_spot`;
   }
 
   function renderRoutes() {

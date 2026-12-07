@@ -745,11 +745,8 @@
       .slice(0, 4)
       .map((p, idx) => {
         const href = window.resolveNzEsimUrl ? window.resolveNzEsimUrl(p) : p.fallbackUrl;
-        const btnClass =
-          idx === 0
-            ? "pb-0.5 border-b border-white/80 hover:border-white text-white text-xs sm:text-sm font-semibold tracking-[0.14em] whitespace-nowrap inline-flex items-center shrink-0 transition-colors"
-            : "pb-0.5 border-b border-white/50 hover:border-white text-white/90 hover:text-white text-xs sm:text-sm font-medium tracking-[0.14em] whitespace-nowrap inline-flex items-center shrink-0 transition-colors";
-        return `<a href="${href}" target="_blank" rel="noopener noreferrer" class="${btnClass}">${p.name}</a>`;
+        const tag = idx < 2 ? `0${idx + 1} · ASIA` : `0${idx + 1} · GLOBAL`;
+        return `<a href="${href}" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center justify-center px-4 py-1 text-white/90 hover:text-white transition-opacity"><span class="text-[9px] uppercase tracking-[0.22em] text-white/55 mb-1">${tag}</span><span class="text-xs sm:text-[13px] font-medium tracking-[0.14em] whitespace-nowrap group-hover:opacity-75 transition-opacity">${p.name}</span></a>`;
       })
       .join("");
 
@@ -934,7 +931,7 @@
               <span class="heading-en !text-2xl sm:!text-4xl">MOBILE CONNECTIVITY &amp; eSIM</span>
               <span class="heading-zh">紐西蘭行動網路與 eSIM</span>
             </h2>
-            <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <div class="mt-6 pt-5 border-t border-white/25 max-w-2xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-y-4 sm:divide-x sm:divide-white/20">
               ${esimBtnsHtml}
             </div>
           </div>

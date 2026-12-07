@@ -39,7 +39,7 @@
 
   window.resolveHotelTripUrl = function (hotelOrUrl) {
     const fallback = (window.NSNZ_PARTNER_LINKS && window.NSNZ_PARTNER_LINKS.hotelTripFallback) || "https://trip.tpk.lu/bOWMb12T";
-    const blockedEsimPattern = /(esim|RTRN16G6|airalo|saily|yesim|keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim)/i;
+    const blockedEsimPattern = /(esim|RTRN16G6|CiMpUGPJ|airalo|saily|yesim|keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim)/i;
     let candidate = "";
     if (typeof hotelOrUrl === "string") {
       candidate = hotelOrUrl.trim();
@@ -316,7 +316,7 @@
     if (
       customUrl &&
       /^https?:\/\/trip\.tpk\.lu\//i.test(customUrl) &&
-      !/iceland|RTRN16G6|esim/i.test(customUrl)
+      !/iceland|RTRN16G6|CiMpUGPJ|esim/i.test(customUrl)
     ) {
       return customUrl;
     }
@@ -335,14 +335,16 @@
       case "trip_hotel":
         return window.resolveHotelTripUrl(clean);
       case "trip_esim":
+        return "https://trip.tpk.lu/CiMpUGPJ";
       case "trip_car":
       case "trip":
       case "discovercars":
       case "motorhome":
         return links.trip || "https://trip.tpk.lu/5lJiJcRC";
-      case "klook":
       case "klook_esim":
-        return (links.klookUrl && links.klookUrl.trim()) || links.trip || "https://trip.tpk.lu/5lJiJcRC";
+        return "https://klook.tpk.lu/3Ih3N5Fl";
+      case "klook":
+        return (links.klookUrl && links.klookUrl.trim()) || "https://klook.tpk.lu/3Ih3N5Fl";
       case "expedia":
         return links.expedia || "https://expedia.tpk.lu/wUUxd1BI";
       case "gyg":

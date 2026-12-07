@@ -735,7 +735,7 @@
     // Module 3: Full-Bleed eSIM Banner + 4 Portals
     const esimPortals =
       (window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals) || [
-        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
+        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/CiMpUGPJ" },
         { name: "Klook eSIM", fallbackUrl: "https://klook.tpk.lu/3Ih3N5Fl" },
         { name: "Airalo", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
         { name: "Saily", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" }

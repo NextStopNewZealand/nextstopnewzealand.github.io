@@ -4,10 +4,15 @@
  * 尚未填入紐西蘭專屬追蹤網址前，自動採用標準 HTTPS 紐西蘭備援網址。
  */
 
+window.NZ_LOCKED_ESIM_URLS = Object.freeze({
+  klookEsim: "https://klook.tpk.lu/3Ih3N5Fl",
+  tripEsim: "https://trip.tpk.lu/CiMpUGPJ"
+});
+
 window.NZ_ESIM_CONFIG = {
   region: "New Zealand",
-  // 預留欄位：日後取得紐西蘭專屬 Klook eSIM 短連結後填入此處即可全站自動切換
-  klookEsimUrl: "https://klook.tpk.lu/3Ih3N5Fl",
+  klookEsimUrl: window.NZ_LOCKED_ESIM_URLS.klookEsim,
+  tripEsimUrl: window.NZ_LOCKED_ESIM_URLS.tripEsim,
   sectionTitleEn: "MOBILE CONNECTIVITY & eSIM",
   sectionTitleZh: "行動網路與 eSIM 現場筆記",
   introZh:
@@ -56,8 +61,8 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Trip.com eSIM",
       noteZh: "支援中英文介面與多天數流量方案，一站整合紐西蘭住宿、體驗與行動網路。",
       noteEn: "Bilingual interface and multi-day data plans alongside New Zealand stays and experiences.",
-      trackingUrl: "https://trip.tpk.lu/RTRN16G6",
-      fallbackUrl: "https://trip.tpk.lu/RTRN16G6"
+      trackingUrl: "https://trip.tpk.lu/CiMpUGPJ",
+      fallbackUrl: "https://trip.tpk.lu/CiMpUGPJ"
     },
     {
       id: "nz-esim-klook",
@@ -108,10 +113,9 @@ window.NZ_ESIM_CONFIG = {
 };
 
 window.resolveNzEsimUrl = function (portal) {
-  if (!portal) return "https://trip.tpk.lu/RTRN16G6";
-  if (portal.id === "nz-esim-klook" && window.NZ_ESIM_CONFIG && (window.NZ_ESIM_CONFIG.klookEsimUrl || "").trim()) {
-    return window.NZ_ESIM_CONFIG.klookEsimUrl.trim();
-  }
+  if (!portal) return window.NZ_LOCKED_ESIM_URLS.tripEsim;
+  if (portal.id === "nz-esim-trip") return window.NZ_LOCKED_ESIM_URLS.tripEsim;
+  if (portal.id === "nz-esim-klook") return window.NZ_LOCKED_ESIM_URLS.klookEsim;
   const tracked = (portal.trackingUrl || "").trim();
   return tracked || portal.fallbackUrl;
 };

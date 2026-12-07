@@ -945,7 +945,7 @@
               <span class="heading-en !text-2xl sm:!text-4xl">MOBILE CONNECTIVITY &amp; eSIM</span>
               <span class="heading-zh">紐西蘭行動網路與 eSIM</span>
             </h2>
-            <div class="mt-6 max-w-2xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="mt-6 pt-5 border-t border-white/25 max-w-2xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4">
               ${esimBtnsHtml}
             </div>
           </div>

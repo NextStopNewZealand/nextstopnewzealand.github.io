@@ -390,8 +390,8 @@
       const unmask = (str) => str.replace(/@@LINK_(\d+)@@/g, (_, i) => placeholders[Number(i)] || "");
 
       const sentences = isZh
-        ? masked.split(/(?<=。)/).map((s) => s.trim()).filter(Boolean)
-        : masked.split(/(?<=\.)\s+/).map((s) => s.trim()).filter(Boolean);
+        ? (masked.match(/[^。]+。?/g) || [masked]).map((s) => s.trim()).filter(Boolean)
+        : (masked.match(/[^.!?]+[.!?]*(?:\s+|$)/g) || [masked]).map((s) => s.trim()).filter(Boolean);
 
       if (sentences.length <= 1) {
         return `<p class="leading-[1.95] text-[#2B2F2D]">${highlightLeadIns(unmask(masked))}</p>`;

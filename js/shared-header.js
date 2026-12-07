@@ -285,14 +285,14 @@
     } else {
       customUrl = String(hotelOrUrl || "").trim();
     }
-    if (customUrl && /^https?:\/\/booking\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
-      return customUrl;
-    }
     if (name) {
       const ss = encodeURIComponent(`${name}${region ? ", " + region : ""}, New Zealand`);
       const isEn = typeof document !== "undefined" && document.documentElement && document.documentElement.lang === "en";
       const bkLang = isEn ? "en-us" : "zh-tw";
       return `https://www.booking.com/searchresults.${bkLang}.html?ss=${ss}&aid=${NZ_BOOKING_AID}&label=${NZ_BOOKING_LABEL}&lang=${bkLang}&sb=1&src_elem=sb&src=index&group_adults=2&no_rooms=1&group_children=0`;
+    }
+    if (customUrl && /^https?:\/\/booking\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
+      return customUrl;
     }
     return links.booking || "https://booking.tpk.lu/lxERA9sG";
   };
@@ -309,16 +309,16 @@
     } else {
       customUrl = String(hotelOrUrl || "").trim();
     }
+    if (name) {
+      const kw = encodeURIComponent(`${name}${region ? " " + region : ""} New Zealand`);
+      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${kw}&allianceid=${NZ_TRIP_ALLIANCE}&SID=${NZ_TRIP_SID}&trip_sub1=nsnz_stay`;
+    }
     if (
       customUrl &&
       /^https?:\/\/trip\.tpk\.lu\//i.test(customUrl) &&
       !/iceland|RTRN16G6|esim/i.test(customUrl)
     ) {
       return customUrl;
-    }
-    if (name) {
-      const kw = encodeURIComponent(`${name}${region ? " " + region : ""} New Zealand`);
-      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${kw}&allianceid=${NZ_TRIP_ALLIANCE}&SID=${NZ_TRIP_SID}&trip_sub1=nsnz_stay`;
     }
     return links.hotelTripFallback || "https://trip.tpk.lu/bOWMb12T";
   };

@@ -96,8 +96,8 @@
       if (customTrip && typeof customTrip === "string" && !customTrip.startsWith("#")) {
         return customTrip;
       }
-      const tripKw = encodeURIComponent(`${hotel.nameEn} ${hotel.regionEn} New Zealand`);
-      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${tripKw}&allianceid=1094387&SID=2209817&trip_sub1=stay_${encodeURIComponent(hotel.id || "nz")}`;
+      const tripKw = encodeURIComponent(hotel.nameEn);
+      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${tripKw}&searchWord=${tripKw}&allianceid=1094387&SID=2209817&trip_sub1=stay_${encodeURIComponent(hotel.id || "nz")}`;
     }
     if (platform === "booking") {
       const customBooking = custom.bookingUrl || hotel.customBookingUrl || "";

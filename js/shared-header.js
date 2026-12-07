@@ -310,8 +310,8 @@
       customUrl = String(hotelOrUrl || "").trim();
     }
     if (name) {
-      const kw = encodeURIComponent(`${name}${region ? " " + region : ""} New Zealand`);
-      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${kw}&allianceid=${NZ_TRIP_ALLIANCE}&SID=${NZ_TRIP_SID}&trip_sub1=nsnz_stay`;
+      const kw = encodeURIComponent(name);
+      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${kw}&searchWord=${kw}&allianceid=${NZ_TRIP_ALLIANCE}&SID=${NZ_TRIP_SID}&trip_sub1=nsnz_stay`;
     }
     if (
       customUrl &&

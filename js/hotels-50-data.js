@@ -93,17 +93,21 @@
     const custom = (cfg.customLinks && cfg.customLinks[hotel.id]) || {};
     if (platform === "trip") {
       const customTrip = custom.tripUrl || hotel.customTripUrl || "";
-      if (window.resolveHotelTripUrl) {
-        return window.resolveHotelTripUrl(customTrip, hotel.nameEn, hotel.regionEn);
+      if (customTrip && typeof customTrip === "string" && !customTrip.startsWith("#")) {
+        return customTrip;
       }
-      return window.resolveHotelTripUrl ? window.resolveHotelTripUrl(direct) : "https://trip.tpk.lu/bOWMb12T";
+      const tripKw = encodeURIComponent(`${hotel.nameEn} ${hotel.regionEn} New Zealand`);
+      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${tripKw}&allianceid=1094387&SID=2209817&trip_sub1=stay_${encodeURIComponent(hotel.id || "nz")}`;
     }
     if (platform === "booking") {
       const customBooking = custom.bookingUrl || hotel.customBookingUrl || "";
-      if (window.resolveHotelBookingUrl) {
-        return window.resolveHotelBookingUrl(customBooking, hotel.nameEn, hotel.regionEn);
+      if (customBooking && typeof customBooking === "string" && !customBooking.startsWith("#")) {
+        return customBooking;
       }
-      return "https://booking.tpk.lu/lxERA9sG";
+      const ss = encodeURIComponent(`${hotel.nameEn}, ${hotel.regionEn}, New Zealand`);
+      const bkLang = lang === "zh" ? "zh-tw" : "en-us";
+      const bkLabel = "affnetcj-11916287_pub-5108952_site-101922000_pname-Go+Travel+Un+Limited_clkid-c133a92446c140039b684f5df-801416_cjevent-af62d526f21311f1824402d70a82b839";
+      return `https://www.booking.com/searchresults.${bkLang}.html?ss=${ss}&aid=818288&label=${bkLabel}&lang=${bkLang}&sb=1&src_elem=sb&src=index&group_adults=2&no_rooms=1&group_children=0`;
     }
 
     const direct = custom.agodaUrl || hotel.customAgodaUrl;

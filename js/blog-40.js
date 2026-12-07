@@ -281,13 +281,39 @@
     const s4 = allSections[3] || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
     const extraSections = allSections.slice(4);
 
-    // Short chic location label for editorial photos (地名簡短標示)
+    // Smart photo place-name subtitle from filename:
+    // strips timestamps & sequence numbers, hides banner / generic / unimportant names.
     const getPhotoPlaceTag = (idx) => {
-      const stay = art.stays && art.stays[idx % (art.stays.length || 1)];
-      const dine = art.dining && art.dining[idx % (art.dining.length || 1)];
-      const regionZh = (stay && stay.regionZh) || (dine && dine.area) || art.perspectiveZh || "紐西蘭";
-      const regionEn = (stay && stay.regionEn) || (dine && dine.area) || art.perspectiveEn || "New Zealand";
-      return isZh ? `紐西蘭 · ${regionZh}` : `NEW ZEALAND · ${String(regionEn).toUpperCase()}`;
+      const photo = photos[idx];
+      if (!photo) return "";
+      let raw = photo.file || "";
+      if (!raw && photo.url) {
+        try {
+          raw = decodeURIComponent(String(photo.url).split("/").pop() || "");
+        } catch (e) {
+          raw = "";
+        }
+      }
+      if (!raw) return "";
+      let name = raw
+        .replace(/\.(jpg|jpeg|png|webp|gif)$/i, "")
+        .replace(/\s*\d{4}-\d{2}-\d{2}\s*(上午|下午)?\s*\d{1,2}\.\d{2}\.\d{2}/g, "")
+        .replace(/^\d+\s*/, "")
+        .replace(/\s*\d+$/, "")
+        .trim();
+      if (!name || name.length < 3) return "";
+      const genericRe = /^(banner|plate|img|image|photo|gle|10-day south island|driving in fog|right-hand drive|new zealand car hire|aurora australis in new zealand|pak'nsave|two weeks working|two-berth|west coast glaciers)/i;
+      if (genericRe.test(name)) return "";
+      return name;
+    };
+    const renderPhotoCaption = (idx, creditUrl) => {
+      const tag = getPhotoPlaceTag(idx);
+      if (!tag && !creditUrl) return "";
+      return `<figcaption class="mt-2.5 flex items-center justify-between text-[10px] tracking-[0.16em] text-[#7A8280]"><span>${tag}</span>${
+        creditUrl
+          ? `<a href="${creditUrl}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0">${isZh ? "查看原始出處" : "Source"}</a>`
+          : ""
+      }</figcaption>`;
     };
 
     // Auto-enrich unlinked high-intent keywords across all 47 articles (max 1 per keyword per article, never nesting inside existing <a>)
@@ -449,14 +475,7 @@
             <img src="${photos[0].url}" alt="${isZh ? photos[0].altZh : photos[0].altEn}" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center rounded-none" />
             ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-${art.slug}`, titleZh: art.titleZh, titleEn: art.titleEn, categoryZh: catLabel, categoryEn: getCatLabel(art.cat, false), pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
           </div>
-          <figcaption class="mt-2.5 flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">
-            <span>${getPhotoPlaceTag(0)}</span>
-            ${
-              photos[0].creditUrl
-                ? `<a href="${photos[0].creditUrl}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0">${isZh ? "查看原始出處" : "Source"}</a>`
-                : ""
-            }
-          </figcaption>
+          ${renderPhotoCaption(0, photos[0].creditUrl)}
         </figure>
       </div>
 
@@ -488,7 +507,7 @@
             <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[1].url}" alt="${isZh ? photos[1].altZh : photos[1].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
-            <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(1)}</figcaption>
+            ${renderPhotoCaption(1)}
           </figure>
           <section class="lg:col-span-6 lg:pt-6 space-y-4">
             <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#0F4C5C]">02</p>
@@ -503,7 +522,7 @@
             <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[2].url}" alt="${isZh ? photos[2].altZh : photos[2].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
-            <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(2)}</figcaption>
+            ${renderPhotoCaption(2)}
           </figure>
           <div class="max-w-2xl mx-auto space-y-6">
             <blockquote class="font-serif-editorial italic text-xl sm:text-2xl text-[#141514] leading-relaxed border-y border-[#E2E4E3] py-6 text-center">
@@ -534,14 +553,14 @@
                   <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                     <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                   </div>
-                  <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(3)}</figcaption>
+                  ${renderPhotoCaption(3)}
                 </figure>
               </div>`
             : `<figure class="w-full">
                 <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                   <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                 </div>
-                <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(3)}</figcaption>
+                ${renderPhotoCaption(3)}
               </figure>`
         }
 
@@ -568,7 +587,7 @@
           <div class="aspect-[16/10] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
             <img src="${photos[4].url}" alt="${isZh ? photos[4].altZh : photos[4].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
           </div>
-          <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(4)}</figcaption>
+          ${renderPhotoCaption(4)}
         </figure>
 
         ${
@@ -581,11 +600,13 @@
                      <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                        <img src="${photos[5].url}" alt="${isZh ? photos[5].altZh : photos[5].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                      </div>
+                     ${renderPhotoCaption(5)}
                    </figure>
                    <figure class="lg:col-span-5">
                      <div class="aspect-[4/5] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                        <img src="${photos[6].url}" alt="${isZh ? photos[6].altZh : photos[6].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                      </div>
+                     ${renderPhotoCaption(6)}
                    </figure>
                  </div>
                  <!-- 8: Full-Width Panoramic Cinema Spread -->
@@ -593,25 +614,28 @@
                    <div class="aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                      <img src="${photos[7].url}" alt="${isZh ? photos[7].altZh : photos[7].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                    </div>
+                   ${renderPhotoCaption(7)}
                  </figure>
                  <!-- 9: Full-Width Editorial Spread -->
                  <figure class="w-full">
                    <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                      <img src="${photos[8].url}" alt="${isZh ? photos[8].altZh : photos[8].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                    </div>
+                   ${renderPhotoCaption(8)}
                  </figure>
                  ${
                    photos.length > 9
-                     ? `<!-- 10+: Large Full-Width Editorial Plates (No Captions) -->
+                     ? `<!-- 10+: Large Full-Width Editorial Plates -->
                         <div class="space-y-12 sm:space-y-16">
                           ${photos
                             .slice(9)
                             .map(
-                              (p) => `
+                              (p, i) => `
                                 <figure class="w-full">
                                   <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                                     <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                                   </div>
+                                  ${renderPhotoCaption(9 + i)}
                                 </figure>`
                             )
                             .join("")}

@@ -814,7 +814,7 @@
     { name: "Agoda", trackingUrl: "", fallbackUrl: "https://booking.tpk.lu/lxERA9sG" },
     { name: "KKday", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
     { name: "Klook", trackingUrl: "https://klook.tpk.lu/UKQVN67Q", fallbackUrl: "https://klook.tpk.lu/UKQVN67Q" },
-    { name: "Viator", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
+    { name: "Viator", trackingUrl: "", fallbackUrl: "https://www.viator.com/New-Zealand/d35-ttd" },
     { name: "Airalo", trackingUrl: "https://airalo.tpk.lu/6vcPZlFF", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
     { name: "Saily", trackingUrl: "https://saily.tpk.lu/u9oYyzqx", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" },
     { name: "Yesim", trackingUrl: "https://yesim.tpk.lu/avP6PK4b", fallbackUrl: "https://yesim.tpk.lu/avP6PK4b" }

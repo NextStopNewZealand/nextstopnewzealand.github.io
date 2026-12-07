@@ -274,10 +274,21 @@
             { url: art.img, altZh: art.altZh, altEn: art.altEn, captionZh: art.titleZh, captionEn: art.titleEn }
           ];
 
-    const s1 = (art.sections && art.sections[0]) || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
-    const s2 = (art.sections && art.sections[1]) || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
-    const s3 = (art.sections && art.sections[2]) || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
-    const s4 = (art.sections && art.sections[3]) || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
+    const allSections = Array.isArray(art.sections) ? art.sections : [];
+    const s1 = allSections[0] || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
+    const s2 = allSections[1] || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
+    const s3 = allSections[2] || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
+    const s4 = allSections[3] || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
+    const extraSections = allSections.slice(4);
+
+    // Short chic location label for editorial photos (地名簡短標示)
+    const getPhotoPlaceTag = (idx) => {
+      const stay = art.stays && art.stays[idx % (art.stays.length || 1)];
+      const dine = art.dining && art.dining[idx % (art.dining.length || 1)];
+      const regionZh = (stay && stay.regionZh) || (dine && dine.area) || art.perspectiveZh || "紐西蘭";
+      const regionEn = (stay && stay.regionEn) || (dine && dine.area) || art.perspectiveEn || "New Zealand";
+      return isZh ? `紐西蘭 · ${regionZh}` : `NEW ZEALAND · ${String(regionEn).toUpperCase()}`;
+    };
 
     // Auto-enrich unlinked high-intent keywords across all 47 articles (max 1 per keyword per article, never nesting inside existing <a>)
     const PL = window.NSNZ_PARTNER_LINKS || {
@@ -342,47 +353,147 @@
         .join("");
     };
 
+    // Editorial Typography Formatter: breaks long walls of text into breathable paragraphs,
+    // highlights keyword lead-ins, and styles multi-point items as glacier-tinted callout cards.
+    const formatEditorialBody = (raw) => {
+      if (!raw) return "";
+      const enriched = enrichBody(raw);
+      // If already structured with block HTML, ensure tables never squish first columns
+      if (/<(p|ul|ol|div|table)\b/i.test(enriched)) {
+        return enriched.replace(
+          /<(th|td) class="([^"]*)"/gi,
+          (m, tag, cls) => `<${tag} class="${cls} align-top"`
+        );
+      }
+
+      // Highlight short lead-in phrases before full-width colon (：) outside HTML tags
+      const highlightLeadIns = (text) => {
+        if (!isZh) {
+          return text.replace(
+            /^([A-Z][^:<]{2,36}:)(\s+)/,
+            '<strong class="text-[#0F4C5C] font-semibold">$1</strong>$2'
+          );
+        }
+        return text.replace(
+          /^([^，。；：<]{2,18}：)/,
+          '<strong class="text-[#0F4C5C] font-semibold">$1</strong>'
+        );
+      };
+
+      // Split into sentences safely without breaking inside <a>...</a>
+      const placeholders = [];
+      const masked = enriched.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi, (m) => {
+        const idx = placeholders.length;
+        placeholders.push(m);
+        return `@@LINK_${idx}@@`;
+      });
+      const unmask = (str) => str.replace(/@@LINK_(\d+)@@/g, (_, i) => placeholders[Number(i)] || "");
+
+      const sentences = isZh
+        ? masked.split(/(?<=。)/).map((s) => s.trim()).filter(Boolean)
+        : masked.split(/(?<=\.)\s+/).map((s) => s.trim()).filter(Boolean);
+
+      if (sentences.length <= 1) {
+        return `<p class="leading-[1.95] text-[#2B2F2D]">${highlightLeadIns(unmask(masked))}</p>`;
+      }
+
+      const blocks = [];
+      for (let i = 0; i < sentences.length; i++) {
+        const sent = sentences[i];
+        // Turn dense semicolon-separated multi-point sentences into clean tinted callout cards
+        const semiParts = isZh ? sent.split("；").map((x) => x.trim()).filter(Boolean) : [];
+        if (isZh && semiParts.length >= 3) {
+          blocks.push(
+            `<div class="my-4 space-y-2.5">${semiParts
+              .map(
+                (item) =>
+                  `<div class="bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-[14.5px] leading-[1.85] text-[#2B2F2D] rounded-none">${highlightLeadIns(unmask(item))}</div>`
+              )
+              .join("")}</div>`
+          );
+        } else {
+          // Group max 2 short sentences per paragraph for airy magazine rhythm
+          const next = sentences[i + 1];
+          const nextSemi = next && isZh ? next.split("；").length : 0;
+          if (next && nextSemi < 3 && (sent.length + next.length) < (isZh ? 135 : 280)) {
+            blocks.push(
+              `<p class="leading-[1.95] text-[#2B2F2D]">${highlightLeadIns(unmask(sent))}${isZh ? "" : " "}${unmask(next)}</p>`
+            );
+            i++;
+          } else {
+            blocks.push(
+              `<p class="leading-[1.95] text-[#2B2F2D]">${highlightLeadIns(unmask(sent))}</p>`
+            );
+          }
+        }
+      }
+      return blocks.join("");
+    };
+
+    const sectionIndexHtml = allSections
+      .filter((sec) => (isZh ? sec.headingZh : sec.headingEn))
+      .map(
+        (sec, idx) => `
+          <li class="flex items-start gap-3 text-xs sm:text-[13px] leading-relaxed text-[#2B2F2D]">
+            <span class="font-mono text-[11px] font-semibold text-[#0F4C5C] shrink-0 pt-0.5">${String(idx + 1).padStart(2, "0")}</span>
+            <span>${isZh ? sec.headingZh : sec.headingEn}</span>
+          </li>`
+      )
+      .join("");
+
     const editorialBodyHtml = `
       <!-- PHOTO 1: LEAD SPREAD + SECTION 1 (Left-Aligned Editorial Column) -->
-      <div class="max-w-6xl mx-auto px-6 sm:px-8 mb-16">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8 mb-14">
         <figure class="w-full">
           <div class="relative aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
             <img src="${photos[0].url}" alt="${isZh ? photos[0].altZh : photos[0].altEn}" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center rounded-none" />
             ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-${art.slug}`, titleZh: art.titleZh, titleEn: art.titleEn, categoryZh: catLabel, categoryEn: getCatLabel(art.cat, false), pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
           </div>
-          ${
-            photos[0].creditUrl
-              ? `<figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]"><a href="${photos[0].creditUrl}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0">${isZh ? "查看原始出處" : "Source"}</a></figcaption>`
-              : ""
-          }
+          <figcaption class="mt-2.5 flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">
+            <span>${getPhotoPlaceTag(0)}</span>
+            ${
+              photos[0].creditUrl
+                ? `<a href="${photos[0].creditUrl}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0">${isZh ? "查看原始出處" : "Source"}</a>`
+                : ""
+            }
+          </figcaption>
         </figure>
       </div>
 
       <div class="max-w-5xl mx-auto px-6 sm:px-8 py-8 lg:py-12 space-y-20 lg:space-y-28">
-        <!-- GEO FACT + SECTION 1 (Left Main Column) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <!-- GEO FACT + SECTION 1 (Left Main Column) + EDITORIAL INDEX (Right Sidebar) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div class="lg:col-span-8 space-y-8">
-            <div class="bg-[#F5F6F5] border-l-2 border-[#141514] px-6 py-5 rounded-none">
-              <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E6260] mb-2">${isZh ? "核心現場事實摘要" : "KEY FIELD SUMMARY"}</p>
-              <p class="text-sm sm:text-base text-[#141514] leading-relaxed font-medium">${geoFact}</p>
+            <div class="bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-6 py-5 rounded-none">
+              <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#0F4C5C] mb-2">${isZh ? "核心現場摘要 · FIELD BRIEF" : "KEY FIELD BRIEF"}</p>
+              <p class="text-sm sm:text-[15px] text-[#141514] leading-[1.85] font-medium">${geoFact}</p>
             </div>
-            <section class="space-y-3">
-              <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514]">${isZh ? s1.headingZh : s1.headingEn}</h2>
-              <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s1.bodyZh : s1.bodyEn)}</p>
+            <section class="space-y-4">
+              <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#0F4C5C]">01</p>
+              <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s1.headingZh : s1.headingEn}</h2>
+              <div class="space-y-4 text-[15px] sm:text-base">${formatEditorialBody(isZh ? s1.bodyZh : s1.bodyEn)}</div>
             </section>
           </div>
+          <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-[#F5F6F5] border border-[#E5E7E6] p-6 rounded-none space-y-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#0F4C5C]">${isZh ? "本篇重點與行程速覽" : "EDITORIAL INDEX"}</p>
+            <ol class="space-y-3 border-t border-[#E5E7E6] pt-4">
+              ${sectionIndexHtml}
+            </ol>
+          </aside>
         </div>
 
         <!-- PHOTO 2 + SECTION 2 (Asymmetric: Left Large Photo / Right Offset Text) -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          <figure class="lg:col-span-7">
+          <figure class="lg:col-span-6">
             <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[1].url}" alt="${isZh ? photos[1].altZh : photos[1].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
+            <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(1)}</figcaption>
           </figure>
-          <section class="lg:col-span-5 lg:pt-16 space-y-4">
+          <section class="lg:col-span-6 lg:pt-6 space-y-4">
+            <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#0F4C5C]">02</p>
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s2.headingZh : s2.headingEn}</h2>
-            <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s2.bodyZh : s2.bodyEn)}</p>
+            <div class="space-y-4 text-[15px] sm:text-base">${formatEditorialBody(isZh ? s2.bodyZh : s2.bodyEn)}</div>
           </section>
         </div>
 
@@ -392,36 +503,72 @@
             <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
               <img src="${photos[2].url}" alt="${isZh ? photos[2].altZh : photos[2].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
+            <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(2)}</figcaption>
           </figure>
           <div class="max-w-2xl mx-auto space-y-6">
             <blockquote class="font-serif-editorial italic text-xl sm:text-2xl text-[#141514] leading-relaxed border-y border-[#E2E4E3] py-6 text-center">
               “${isZh ? art.summaryZh : art.summaryEn}”
             </blockquote>
-            <section class="space-y-3">
-              <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514]">${isZh ? s3.headingZh : s3.headingEn}</h2>
-              <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s3.bodyZh : s3.bodyEn)}</p>
-            </section>
+            ${
+              (isZh ? s3.headingZh : s3.headingEn)
+                ? `<section class="space-y-4">
+                    <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#0F4C5C]">03</p>
+                    <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s3.headingZh : s3.headingEn}</h2>
+                    <div class="space-y-4 text-[15px] sm:text-base">${formatEditorialBody(isZh ? s3.bodyZh : s3.bodyEn)}</div>
+                  </section>`
+                : ""
+            }
           </div>
         </div>
 
         <!-- SECTION 4 + PHOTO 4 (Reversed Asymmetric: Left Raised Text / Right Large Photo) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          <section class="lg:col-span-5 lg:order-1 space-y-4">
-            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s4.headingZh : s4.headingEn}</h2>
-            <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s4.bodyZh : s4.bodyEn)}</p>
-          </section>
-          <figure class="lg:col-span-7 lg:order-2">
-            <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-              <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
-            </div>
-          </figure>
-        </div>
+        ${
+          (isZh ? s4.headingZh : s4.headingEn)
+            ? `<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+                <section class="lg:col-span-6 lg:order-1 space-y-4">
+                  <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#0F4C5C]">04</p>
+                  <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s4.headingZh : s4.headingEn}</h2>
+                  <div class="space-y-4 text-[15px] sm:text-base">${formatEditorialBody(isZh ? s4.bodyZh : s4.bodyEn)}</div>
+                </section>
+                <figure class="lg:col-span-6 lg:order-2">
+                  <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                    <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(3)}</figcaption>
+                </figure>
+              </div>`
+            : `<figure class="w-full">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                  <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
+                </div>
+                <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(3)}</figcaption>
+              </figure>`
+        }
+
+        ${
+          extraSections.length > 0
+            ? `<!-- EXTRA EDITORIAL SECTIONS (05+) -->
+               <div class="max-w-3xl mx-auto space-y-14">
+                 ${extraSections
+                   .map(
+                     (sec, idx) => `
+                       <section class="space-y-4 border-t border-[#E5E7E6] pt-10">
+                         <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-[#0F4C5C]">${String(idx + 5).padStart(2, "0")}</p>
+                         <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? sec.headingZh : sec.headingEn}</h2>
+                         <div class="space-y-4 text-[15px] sm:text-base">${formatEditorialBody(isZh ? sec.bodyZh : sec.bodyEn)}</div>
+                       </section>`
+                   )
+                   .join("")}
+               </div>`
+            : ""
+        }
 
         <!-- PHOTO 5: CLOSING HORIZON SPREAD -->
         <figure class="w-full">
           <div class="aspect-[16/10] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
             <img src="${photos[4].url}" alt="${isZh ? photos[4].altZh : photos[4].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
           </div>
+          <figcaption class="mt-2.5 text-[10px] uppercase tracking-[0.2em] text-[#7A8280]">${getPhotoPlaceTag(4)}</figcaption>
         </figure>
 
         ${

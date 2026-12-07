@@ -227,10 +227,10 @@
           const oneLine = (isZh ? h.noteZh : h.noteEn).split(/[。.]/)[0] + (isZh ? "。" : ".");
           const tripHref = window.resolveAffiliateUrl
             ? window.resolveAffiliateUrl("trip_hotel", h.tripUrl || h.tpTripUrl, `${h.nameEn || h.nameZh} ${h.cityEn || ""}`)
-            : `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(`${h.nameEn || h.nameZh} New Zealand`)}`;
+            : "https://trip.tpk.lu/5lJiJcRC";
           const bookingHref = window.resolveAffiliateUrl
             ? window.resolveAffiliateUrl("booking", h.bookingUrl || h.tpBookingUrl, `${h.nameEn || h.nameZh} ${h.cityEn || ""}`)
-            : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${h.nameEn || h.nameZh} New Zealand`)}`;
+            : "https://booking.tpk.lu/lxERA9sG";
           return `
             <article class="min-w-0 w-full flex flex-col justify-between rounded-none bg-[#FFFFFF] border border-[#141514]/15">
               <div class="relative aspect-[4/3] w-full overflow-hidden rounded-none bg-[#F5F6F5]">

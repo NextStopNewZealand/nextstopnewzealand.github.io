@@ -15,7 +15,11 @@
     getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
     airalo: "https://airalo.tpk.lu/6vcPZlFF",
     saily: "https://saily.tpk.lu/u9oYyzqx",
-    yesim: "https://yesim.tpk.lu/avP6PK4b"
+    yesim: "https://yesim.tpk.lu/avP6PK4b",
+    // 預留欄位：日後取得紐西蘭專屬 Klook 短連結後填入此處即可全站自動切換
+    klookUrl: "",
+    // 預留欄位：Motorhome Republic 申請通過前先以 Expedia 紐西蘭專案短連結過渡
+    motorhomeRepublicUrl: "https://expedia.tpk.lu/wUUxd1BI"
   };
 
   window.NSNZ_FLIGHTS_CONFIG = {
@@ -86,134 +90,134 @@
   // 集中管理 16 家精選紐西蘭飯店無日期專屬網址對照表（全站自動匹配）
   window.HOTEL_AFFILIATE_MAP = {
     "peppers bluewater resort": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=9830&provinceId=10730&districtId=0&countryId=98&cityName=Lake%20Tekapo&destName=Peppers%20Bluewater%20Resort%2C%20Lake%20Tekapo%2C%20Canterbury%2C%20New%20Zealand&searchWord=Peppers%20Bluewater%20Resort&searchType=H&optionId=747036&searchValue=31%7C747036*31*747036*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22N2MzNzc3NjktYTZjNS00Mjk4LTljY2QtYTA4MmJkMGVmM2Nh%22%2C%22keyword%22%3A%22Peppers%20Bluewater%20Resort%20Tekapo%22%2C%22dessugtracelogid%22%3A%22100025527-0a8e9088-498964-10352075%22%7D",
-      tripDetailUrl: "https://www.trip.com/hotels/detail/?cityEnName=Lake+Tekapo&cityId=9830&hotelId=747036&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-M6x8TFJMEkdZyJ49nuPwvYhBiNNO6yWXwVdCy05bq-2GWSg2fr68AdckxTHQJ4ZjDOOaO7kXFJAVDqdarDDkamE4xHmRYwfdn2W_wUCyvHc2YJpksspxmjq5WyUyuVrEx0lEoyS3JSlayU3PPzU4oVYkoNDIzMFIpTi8oyk1OLFUoSK5R0lFJSi5OBSoCsxNz80rwSINvEQs_cACgAVOCZomRlZKqjlJyYk1yak1iSGlJZADTRTEcps9i5pCizICg1N7OkJBWoLC0xpzgVJB6UWgyUSQYLKvkBzSmCCmTm50G0G6CIhSXmlKZCnAC00S0VaodhbewjFqbo2Bcsd9k-sTD8YmFoYmXoYmWYxMrGcXUxkwTLLlaeoEhn50hXXUPdKF3DC6z3mKQUDA0MDEwNjU1NdQ0SLVJNklOTdE0sLSzNTHQNzS0NzM015n29d3GxiZG1FOv0PVdmsCswagnGh3iGhBvmGRQbm6anpaZmpxgwnmKUMjQ3NjW3NDM0szQ1NtUztUhLLjMOKwkvcEvxYAxis3Q0MHczibLhYvaLchFkyG9kOXqex0EKxFOE8bRAPEMYL3BnL9sHMY-H9pHa36bfnXycxyGJNTVPNyIi4514AWMXo6gAowdjBGMFYwMj4wtGxg-MjL8YGd1WMbJzMRsYGQowbWBk3MH4HwYYXzGCTAcA-SPPC0ICAAA&masterhotelid_tracelogid=100051355-0a8e4ceb-498964-179077&detailFilters=17%7C1%7E17%7E1*31%7C747036%7E31%7E747036*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&display=exavg&subStamp=594&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+      tripDetailUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the hermitage hotel": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=3714&provinceId=10730&districtId=0&countryId=98&cityName=Mount%20Cook%20Village&destName=The%20Hermitage%20Hotel%2C%20Mount%20Cook%20Village%2C%20Canterbury%2C%20New%20Zealand&searchWord=The%20Hermitage%20Hotel&searchType=LM&optionId=0&searchValue=131%7C0*131*-43.7326765%7C170.0929023%7CThe%20Hermitage%20Hotel%7C0*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22NmJjNTFiYTktMDQ1ZC00NmViLThhOWQtNjExYjA2ZDZhNDEz%22%2C%22keyword%22%3A%22The%20Hermitage%20Hotel%20Mount%20Cook%22%2C%22dessugtracelogid%22%3A%22100025527-0a8f8fe4-498964-10022846%22%7D",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "aoraki mount cook alpine lodge": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Mount+Cook+Village&cityId=3714&hotelId=2197267&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-Naz8TFJMEktYKJ4_vSj38ZhRiNLNZHOy4psOW6zjPBwbP1deAOudJJDgE8Mxgn97UxrmBk3MjIdX1xga1TssMORqYTjHOZFjA9vrxA9BQLK8c2RQmWSyzbGKOrlbJTK5WsTHSUSjJLclKVrJRCEitSi5V0lFJSi5OBXCArMTe_NK8EyDYx0jO3AAqUJFZ4pihZmZvqKCUn5iSX5iSWpIZUFgB1G-koZRY7lxRlFgSl5maWlKQClaUl5hSngsSDUouBMslgQZC5RVB-Zn4eRLcBilhYYk5pKkQl0EK3VKgVhrWxj1iYomM_sTD8YmFoYmXoYmWYxMrMcYJpFyuPT2RAhLGjrqFulK6hlLyhgYGBqaGxqamuQaJFmqVBmpmuiaWFpZmpromBuaWlxtK1Oy8tNjGylmKdvufKDHYFRi3B-BDPkHDDPINiY9P0tNTU7BQDxlOMUobmxqbmlmaGZpamxqZ6phZpyWXGYSXhBW4pHoxBbM6WFoaGrlE2XMx-US6CDPmNLEfP8zhIgXiKMJ4WiGcI4wV-vX29sdjtoX1kJliIxyGJNTVPNyIi4514AWMXo6gAowdjBGMFYwMj4wtGxg-MjL8YGd1WMbJzMRsYGQowbWBk3MH4HwYYXzGCTAcAZjtisSICAAA&masterhotelid_tracelogid=100051355-0a8f90f6-498965-40799&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=288&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "mt cook lodge": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Mount+Cook+Village&cityId=3714&hotelId=2198533&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-Naz8TFJMEktYKJ4_j7aetZhRiNLNZHO86aCQS-fQ6ebwJ3yLXmTHQI4JnB2DqjjXEFI-NGxm8aMf2HdJMcdjAynWDsY1rA9ODHdpNTLKwcp-UlWC6xbGOMrlbKTq1UsjLRUSrJLMlJVbJSCkmsSC1W0lFKSS1OBnKBrMTc_NK8EiDbxEDPxBgoUJJY4ZmiZGVuqqOUnJiTXJqTWJIaUlkA1G2ko5RZ7FxSlFkQlJqbWVKSClSWlphTnAoSD0otBsokgwVB5hZB-Zn5eRDdBihiYYk5pakQlUAL3VKhVhjWxj5iYYqO_cTC8IuFoYmVoYuVYRIrM8c2pl2sPI4hxqahQbqGulG6hlKKhgYGBkampkbmugaJFqlmialGuiaWFpZmpromBuaWlxtK1Oy8tNjGylmKdvufKDHYFRi3B-BDPkHDDPINiY9P0tNTU7BQDxlOMUobmxqbmlmaGZpamxqZ6phZpyWXGYSXhBW4pHoxBbM6WFoaGrlE2XMx-US6CDPmNLEfP8zhIgXiKMJ4WiGcI4wV-vX29sdjtoX1kJliIxyGJNTVPNyIi4514AWMXo6gAowdjBGMFYwMj4wtGxg-MjL8YGd1WMbJzMRsYGQowbWBk3MH4HwYYXzGCTAcAZjtisSICAAA&masterhotelid_tracelogid=100025527-0a8e6ae2-498965-1957173&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=1386&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "mantra lake tekapo": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Lake+Tekapo&cityId=9830&hotelId=747047&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-M6x8TFJMEkdZyJo6Pn5BY2IUYjjbtsFl8FHYN2yLW-3jfBwVMzpv_QV8fJDgE8MxiXn9HdyAiSCJRIcdjByHSCcRXTAqazz-aIn2Jh5figJMFyieU0Y3S1UnZqpZKViY5SSWZJTqqSlZJ7fn5KsUJMqYGBkZlCcWpRWWZyarFCSWKFko5SSmpxMlAJkJWYm1-aVwJkm5jomZkABYAKPFOUrIxMdZSSE3OSS3MSS1JDKguAJprpKGUWO5cUZRYEpeZmlpSkApWlJeYUp4LEg1KLgTLJYEElP6A5RVCBzPw8iHYDFLGwxJzSVIgTgDa6pULtMKyNfcTCFB37guUu2ycWhl8sDE2sDF2sDJNY2TjWdTNJsOxi5Yk093KK9NE11I3SNbzAeoVJSt7QwMDA1NDY1FTXINEizdIgzUzXxNLC0sxU18TA3NJSY9nanZcWmxhZS7FO33NlBrsCo5ZgfIhnSLhhnkGxsWl6WmpqdooB4ylGKUNzY1NzSzNDM0tTY1M9U4u05DLjsJLwArcUD8YgNgMLRwsj8ygbLma_KBdBhvxGlqPneRykQDxFGE8LxDOE8QK_3r7eWOz20D4yEyzE45DEmpqnGxGR8U68gLGLUVSA0YMxgrGCsYGR8QUj4wdGxg-MjG6rGNm5mA2MDAWYNjAy7mD8DwOMrxhBpgMAqojn_EECAAA&masterhotelid_tracelogid=100051355-0a8f90f6-498965-40799&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=288&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "grand suites lake tekapo": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Lake+Tekapo&cityId=9830&hotelId=98944800&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-O6zsTFJMEkdYGJY-KWSw9YhBgNLH4LOn7TiOk_9Hqhg6fHwyoRvTlLHAJ4ChlAoMHfYQbjgr7p-isYGTcy9h_6qhHTXOqwg5HpBONflgVMS4Eyp1hYOa55SbBcYjnNGF2tlJ1aqWRloqNUklmSk6pkpeSen59SrBBTamBgZKZQnFpUlpmcWqxQklihpKOUklqcDFQCZCXm5pfmlQDZlqZ6phZAAaACzxQlKyNTHaXkxJzk0pzEktSQygKgiWY6SpnFziVFmQVBqbmZJSWpQGVpiTnFqSDxoNRioEwyWFDJD2hOEVQgMz8Pot0QRSwsMac0FeIEoI1uqVA7DGtjH7EwRcd-YmH4BfTeXl4JliZWhi5WhkmsbBy797BIsOxi5YpyjjAMjdL10DW8wNrHKqVoaAD0o6mpkbmuQaJFqpl5YoquiaWFpZmprqG5sbGloanGp317Li02MbKWYp2-58oMdgVGLcH4EM-QcMM8g2Jj0_S01NTsFAPGU4xSQA2m5pZmhmaWpsagAElLLjMOKwkvcEvxYAxiM7MwMnBzirLhYvaLchFkyG9kOXqex0EKxFOE8bRAPEMYL_Dr7euNxW4P7SMzwUI8DkmsqXm6EREZ78QLGLsYRQUYPRgjGCsYGxgZXzAyfmBk_MXI6LaKkZ2L2cDISIBpAyPTDsb_MMD4ihFkOgB1mESCTAIAAA&masterhotelid_tracelogid=100025527-0a8e67ad-498965-1733915&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=860&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "room with lake and mountain views": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Lake+Tekapo&cityId=9830&hotelId=133690113&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-M6z8rFJMEkdYKVY_29G3fZhBgNLH4LOn7TiOk_dLXPwZMBBA7NcAjgKQQzHUIcZjA2Prtvv4KRcSMj1_XFBbbrmhx2MDKdYJzMtICpCShzioWN41UjowTLJZZjLNHVStmplUpWJjpKJZklOalKVkrOOamJeZl56QppqalKOkopqcXJQFEgKzE3vzSvBMi2MNAzMAAKlCRWeKYoWRkZ6iglJ-Ykl-YklqSGVBYADTHSUcosdi4pyiwISs3NLClJBSpLS8wpTgWJB6UWA2WSwYJKfkBziqACmfl5EO0GKGJhiTmlqRAnAG10S4XaYVyrg-n44NSisszkVIXkjMSidBzONzFFcb754HG9e35-SrFCTKmBgZGZQjHEK8UKQG04PGKoZ2iBFA-mGD4xo8wnhsT4xLA29hELU3TsJxaGXyysHFsFJViaWBm6WBkmsbJxLL_BJMGyi5UtODTM3MPxAutKJilFQwOg_0xNjcx1DRItUs0SU410TSwtLM1MdQ0tTc0NzY017k46eGmxiZG1FOv0PVdmsCswagnGh3iGhBvmGRQbm6YDE2Z2igHjKUYpoGJTc0szQzNLU2NTPVOLtOQy47CS8AK3FA_GIDYDEzcjR5coGy5mvygXwXlxmqcFjvM4SIF4ijCeFohnCOMFejysElnn_tA-EiaSxJqapxsRkfFOvICxi1FUgNGDMYKxgrGBkfEFI-MHRsZfjIxuqxgZNjCy7mD8DwOMrxhBxgIAgpskd70DAAA&masterhotelid_tracelogid=100025527-0a8e6ae2-498965-1957173&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=1386&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the rees hotel": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=3860&provinceId=10732&districtId=0&countryId=98&cityName=Queenstown&destName=The%20Rees%20Hotel%2C%20Luxury%20Apartments%20%26%20Lakeside%20Residences%2C%20Queenstown%2C%20Otago%2C%20New%20Zealand&searchWord=The%20Rees%20Hotel%2C%20Luxury%20Apartments%20%26%20Lakeside%20Residences&searchType=H&optionId=741784&searchValue=31%7C741784*31*741784*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22YzZkM2I2ZWItMjk4YS00ZTc3LWI1OGQtY2IyZTFiZmEwYmIw%22%2C%22keyword%22%3A%22The%20Rees%20Hotel%20%26%20Apartments%22%2C%22dessugtracelogid%22%3A%22100025527-0a8fcb5b-498964-8507032%22%7D",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "edgewater": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=3992&provinceId=10732&districtId=0&countryId=98&cityName=Wanaka&destName=Edgewater%20Hotel%2C%20Wanaka%2C%20Otago%2C%20New%20Zealand&searchWord=Edgewater%20Hotel&searchType=H&optionId=2198195&searchValue=31%7C2198195*31*2198195*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22ODA2ZjUwN2MtOWM2Ni00Yjg4LWI3MDAtZDE5ZDY2MDk3YmNm%22%2C%22keyword%22%3A%22Edgewater%20Lake%20W%C4%81naka%22%2C%22dessugtracelogid%22%3A%22100025527-0a8e9031-498964-8598451%22%7D",
-      bookingUrl: "https://www.booking.com/searchresults.zh-tw.html?ss=Edgewater+Hotel&efdco=1&label=mkt123sc-46ff445e-ff29-42cb-b55c-f29e4e270f3e&aid=304142&lang=zh-tw&sb=1&src_elem=sb&src=searchresults&dest_id=ChIJNTa3U_pF1akRFBZ2oc_dy7s&dest_type=latlong&latitude=-44.6948285&longitude=169.1124747&ac_meta=IAAoAjICeHRaB2xvZGdpbmc%3D&ac_position=0&ac_click_type=g&ac_langcode=xt&ac_suggestion_list_length=1&search_selected=true&search_pageview_id=71ceae1cf072afa111157a4a151fa4be&group_adults=2&no_rooms=1&group_children=0"
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "millbrook resort": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Arrowtown&cityId=36493&hotelId=747629&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-Paz8TFJMEktYOJ49XJy09ZhZgNDYw07rJZrI92jOk_9FVDZ4aD5w651teBZ2Y7BPDMYHx7QXcFI-NGxodVIuvcGXMddjAynWBcx7yAacq63aKnWFg5VhtJsFxi2cYYXa2UnVqpZGWio1SSWZKTqmSlFJJYkVqspKOUklqcDOQCWYm5-aV5JUC2mYmeiTFQoCSxwjNFycrcVEcpOTEnuTQnsSQ1pLIAqNtIRymz2LmkKLMgKDU3s6QkFagsLTGnOBUkHpRaDJRJBguCzC2C8jPz8yC6DVDEwhJzSlMhKoEWuqVCrTCsjX3EwhQd-4mF4RfQd3_ZmlgZulgZJrEyc7RL7mLlCowK8jP01Y3SNbzA-khGSt7QwMDA1NDY1FTXINEi1STNOFXXxNLC0sRY18zUwtxU48C8H2sWmxhZS7FO33NlBrsCo5ZgfIhnSLhhnkGxsWl6WmpqdooB4ylGKUNzY1NzSzNDM0tTY1M9U4u05DLjsJLwArcUD8YgNjNTQycnwygbLma_KBfBiFNGRza-43GQYg4Jd1FcICqxadfVk_ZaIDlDmFzgvKlbHklzzbePhMknsabm6UZEZLwTL2DsYhQVYPRgjGCsYGxgZHzByPiBkfEXI6PbKkZ2LmYDI0MBpg2MjDsY_8MA4ytGkF0ACUhpfksCAAA&masterhotelid_tracelogid=100025527-0a8ed760-498964-9770789&detailFilters=17%7C1%7E17%7E1*31%7C747629%7E31%7E747629*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&display=exavg&subStamp=660&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the observatory hotel christchurch": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=7505&provinceId=10730&districtId=0&countryId=98&cityName=Christchurch&destName=The%20Observatory%20Hotel%20Christchurch%2C%20Christchurch%2C%20Canterbury%2C%20New%20Zealand&searchWord=The%20Observatory%20Hotel%20Christchurch&searchType=H&optionId=86087507&searchValue=31%7C86087507*31*86087507*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22OTFlM2M4YzItM2RmMC00YjNiLTlmNGItMTY5Y2VjMmViNTI1%22%2C%22keyword%22%3A%22The%20Observatory%20Hotel%20Christchurch%22%2C%22dessugtracelogid%22%3A%22100025527-0a9c42bc-498943-10499177%22%7D",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "distinction te anau": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=3716&provinceId=10739&districtId=0&countryId=98&cityName=Te%20Anau&destName=Distinction%20Te%20Anau%20Hotel%20%26%20Villas%2C%20Te%20Anau%2C%20Southland%2C%20New%20Zealand&searchWord=Distinction%20Te%20Anau%20Hotel%20%26%20Villas&searchType=H&optionId=741491&searchValue=31%7C741491*31*741491*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "scenic hotel franz josef": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Franz+Josef&cityId=9625&hotelId=2197384&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-N6yMTFJMEkdYuJ49XRV7sZhRgNLH4LOlaLrHN_uHmKg2f_oa8aMeenOwTwFDKAQEOOQyNj6-vAHXKuyQ4zGDv62xhXMDJuZFxSYMt1_XaGww5GphOMH5kWMDU3LRc8xcLKMUNbguUSy2nG6Gql7NRKJSsTHaWSzJKcVCUrJff8_JRihZhSAwMjM4Xi1KKyzOTUYoWSxAolHaWU1OJkoBIgKzE3vzSvBMg2NdUzsgAKABV4pihZGZnqKCUn5iSX5iSWpIZUFgBNNNNRyix2LinKLAhKzc0sKUkFKktLzClOBYkHpRYDZZLBgkp-QHOKoAKZ-XkQ7YYoYmGJOaWpECcAbXRLhdphWBv7iIUpOvYTC8MvoPfWGEqwNLEydLEyTGJl45hwmkmCZRcrl6unZ7ivh66HruEF1g3MUoqGBkA_mpoamesaJFomGxomm-maWFpYmpnqGlqaGZsbGmjcnnfw0mITI2sp1ul7rsxgV2DUEowP8QwJN8wzKDY2TU9LTc1OMWA8xShlaG5sam5pZmhmaWpsqmdqkZZcZhxWEl7gluLBGMRmam5u5uIaZcPF7BflIjgvTvO0wHEeBykQTxHG0wLxDGG8QI-HVaDIto-EiSSxpubpRkRkvBMvYOxiFBVg9GCMYKxgbGBkfMHI-IGR8Rcjo9sqRnYuZgMjIwGmDYyMOxj_8MA4ytGkF0ACUhpfksCAAA&masterhotelid_tracelogid=100025527-0a9c11c6-498965-1963710&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=1092&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "quest on queen": {
-      tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Auckland&cityId=678&hotelId=740052&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-O6y8TFJMEkdY2JY8Kzw19YhRgNLH4LOq5zf1glcqnJwfObRkz_oaWtDgE8hQxgEOHQyHj4K0g0wGEG45WpuhsZbbmuLy6YG-awg5HpBONyxgVMT-a1yp5iYeW4ICzBconlNGN0tVJ2aqWSlYmOUklmSU6qkpWSe35-SrFCTKmBgZGZQnFqUVlmcmqxQklihZKOUkpqcTJQCZCVmJtfmlcCZBuZ6hkaAQWACjxTlKyMTHWUkhNzkktzEktSQyoLgCaa6ShlFjuXFGUWBKXmZpaUpAKVpSXmFKeCxINSi4EyyWBBJT-gOUVQgcz8PIh2QxSxsMSc0lSIE4A2uqVC7TCsjX3EwhQd-4mF4RfQe1dEJFiaWBm6WBkmsbJx7JjGKMGyi5Ur0CfKLMhL10PX8ALrIUYpOUMDAwNTQ2NTU12DRIu05NREC10TSwtLM1NdM2MjC41vV-deWmxiZC3FOn3PlRnsCoxagvEhniHhhnkGxcam6WmpqdkpBoynGKUMzY1NzS3NDM0sTY1N9UyBRpUZh5WEF7ileDAGsZm4mVmYu0TZcDH7RbkIMuQ3shw9z-MgBeIpwnhaIJ4hjBf49fb1xmK3h_aRmWAhHock1tQ83YiIjHfiBYxdjKICjB6MEYwVjA2MjC8YGT8wMv5iZHRbxcjOxWxgZCTAtIGRcQfjfxhgfMUIMh0AeQZCLU8CAAA&masterhotelid_tracelogid=100051355-0a8fcea8-498965-6328&detailFilters=17%7C1%7E17%7E1*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&hotelType=normal&display=exavg&subStamp=1596&isCT=true&isFlexible=F&locale=en-XX",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "sudima lake rotorua": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=1807&provinceId=10729&districtId=0&countryId=98&cityName=Rotorua&destName=Sudima%20Hotel%20Lake%20Rotorua%2C%20Rotorua%2C%20Bay%20of%20Plenty%2C%20New%20Zealand&searchWord=Sudima%20Hotel%20Lake%20Rotorua&searchType=H&optionId=2197385&searchValue=31%7C2197385*31*2197385*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22ZjU4OTk5MGItOGM0Ny00MDZhLWEyYzItODhmNWFkZmRjZWQ0%22%2C%22keyword%22%3A%22Sudima%20Lake%20Rotorua%22%2C%22dessugtracelogid%22%3A%22100025527-0a8f846e-498965-368201%22%7D",
-      bookingUrl: "https://www.booking.com/hotel/nz/heritage-rotorua.zh-tw.html?aid=304142&subid=nsnz_hotel_sudima_rotorua"
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "hilton lake taupo": {
-      tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=3717&provinceId=10733&districtId=0&countryId=98&cityName=Taupo&destName=Hilton%20Lake%20Taupo%2C%20Taupo%2C%20Waikato%2C%20New%20Zealand&searchWord=Hilton%20Lake%20Taupo&searchType=H&optionId=2192827&searchValue=31%7C2192827*31*2192827*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22Y2NhNTZjNTItMjM2OC00ZmM5LWJiOGItNzg3Zjg1MjQxODQ3%22%2C%22keyword%22%3A%22Hilton%20Lake%20Taupo%22%2C%22dessugtracelogid%22%3A%22100025527-0a8ed760-498965-491662%22%7D",
-      bookingUrl: "https://www.booking.com/hotel/nz/hilton-lake-taupo.zh-tw.html?aid=304142&subid=nsnz_hotel_hilton_taupo"
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "one o one cabins": {
       tripUrl: "",
-      bookingUrl: "https://www.booking.com/hotel/nz/one-o-one-cabins.zh-tw.html?aid=304142&dest_id=4110&dest_type=region&subid=nsnz_hotel_one_o_one"
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "eagles nest": {
       tripUrl: "",
-      bookingUrl: "https://www.booking.com/hotel/nz/eagles-nest.zh-tw.html?aid=304142&subid=nsnz_hotel_eagles_nest"
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "solitaire lodge": {
       tripUrl: "",
-      bookingUrl: "https://www.booking.com/searchresults.zh-tw.html?ss=Solitaire+Lodge&aid=304142&lang=zh-tw&dest_id=ChIJB12wpCOabm0RZ5YI4rFs74o&dest_type=latlong&latitude=-38.1696114&longitude=176.3955798&subid=nsnz_hotel_solitaire_lodge"
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "viaduct basin entertainment area": {
       tripUrl: "",
-      bookingUrl: "https://www.booking.com/hotel/nz/viaduct-harbour.zh-tw.html?aid=304142&subid=nsnz_hotel_viaduct_harbour"
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "holiday inn queenstown remarkables park": {
       tripUrl: "",
-      bookingUrl: "https://www.booking.com/hotel/nz/holiday-inn-queenstown-remarkables-park.zh-tw.html?aid=304142&subid=nsnz_hotel_holiday_inn_qt"
+      bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "avalon": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Avalon+Hotel+New+Zealand&subid=nsnz_hotel_avalon",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG",
-      referenceBookingUrl: "https://www.booking.com/searchresults.html?ss=Avalon+Hotel+New+Zealand&subid=nsnz_hotel_avalon"
+      referenceBookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - christchurch": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Tasman+Holiday+Parks+Christchurch+New+Zealand&subid=nsnz_hotel_tasman_chc",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG",
-      referenceBookingUrl: "https://www.booking.com/searchresults.html?ss=Tasman+Holiday+Parks+Christchurch+New+Zealand&subid=nsnz_hotel_tasman_chc"
+      referenceBookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - ohiwa": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Tasman+Holiday+Parks+Ohiwa+New+Zealand&subid=nsnz_hotel_tasman_ohiwa",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "woodhouse mountain lodge": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Woodhouse+Mountain+Lodge+New+Zealand&subid=nsnz_hotel_woodhouse",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - coromandel": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Tasman+Holiday+Parks+Coromandel+New+Zealand&subid=nsnz_hotel_tasman_coromandel",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks - miranda": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Tasman+Holiday+Parks+Miranda+New+Zealand&subid=nsnz_hotel_tasman_miranda",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "tasman holiday parks picton": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Tasman+Holiday+Parks+Picton+New+Zealand&subid=nsnz_hotel_tasman_picton",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "cosy palm beach cottage": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Cosy+Palm+Beach+Cottage+Waiheke+Island+New+Zealand&subid=nsnz_hotel_cosy_palm",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "intercontinental auckland": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=InterContinental+Auckland+by+IHG+New+Zealand&subid=nsnz_hotel_ic_auckland",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "the carlin boutique hotel": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=The+Carlin+Boutique+Hotel+Queenstown+New+Zealand&subid=nsnz_hotel_carlin_qt",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     },
     "bond estate luxury accommodation": {
-      tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=BOND+ESTATE+LUXURY+ACCOMMODATION+New+Zealand&subid=nsnz_hotel_bond_estate",
+      tripUrl: "https://trip.tpk.lu/5lJiJcRC",
       bookingUrl: "https://booking.tpk.lu/lxERA9sG"
     }
   };
@@ -227,116 +231,68 @@
     return null;
   };
 
-  window.resolveHotelBookingUrl = function (hotelOrUrl, hotelNameEn, regionEn) {
+  window.resolveHotelBookingUrl = function (hotelOrUrl) {
     const links = window.NSNZ_PARTNER_LINKS || {};
     let customUrl = "";
-    let name = hotelNameEn || "";
-    let region = regionEn || "";
     if (hotelOrUrl && typeof hotelOrUrl === "object") {
       customUrl = hotelOrUrl.bookingUrl || hotelOrUrl.tpBookingUrl || hotelOrUrl.customBookingUrl || "";
-      name = hotelOrUrl.nameEn || hotelOrUrl.name || hotelOrUrl.titleEn || hotelOrUrl.nameZh || "";
-      region = hotelOrUrl.regionEn || hotelOrUrl.cityEn || hotelOrUrl.region || "";
     } else {
       customUrl = String(hotelOrUrl || "").trim();
     }
-    const mapped = window.lookupHotelAffiliate(name);
-    if (mapped && mapped.bookingUrl) {
-      return /booking\.com/i.test(mapped.bookingUrl) ? window.stripBookingDates(mapped.bookingUrl) : mapped.bookingUrl;
-    }
-    if (customUrl && /^https?:\/\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
-      if (/booking\.com/i.test(customUrl)) {
-        return window.stripBookingDates(customUrl);
-      }
-      if (/booking\.tpk\.lu/i.test(customUrl)) {
-        return customUrl;
-      }
-    }
-    const q = buildHotelQuery(name, region);
-    if (q) {
-      return `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(q)}&subid=nsnz_hotel_booking`;
+    if (customUrl && /^https?:\/\/booking\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
+      return customUrl;
     }
     return links.booking || "https://booking.tpk.lu/lxERA9sG";
   };
 
-  window.resolveHotelTripUrl = function (hotelOrUrl, hotelNameEn, regionEn) {
+  window.resolveHotelTripUrl = function (hotelOrUrl) {
     const links = window.NSNZ_PARTNER_LINKS || {};
     let customUrl = "";
-    let name = hotelNameEn || "";
-    let region = regionEn || "";
     if (hotelOrUrl && typeof hotelOrUrl === "object") {
       customUrl = hotelOrUrl.tripUrl || hotelOrUrl.tpTripUrl || hotelOrUrl.customTripUrl || "";
-      name = hotelOrUrl.nameEn || hotelOrUrl.name || hotelOrUrl.titleEn || hotelOrUrl.nameZh || "";
-      region = hotelOrUrl.regionEn || hotelOrUrl.cityEn || hotelOrUrl.region || "";
     } else {
       customUrl = String(hotelOrUrl || "").trim();
     }
-    const mapped = window.lookupHotelAffiliate(name);
-    if (mapped && mapped.tripUrl) {
-      customUrl = mapped.tripUrl;
-    }
-    if (customUrl && /^https?:\/\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
-      if (/trip\.tpk\.lu/i.test(customUrl)) {
-        return customUrl;
-      }
-      if (/trip\.com/i.test(customUrl)) {
-        try {
-          const u = new URL(customUrl);
-          ["checkin", "checkout", "check_in", "check_out"].forEach((k) => {
-            Array.from(u.searchParams.keys()).forEach((pk) => {
-              if (pk.toLowerCase() === k) u.searchParams.delete(pk);
-            });
-          });
-          if (!u.searchParams.has("locale")) u.searchParams.set("locale", "en-XX");
-          return u.toString();
-        } catch {
-          return customUrl;
-        }
-      }
-    }
-    const q = buildHotelQuery(name, region);
-    if (q) {
-      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(q)}&subid=nsnz_hotel_trip`;
+    if (customUrl && /^https?:\/\/trip\.tpk\.lu\//i.test(customUrl) && !/iceland/i.test(customUrl)) {
+      return customUrl;
     }
     return links.trip || "https://trip.tpk.lu/5lJiJcRC";
   };
 
-  window.resolveAffiliateUrl = function (platform, customUrl, keyword) {
+  window.resolveAffiliateUrl = function (platform, customUrl) {
     const links = window.NSNZ_PARTNER_LINKS || {};
     const clean = (customUrl || "").trim();
-    if (platform === "booking") {
-      return window.resolveHotelBookingUrl(clean, keyword, "");
-    }
-    if (platform === "trip_hotel") {
-      return window.resolveHotelTripUrl(clean, keyword, "");
-    }
     if (clean && /^https?:\/\/[^/]*tpk\.lu\//i.test(clean) && !/iceland/i.test(clean)) {
       return clean;
     }
-    const q = encodeURIComponent(`${(keyword || "").trim()} New Zealand`.trim());
     switch (platform) {
-      case "trip_car":
+      case "booking":
+        return links.booking || "https://booking.tpk.lu/lxERA9sG";
+      case "trip_hotel":
       case "trip_esim":
+      case "trip_car":
       case "trip":
-        return links.trip;
+      case "discovercars":
+      case "motorhome":
+        return links.trip || "https://trip.tpk.lu/5lJiJcRC";
+      case "klook":
+      case "klook_esim":
+        return (links.klookUrl && links.klookUrl.trim()) || links.trip || "https://trip.tpk.lu/5lJiJcRC";
       case "expedia":
-        return links.expedia;
+        return links.expedia || "https://expedia.tpk.lu/wUUxd1BI";
       case "gyg":
       case "getyourguide":
-        return links.getyourguide;
-      case "airalo":
-        return links.airalo;
-      case "saily":
-        return links.saily;
-      case "yesim":
-        return links.yesim;
       case "viator":
-        return `https://www.viator.com/searchResults/all?text=${q}`;
-      case "klook_esim":
-        return "https://www.klook.com/zh-TW/search/result/?query=New+Zealand+eSIM";
-      case "discovercars":
-        return "https://www.discovercars.com/new-zealand";
+      case "kkday":
+        return links.getyourguide || "https://getyourguide.tpk.lu/6HupJNot";
+      case "airalo":
+        return links.airalo || "https://airalo.tpk.lu/6vcPZlFF";
+      case "saily":
+        return links.saily || "https://saily.tpk.lu/u9oYyzqx";
+      case "yesim":
+        return links.yesim || "https://yesim.tpk.lu/avP6PK4b";
       default:
-        return links.trip;
+        return links.trip || "https://trip.tpk.lu/5lJiJcRC";
     }
   };
 
@@ -820,10 +776,10 @@
     { name: "Booking.com", trackingUrl: "https://booking.tpk.lu/lxERA9sG", fallbackUrl: "https://booking.tpk.lu/lxERA9sG" },
     { name: "Expedia", trackingUrl: "https://expedia.tpk.lu/wUUxd1BI", fallbackUrl: "https://expedia.tpk.lu/wUUxd1BI" },
     { name: "GetYourGuide", trackingUrl: "https://getyourguide.tpk.lu/6HupJNot", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
-    { name: "Agoda", trackingUrl: "", fallbackUrl: "https://www.agoda.com/country/new-zealand.html" },
-    { name: "KKday", trackingUrl: "", fallbackUrl: "https://www.kkday.com/zh-tw/country/new-zealand" },
-    { name: "Klook", trackingUrl: "", fallbackUrl: "https://www.klook.com/zh-TW/country/26-new-zealand-things-to-do/" },
-    { name: "Viator", trackingUrl: "", fallbackUrl: "https://www.viator.com/New-Zealand/d75-ttd" },
+    { name: "Agoda", trackingUrl: "", fallbackUrl: "https://booking.tpk.lu/lxERA9sG" },
+    { name: "KKday", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
+    { name: "Klook", trackingUrl: "", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
+    { name: "Viator", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
     { name: "Airalo", trackingUrl: "https://airalo.tpk.lu/6vcPZlFF", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
     { name: "Saily", trackingUrl: "https://saily.tpk.lu/u9oYyzqx", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" },
     { name: "Yesim", trackingUrl: "https://yesim.tpk.lu/avP6PK4b", fallbackUrl: "https://yesim.tpk.lu/avP6PK4b" }

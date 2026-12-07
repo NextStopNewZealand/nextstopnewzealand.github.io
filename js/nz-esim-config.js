@@ -6,6 +6,8 @@
 
 window.NZ_ESIM_CONFIG = {
   region: "New Zealand",
+  // 預留欄位：日後取得紐西蘭專屬 Klook eSIM 短連結後填入此處即可全站自動切換
+  klookEsimUrl: "",
   sectionTitleEn: "MOBILE CONNECTIVITY & eSIM",
   sectionTitleZh: "行動網路與 eSIM 現場筆記",
   introZh:
@@ -69,8 +71,8 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Klook eSIM",
       noteZh: "繁體中文介面與多元天數選擇，適合台灣、香港與亞洲出發旅人彈性搭配。",
       noteEn: "Traditional Chinese interface and flexible day-pass options for Asia departures.",
-      trackingUrl: "",
-      fallbackUrl: "https://www.klook.com/zh-TW/search/result/?query=New+Zealand+eSIM"
+      trackingUrl: (window.NSNZ_PARTNER_LINKS && window.NSNZ_PARTNER_LINKS.klookUrl) || "https://trip.tpk.lu/5lJiJcRC",
+      fallbackUrl: "https://trip.tpk.lu/5lJiJcRC"
     },
     {
       id: "nz-esim-airalo",
@@ -107,6 +109,9 @@ window.NZ_ESIM_CONFIG = {
 
 window.resolveNzEsimUrl = function (portal) {
   if (!portal) return "https://trip.tpk.lu/5lJiJcRC";
+  if (portal.id === "nz-esim-klook" && window.NZ_ESIM_CONFIG && (window.NZ_ESIM_CONFIG.klookEsimUrl || "").trim()) {
+    return window.NZ_ESIM_CONFIG.klookEsimUrl.trim();
+  }
   const tracked = (portal.trackingUrl || "").trim();
   return tracked || portal.fallbackUrl;
 };

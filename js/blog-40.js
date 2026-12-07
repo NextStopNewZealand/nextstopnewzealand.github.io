@@ -174,7 +174,7 @@
                   ? `<article class="lg:col-span-7 flex flex-col">
                       <a href="./article.html?slug=${encodeURIComponent(picks[0].slug)}" class="group flex flex-col h-full">
                         <div class="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] mb-5 rounded-none">
-                          <img src="${picks[0].img}" alt="${isZh ? picks[0].altZh : picks[0].altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" />
+                          <img src="${picks[0].img}" alt="${isZh ? picks[0].altZh : picks[0].altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                           ${favBtn(picks[0])}
                         </div>
                         <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E6260] mb-2">${getCatLabel(picks[0].cat, isZh)} · ${picks[0].date}</p>
@@ -192,7 +192,7 @@
                   <article class="flex flex-col w-full">
                     <a href="./article.html?slug=${encodeURIComponent(p.slug)}" class="group block">
                       <div class="relative w-full aspect-[16/9] overflow-hidden bg-[#F5F6F5] mb-3.5 rounded-none">
-                        <img src="${p.img}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" />
+                        <img src="${p.img}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                         ${favBtn(p)}
                       </div>
                       <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-1">${getCatLabel(p.cat, isZh)} · ${p.date}</p>
@@ -218,7 +218,7 @@
                 <article class="flex flex-col h-full rounded-none min-w-0">
                   <a href="${href}" class="group block">
                     <div class="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] mb-3.5 rounded-none">
-                      <img src="${a.img}" alt="${isZh ? a.altZh : a.altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" />
+                      <img src="${a.img}" alt="${isZh ? a.altZh : a.altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                       ${favBtn(a)}
                     </div>
                     <div class="flex items-center justify-between gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-1.5">
@@ -279,12 +279,75 @@
     const s3 = (art.sections && art.sections[2]) || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
     const s4 = (art.sections && art.sections[3]) || { headingZh: "", headingEn: "", bodyZh: "", bodyEn: "" };
 
+    // Auto-enrich unlinked high-intent keywords across all 47 articles (max 1 per keyword per article, never nesting inside existing <a>)
+    const PL = window.NSNZ_PARTNER_LINKS || {
+      booking: "https://booking.tpk.lu/lxERA9sG",
+      trip: "https://trip.tpk.lu/5lJiJcRC",
+      expedia: "https://expedia.tpk.lu/wUUxd1BI",
+      getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
+      airalo: "https://airalo.tpk.lu/6vcPZlFF",
+      saily: "https://saily.tpk.lu/u9oYyzqx",
+      yesim: "https://yesim.tpk.lu/avP6PK4b"
+    };
+    const linkCls = "underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0";
+    const zhRules = [
+      { key: "airalo", re: /Airalo/, url: PL.airalo },
+      { key: "saily", re: /Saily/, url: PL.saily },
+      { key: "yesim", re: /Yesim/, url: PL.yesim },
+      { key: "esim", re: /eSIM/, url: PL.airalo },
+      { key: "glacier", re: /(塔斯曼冰川|法蘭茲約瑟夫冰川|福斯冰川|直升機冰川|冰川健行|冰川直升機)/, url: PL.getyourguide },
+      { key: "thrill", re: /(高空彈跳|高空鞦韆|高空跳傘|噴射快艇)/, url: PL.getyourguide },
+      { key: "fjord", re: /(米佛峽灣|神奇峽灣)/, url: PL.getyourguide },
+      { key: "attractions", re: /(螢火蟲洞|哈比屯|天空纜車|觀星體驗|暗空觀星|賞鯨|海豚巡航)/, url: PL.getyourguide },
+      { key: "onsen", re: /(私人溫泉|峽谷私人溫泉|湖畔湯屋|溫泉)/, url: PL.getyourguide },
+      { key: "campervan", re: /(綠標露營車|露營車)/, url: PL.expedia },
+      { key: "car", re: /(自駕租車|租車|包車)/, url: PL.expedia },
+      { key: "flights", re: /(聯程機票|機場貴賓室|機票)/, url: PL.trip }
+    ];
+    const enRules = [
+      { key: "airalo", re: /\bAiralo\b/, url: PL.airalo },
+      { key: "saily", re: /\bSaily\b/, url: PL.saily },
+      { key: "yesim", re: /\bYesim\b/, url: PL.yesim },
+      { key: "esim", re: /\beSIM\b/, url: PL.airalo },
+      { key: "glacier", re: /\b(Tasman Glacier|Franz Josef Glacier|Fox Glacier|glacier heli-hike|glacier flight)\b/i, url: PL.getyourguide },
+      { key: "thrill", re: /\b(bungy|skydive|jet boat)\b/i, url: PL.getyourguide },
+      { key: "fjord", re: /\b(Milford Sound|Doubtful Sound)\b/i, url: PL.getyourguide },
+      { key: "attractions", re: /\b(Hobbiton|Skyline Gondola|stargazing|whale watching)\b/i, url: PL.getyourguide },
+      { key: "onsen", re: /\b(hot pools|Onsen Hot Pools)\b/i, url: PL.getyourguide },
+      { key: "campervan", re: /\b(campervan|sleepervan)\b/i, url: PL.expedia },
+      { key: "car", re: /\b(rental car|car hire)\b/i, url: PL.expedia },
+      { key: "flights", re: /\b(airport lounge|domestic flights)\b/i, url: PL.trip }
+    ];
+    const linkedKeys = new Set();
+    const enrichBody = (raw) => {
+      if (!raw) return "";
+      const rules = isZh ? zhRules : enRules;
+      const parts = String(raw).split(/(<a\b[^>]*>[\s\S]*?<\/a>|<[^>]+>)/gi);
+      return parts
+        .map((chunk) => {
+          if (!chunk || chunk.startsWith("<")) return chunk;
+          let out = chunk;
+          for (const r of rules) {
+            if (linkedKeys.has(r.key)) continue;
+            if (r.re.test(out)) {
+              linkedKeys.add(r.key);
+              out = out.replace(
+                r.re,
+                (m) => `<a href="${r.url}" target="_blank" rel="noopener noreferrer" class="${linkCls}">${m}</a>`
+              );
+            }
+          }
+          return out;
+        })
+        .join("");
+    };
+
     const editorialBodyHtml = `
       <!-- PHOTO 1: LEAD SPREAD + SECTION 1 (Left-Aligned Editorial Column) -->
       <div class="max-w-6xl mx-auto px-6 sm:px-8 mb-16">
         <figure class="w-full">
           <div class="relative aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-            <img src="${photos[0].url}" alt="${isZh ? photos[0].altZh : photos[0].altEn}" class="w-full h-full object-cover object-center rounded-none" />
+            <img src="${photos[0].url}" alt="${isZh ? photos[0].altZh : photos[0].altEn}" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center rounded-none" />
             ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-${art.slug}`, titleZh: art.titleZh, titleEn: art.titleEn, categoryZh: catLabel, categoryEn: getCatLabel(art.cat, false), pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
           </div>
           <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">
@@ -307,7 +370,7 @@
             </div>
             <section class="space-y-3">
               <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514]">${isZh ? s1.headingZh : s1.headingEn}</h2>
-              <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${isZh ? s1.bodyZh : s1.bodyEn}</p>
+              <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s1.bodyZh : s1.bodyEn)}</p>
             </section>
           </div>
         </div>
@@ -316,13 +379,13 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           <figure class="lg:col-span-7">
             <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-              <img src="${photos[1].url}" alt="${isZh ? photos[1].altZh : photos[1].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+              <img src="${photos[1].url}" alt="${isZh ? photos[1].altZh : photos[1].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
             <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[1].captionZh : photos[1].captionEn}</figcaption>
           </figure>
           <section class="lg:col-span-5 lg:pt-16 space-y-4">
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s2.headingZh : s2.headingEn}</h2>
-            <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${isZh ? s2.bodyZh : s2.bodyEn}</p>
+            <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s2.bodyZh : s2.bodyEn)}</p>
           </section>
         </div>
 
@@ -330,7 +393,7 @@
         <div class="space-y-12">
           <figure class="w-full">
             <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-              <img src="${photos[2].url}" alt="${isZh ? photos[2].altZh : photos[2].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+              <img src="${photos[2].url}" alt="${isZh ? photos[2].altZh : photos[2].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
             <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[2].captionZh : photos[2].captionEn}</figcaption>
           </figure>
@@ -340,7 +403,7 @@
             </blockquote>
             <section class="space-y-3">
               <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514]">${isZh ? s3.headingZh : s3.headingEn}</h2>
-              <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${isZh ? s3.bodyZh : s3.bodyEn}</p>
+              <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s3.bodyZh : s3.bodyEn)}</p>
             </section>
           </div>
         </div>
@@ -349,11 +412,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           <section class="lg:col-span-5 lg:order-1 space-y-4">
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">${isZh ? s4.headingZh : s4.headingEn}</h2>
-            <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${isZh ? s4.bodyZh : s4.bodyEn}</p>
+            <p class="text-sm sm:text-base text-[#141514]/85 leading-loose">${enrichBody(isZh ? s4.bodyZh : s4.bodyEn)}</p>
           </section>
           <figure class="lg:col-span-7 lg:order-2">
             <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-              <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+              <img src="${photos[3].url}" alt="${isZh ? photos[3].altZh : photos[3].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
             </div>
             <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[3].captionZh : photos[3].captionEn}</figcaption>
           </figure>
@@ -362,7 +425,7 @@
         <!-- PHOTO 5: CLOSING HORIZON SPREAD -->
         <figure class="w-full">
           <div class="aspect-[16/10] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-            <img src="${photos[4].url}" alt="${isZh ? photos[4].altZh : photos[4].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+            <img src="${photos[4].url}" alt="${isZh ? photos[4].altZh : photos[4].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
           </div>
           <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[4].captionZh : photos[4].captionEn}</figcaption>
         </figure>
@@ -375,13 +438,13 @@
                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end">
                    <figure class="lg:col-span-7">
                      <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                       <img src="${photos[5].url}" alt="${isZh ? photos[5].altZh : photos[5].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                       <img src="${photos[5].url}" alt="${isZh ? photos[5].altZh : photos[5].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                      </div>
                      <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[5].captionZh : photos[5].captionEn}</figcaption>
                    </figure>
                    <figure class="lg:col-span-5">
                      <div class="aspect-[4/5] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                       <img src="${photos[6].url}" alt="${isZh ? photos[6].altZh : photos[6].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                       <img src="${photos[6].url}" alt="${isZh ? photos[6].altZh : photos[6].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                      </div>
                      <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[6].captionZh : photos[6].captionEn}</figcaption>
                    </figure>
@@ -389,14 +452,14 @@
                  <!-- 8: Full-Width Panoramic Cinema Spread -->
                  <figure class="w-full">
                    <div class="aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                     <img src="${photos[7].url}" alt="${isZh ? photos[7].altZh : photos[7].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                     <img src="${photos[7].url}" alt="${isZh ? photos[7].altZh : photos[7].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                    </div>
                    <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? photos[7].captionZh : photos[7].captionEn}</figcaption>
                  </figure>
                  <!-- 9: Centered Gallery Print Finale -->
                  <figure class="max-w-4xl mx-auto">
                    <div class="aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                     <img src="${photos[8].url}" alt="${isZh ? photos[8].altZh : photos[8].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                     <img src="${photos[8].url}" alt="${isZh ? photos[8].altZh : photos[8].altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                    </div>
                    <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260] text-center">${isZh ? photos[8].captionZh : photos[8].captionEn}</figcaption>
                  </figure>
@@ -410,7 +473,7 @@
                               (p) => `
                                 <figure>
                                   <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                                    <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                                    <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                                   </div>
                                   <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? p.captionZh : p.captionEn}</figcaption>
                                 </figure>`
@@ -429,7 +492,7 @@
                      (p) => `
                        <figure>
                          <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                           <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                           <img src="${p.url}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                          </div>
                          <figcaption class="mt-3 text-[11px] tracking-[0.1em] text-[#5E6260]">${isZh ? p.captionZh : p.captionEn}</figcaption>
                        </figure>`
@@ -461,7 +524,7 @@
         return `
           <article class="flex flex-col h-full rounded-none min-w-0">
             <div class="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] mb-3.5 rounded-none">
-              <img src="${d.img}" alt="${d.nameEn} (${d.area}, New Zealand)" class="w-full h-full object-cover object-center rounded-none hover:scale-[1.03] transition-transform duration-700" loading="lazy" />
+              <img src="${d.img}" alt="${d.nameEn} (${d.area}, New Zealand)" class="w-full h-full object-cover object-center rounded-none hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
               ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-dining-${art.slug}-${dIdx}`, titleZh: `${d.nameEn}（${d.nameZh}）`, titleEn: d.nameEn, categoryZh: "餐廳與咖啡", categoryEn: "Dining & Coffee", pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
             </div>
             <div class="flex-1 flex flex-col gap-1">
@@ -486,10 +549,10 @@
       .map((st) => {
         const tripHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("trip_hotel", st.tripUrl, `${st.nameEn} ${st.regionEn}`)
-          : `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(`${st.nameEn} New Zealand`)}`;
+          : "https://trip.tpk.lu/5lJiJcRC";
         const bookingHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("booking", st.bookingUrl, `${st.nameEn} ${st.regionEn}`)
-          : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${st.nameEn} New Zealand`)}`;
+          : "https://booking.tpk.lu/lxERA9sG";
 
         return `
           <div class="pt-5 border-t border-[#E2E4E3] flex flex-col h-full min-w-0">
@@ -513,10 +576,10 @@
     // Module 3: Full-Bleed eSIM Banner + 4 Portals
     const esimPortals =
       (window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals) || [
-        { name: "Trip.com eSIM", fallbackUrl: "https://www.trip.com/things-to-do/list?keyword=New+Zealand+eSIM" },
-        { name: "Klook eSIM", fallbackUrl: "https://www.klook.com/zh-TW/search/result/?query=New+Zealand+eSIM" },
-        { name: "Airalo", fallbackUrl: "https://www.airalo.com/new-zealand-esim" },
-        { name: "Saily", fallbackUrl: "https://saily.com/esim-new-zealand/" }
+        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
+        { name: "Klook eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
+        { name: "Airalo", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
+        { name: "Saily", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" }
       ];
 
     const esimBtnsHtml = esimPortals
@@ -565,8 +628,8 @@
               ? (() => {
                   const lCfg = window.BLOG_LOUNGE_CONFIG || {};
                   const loungeHref = isZh
-                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://tw.trip.com/flights/"
-                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://www.trip.com/flights/";
+                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/5lJiJcRC"
+                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/5lJiJcRC";
                   return `
                   <section class="bg-[#F5F6F5] border border-[#E2E4E3] p-6 sm:p-8 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                     <div class="space-y-1.5 max-w-xl">
@@ -590,9 +653,9 @@
             art.slug === "flights-compare"
               ? (() => {
                   const isAsia = activeFlightTab === "asia";
-                  const tripAsiaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "asia", currentLang) : "https://www.trip.com/flights/to-new-zealand/";
-                  const tripWestUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "western", currentLang) : "https://www.trip.com/flights/to-new-zealand/";
-                  const expediaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("expedia", "western", currentLang) : "https://www.expedia.com/Flights-To-New-Zealand.d134.Travel-Guide-Flights";
+                  const tripAsiaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "asia", currentLang) : "https://trip.tpk.lu/5lJiJcRC";
+                  const tripWestUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "western", currentLang) : "https://trip.tpk.lu/5lJiJcRC";
+                  const expediaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("expedia", "western", currentLang) : "https://expedia.tpk.lu/wUUxd1BI";
                   return `
                   <section class="pt-12 border-t border-[#141514]/20">
                     <div class="text-center mb-10">
@@ -604,7 +667,7 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                       <div class="lg:col-span-5">
                         <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
-                          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="New Zealand alpine cloudscape and flight approach" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="New Zealand alpine cloudscape and flight approach" class="w-full h-full object-cover object-center rounded-none" loading="lazy" decoding="async" />
                         </div>
                       </div>
                       <div class="lg:col-span-7 space-y-6">
@@ -704,7 +767,7 @@
             src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85"
             alt="New Zealand alpine highway mobile connectivity"
             class="absolute inset-0 w-full h-full object-cover object-center rounded-none"
-            loading="lazy"
+            loading="lazy" decoding="async"
           />
           <div class="absolute inset-0 bg-gradient-to-b from-[#141514]/75 via-[#141514]/65 to-[#141514]/80"></div>
           <div class="relative z-10 max-w-4xl mx-auto px-6 py-12 text-center text-white space-y-5">

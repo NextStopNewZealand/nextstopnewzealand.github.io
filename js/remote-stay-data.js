@@ -533,8 +533,8 @@ window.REMOTE_ESIM = {
       descEn: "Local NZ network coverage with one-tap app setup and easy top-ups.",
       ctaZh: "查看 Airalo 方案",
       ctaEn: "Explore Airalo Plans",
-      urlZh: "https://www.airalo.com/zh-TW/new-zealand-esim?subid=nsnz_remote_airalo_zh",
-      urlEn: "https://www.airalo.com/new-zealand-esim?subid=nsnz_remote_airalo_en"
+      urlZh: "https://airalo.tpk.lu/6vcPZlFF",
+      urlEn: "https://airalo.tpk.lu/6vcPZlFF"
     },
     {
       brand: "Trip.com eSIM",
@@ -544,8 +544,8 @@ window.REMOTE_ESIM = {
       descEn: "Clear daily and total data tiers managed alongside flights and stays.",
       ctaZh: "查看 Trip.com 方案",
       ctaEn: "Explore Trip.com eSIM",
-      urlZh: "https://tw.trip.com/things-to-do/search?keyword=%E7%B4%90%E8%A5%BF%E8%98%AD%20eSIM&subid=nsnz_remote_trip_esim_zh",
-      urlEn: "https://www.trip.com/things-to-do/search?keyword=New%20Zealand%20eSIM&subid=nsnz_remote_trip_esim_en"
+      urlZh: "https://trip.tpk.lu/5lJiJcRC",
+      urlEn: "https://trip.tpk.lu/5lJiJcRC"
     },
     {
       brand: "Klook eSIM",
@@ -555,8 +555,8 @@ window.REMOTE_ESIM = {
       descEn: "Instant QR activation with both New Zealand and NZ-Australia options.",
       ctaZh: "查看 Klook 方案",
       ctaEn: "Explore Klook eSIM",
-      urlZh: "https://www.klook.com/zh-TW/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%AD%20eSIM",
-      urlEn: "https://www.klook.com/search/result/?query=New%20Zealand%20eSIM"
+      urlZh: "https://trip.tpk.lu/5lJiJcRC",
+      urlEn: "https://trip.tpk.lu/5lJiJcRC"
     }
   ]
 };

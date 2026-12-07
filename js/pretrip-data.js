@@ -132,7 +132,7 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "Ensure your passport remains valid at least 3 months beyond your planned departure from New Zealand.",
     ctaZh: "線上護照換發與代辦查詢",
     ctaEn: "Check Passport Renewal Services",
-    urlZh: "https://www.klook.com/zh-TW/search/result/?query=%E8%AD%B7%E7%85%A7%E4%BB%A3%E8%BE%A6",
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
     urlEn: "https://www.boca.gov.tw/mp-2.html"
   },
   {
@@ -145,8 +145,8 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "Compare open-jaw routes into Auckland, Christchurch, or Queenstown across long-haul carriers.",
     ctaZh: "Trip.com 查詢紐西蘭機票",
     ctaEn: "Search New Zealand Flights on Trip.com",
-    urlZh: "https://tw.trip.com/flights/?subid=nsnz_pretrip_flights_zh",
-    urlEn: "https://www.trip.com/flights/?subid=nsnz_pretrip_flights_en"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   {
     num: "03",
@@ -158,8 +158,8 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "Install before boarding for instant arrival data while keeping your home SIM active; pair with offline maps in alpine passes.",
     ctaZh: "查看紐西蘭 eSIM 流量方案",
     ctaEn: "Explore New Zealand eSIM Plans",
-    urlZh: "https://www.airalo.com/zh-TW/new-zealand-esim?subid=nsnz_pretrip_esim_zh",
-    urlEn: "https://www.airalo.com/new-zealand-esim?subid=nsnz_pretrip_esim_en"
+    urlZh: "https://airalo.tpk.lu/6vcPZlFF",
+    urlEn: "https://airalo.tpk.lu/6vcPZlFF"
   },
   {
     num: "04",
@@ -184,8 +184,8 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "After an overnight flight, consider a private airport transfer on Day 1 and pick up your rental vehicle fresh the next morning.",
     ctaZh: "預約機場接送與租車方案",
     ctaEn: "Book Airport Transfer & Car Hire",
-    urlZh: "https://www.discovercars.com/zh/new-zealand?subid=nsnz_pretrip_car_zh",
-    urlEn: "https://www.discovercars.com/new-zealand?subid=nsnz_pretrip_car_en"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   {
     num: "06",

@@ -136,10 +136,10 @@
 
             const tripHref = window.resolveHotelTripUrl
               ? window.resolveHotelTripUrl(h.tripUrl || h.tpTripUrl, h.nameEn || h.nameZh, h.townEn || "")
-              : `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(`${h.nameEn || h.nameZh} New Zealand`)}`;
+              : "https://trip.tpk.lu/5lJiJcRC";
             const bookingHref = window.resolveHotelBookingUrl
               ? window.resolveHotelBookingUrl(h.bookingUrl || h.tpBookingUrl, h.nameEn || h.nameZh, h.townEn || "")
-              : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${h.nameEn || h.nameZh} New Zealand`)}`;
+              : "https://booking.tpk.lu/lxERA9sG";
 
             return `
               <div class="flex flex-col gap-3 h-full">
@@ -157,8 +157,9 @@
                     }
                   </div>
                   <h4 class="font-serif-editorial text-lg font-semibold text-[#141514] leading-snug">
-                    ${isZh ? h.nameZh : h.nameEn}
+                    ${h.nameEn}
                   </h4>
+                  ${isZh ? `<p class="text-[11px] tracking-[0.06em] text-[#5E6260] mt-0.5">${h.nameZh}</p>` : ""}
                   <p class="mt-1.5 text-xs text-[#5E6260] leading-relaxed">${oneLine}</p>
                 </div>
                 <div class="mt-auto pt-3 border-t border-[#E2E4E3] flex flex-wrap items-center gap-2.5">

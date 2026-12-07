@@ -87,8 +87,8 @@ window.LOCALS_CORNERS = [
         noteZh: "由哥德式石造歷史建築改建，距離利特爾頓港口隧道僅 20 分鐘車程，兼具靜謐書房氛圍與都會便利性。",
         noteEn: "Set inside heritage Gothic stone buildings 20 minutes from the Lyttelton tunnel, pairing quiet library charm with city ease.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_observatory_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=The+Observatory+Hotel+Christchurch&subid=nsnz_locals_observatory_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "海港微風歷史民宿",
@@ -98,8 +98,8 @@ window.LOCALS_CORNERS = [
         noteZh: "步行可達週六市集與渡輪碼頭，陽台面向火山港灣，早晨能直接聽見海鳥與渡輪鳴笛聲。",
         noteEn: "Walking distance to the Saturday market and ferry wharf, with harbour-facing decks overlooking volcanic hills.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_lyttelton_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Lyttelton+Christchurch&subid=nsnz_locals_lyttelton_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "薩姆納海濱家庭公寓",
@@ -109,8 +109,8 @@ window.LOCALS_CORNERS = [
         noteZh: "步行 2 分鐘即達平緩沙灘與兒童遊戲場，雙臥室公寓配備完整廚房、洗烘衣機與安全停車位，帶孩子長住極為順手。",
         noteEn: "Two minutes from calm sandy shores and playgrounds, with two-bedroom kitchens, in-unit laundry, and easy parking for families.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_sumner_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Sumner+Beach+Christchurch&subid=nsnz_locals_sumner_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   },
@@ -139,8 +139,8 @@ window.LOCALS_CORNERS = [
         noteZh: "被葡萄園與牧場環繞的靜謐莊園，車程 5 分鐘即達河畔市集，適合偏好安靜鄉間夜晚的雙人旅人。",
         noteEn: "Surrounded by vineyards and pasture five minutes from the riverside market, ideal for quiet country evenings.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_matakana_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Matakana+Auckland&subid=nsnz_locals_matakana_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "普洛瑪海灣靜謐旅宿",
@@ -150,8 +150,8 @@ window.LOCALS_CORNERS = [
         noteZh: "獨立酒莊別墅擁有開闊草坪與落地窗景，鄰近塔瓦拉努伊半島入口，私密感與設計質感兼具。",
         noteEn: "Standalone vineyard villas with wide lawns and floor-to-ceiling views right along the road to Tāwharanui.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_plume_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Plume+Villas+Matakana&subid=nsnz_locals_plume_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "歐馬哈沙灘別墅旅宿",
@@ -161,8 +161,8 @@ window.LOCALS_CORNERS = [
         noteZh: "步行可達溫和沙灘與社區網球場，屋內附設全套廚房、洗烘衣機與圍籬庭院，讓孩子在戶外草地自在活動。",
         noteEn: "Steps from gentle surf with full family kitchens, laundry, and fenced grassy decks where kids can play safely.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_omaha_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Omaha+Beach+New+Zealand&subid=nsnz_locals_omaha_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   },
@@ -191,8 +191,8 @@ window.LOCALS_CORNERS = [
         noteZh: "座落於半島稜線花園之中，黃昏可俯瞰整片奧塔哥海港光影，清晨開車下切沙蠅灣僅需十分鐘。",
         noteEn: "Positioned along the peninsula ridge gardens with sweeping harbour views, ten minutes from Sandfly Bay.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_larnach_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Larnach+Lodge+Dunedin&subid=nsnz_locals_larnach_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "半島海灣靜謐旅宿",
@@ -202,8 +202,8 @@ window.LOCALS_CORNERS = [
         noteZh: "愛德華時期歷史洋房改建，保有老木作壁爐與安靜書室，呈現南島老城溫潤的居住氣質。",
         noteEn: "Restored Edwardian residence with timber fireplaces and quiet sitting rooms reflecting Dunedin's heritage.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_fletcher_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Fletcher+Lodge+Dunedin&subid=nsnz_locals_fletcher_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "聖克萊爾海濱家庭套房",
@@ -213,8 +213,8 @@ window.LOCALS_CORNERS = [
         noteZh: "正對海濱步道與季節性溫水海水泳池，家庭房型寬敞並附簡易廚房與洗衣協助，傍晚散步看海浪極為安心。",
         noteEn: "Right on the flat oceanfront esplanade near the saltwater pool, offering spacious family suites and easy dining.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_stclair_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Hotel+St+Clair+Dunedin&subid=nsnz_locals_stclair_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   },
@@ -243,8 +243,8 @@ window.LOCALS_CORNERS = [
         noteZh: "步行數分鐘即可抵達石化森林與海豚灣，夜晚幾乎無光害，推門就能仰望清晰銀河。",
         noteEn: "Minutes on foot from the petrified forest and Porpoise Bay, with remarkably dark night skies.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_curiobay_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Curio+Bay+Catlins&subid=nsnz_locals_curiobay_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "莫希納海岸景觀別墅",
@@ -254,8 +254,8 @@ window.LOCALS_CORNERS = [
         noteZh: "隱藏在原生森林與牧場之間的獨棟生態木屋，清晨常有鐘鳥與原生鴿停駐在木棧露台前。",
         noteEn: "Secluded eco-cottages tucked into regenerating native bush where bellbirds and kererū visit morning decks.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_mohua_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Catlins+Mohua+Park&subid=nsnz_locals_mohua_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "卡卡角海景家庭小屋",
@@ -265,8 +265,8 @@ window.LOCALS_CORNERS = [
         noteZh: "面向平緩海灣並緊鄰兒童遊樂草地，獨立單位附完整廚房、洗衣設備與暖氣，距努蓋特角燈塔僅 10 分鐘車程。",
         noteEn: "Overlooking a sheltered bay beside a village playground, with full family kitchens, laundry, and 10-minute access to Nugget Point.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_kakapoint_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Kaka+Point+Catlins&subid=nsnz_locals_kakapoint_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   },
@@ -295,8 +295,8 @@ window.LOCALS_CORNERS = [
         noteZh: "坐落於開闊牧場與海灘之間，遠離主幹道車聲，適合渴望徹底安靜閱讀與看海的旅人。",
         noteEn: "Nestled between open valley pasture and the beach, completely removed from main-road traffic.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_okains_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Okains+Bay+Banks+Peninsula&subid=nsnz_locals_okains_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "阿卡羅阿法式歷史旅宿",
@@ -306,8 +306,8 @@ window.LOCALS_CORNERS = [
         noteZh: "保留法式小鎮木構建築比例，步行可至海港碼頭，同時方便當日往返東部奧凱恩斯灣與勒邦斯灣。",
         noteEn: "Classic French-settled village architecture within walking distance of the harbour and an easy drive over the ridge.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_akaroa_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Akaroa+Banks+Peninsula&subid=nsnz_locals_akaroa_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "班克斯半島海港家庭別墅",
@@ -317,8 +317,8 @@ window.LOCALS_CORNERS = [
         noteZh: "位於平緩海濱旁，雙房家庭套房附全套廚房與洗烘衣機，推開門即可帶孩子沿港灣散步並就近採買生鮮。",
         noteEn: "Flat harbourfront setting with two-bedroom family suites, full kitchens, laundry, and easy walks to village groceries.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_akaroafam_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Akaroa+Waterfront+Motels&subid=nsnz_locals_akaroafam_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   },
@@ -347,8 +347,8 @@ window.LOCALS_CORNERS = [
         noteZh: "位處高點俯瞰半月灣，館內附設口碑極佳的在地海鮮餐桌，結束烏爾瓦島健行後無須再外出覓食。",
         noteEn: "Overlooking Halfmoon Bay with an acclaimed local seafood dining room, ideal after a day on Ulva Island.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_churchhill_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Church+Hill+Boutique+Lodge+Stewart+Island&subid=nsnz_locals_churchhill_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "史都華島靜謐海景莊園",
@@ -358,8 +358,8 @@ window.LOCALS_CORNERS = [
         noteZh: "被原生灌木花園環繞，清晨在陽台吃早餐時就能看見卡卡鸚鵡與圖伊鳥在樹梢活動。",
         noteEn: "Surrounded by native garden bush where kākā parrots and tūī regularly visit the breakfast deck.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_stewartlodge_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Stewart+Island+Lodge&subid=nsnz_locals_stewartlodge_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "海灣家庭木屋公寓",
@@ -369,8 +369,8 @@ window.LOCALS_CORNERS = [
         noteZh: "步行 3 分鐘即達渡輪碼頭與超市，獨立家庭套房附完整廚房、洗衣機與寬敞玄關，方便整理雨衣與登山鞋。",
         noteEn: "Three minutes from the ferry and store, offering full family kitchens, laundry, and practical gear-drying space.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_baymotel_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Bay+Motel+Stewart+Island&subid=nsnz_locals_baymotel_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   },
@@ -399,8 +399,8 @@ window.LOCALS_CORNERS = [
         noteZh: "隱身於火山湖半島尖端，從落地窗望出去即是原生森林與澄澈湖面，是北島最具代表性的靜謐湖畔旅宿之一。",
         noteEn: "Tucked onto a quiet Lake Tarawera peninsula with native forest views and calm volcanic-lake mornings.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_solitaire_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Solitaire+Lodge+Lake+Tarawera&subid=nsnz_locals_solitaire_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "羅托魯瓦森林溫泉旅宿",
@@ -410,8 +410,8 @@ window.LOCALS_CORNERS = [
         noteZh: "歷史莊園坐擁私人湖畔碼頭與森林步道，結束雨林健行後可回到園區泡湯放鬆。",
         noteEn: "Heritage lakefront estate with private jetty and forested grounds for unwinding after a rainforest walk.",
         isFamilyPick: false,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_onthepoint_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=On+The+Point+Lake+Rotorua&subid=nsnz_locals_onthepoint_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       },
       {
         nameZh: "藍湖畔家庭度假小屋",
@@ -421,8 +421,8 @@ window.LOCALS_CORNERS = [
         noteZh: "正對平緩的藍湖沙灘與森林單車道，獨棟家庭別墅附廚房、洗衣間與開闊安全草地，極受當地親子家庭喜愛。",
         noteEn: "Across from calm Blue Lake beaches and forest bike paths, with self-contained family villas, laundry, and open lawns.",
         isFamilyPick: true,
-        tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_locals_bluelake_trip",
-        tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Lake+Tikitapu+Rotorua&subid=nsnz_locals_bluelake_booking"
+        tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+        tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
       }
     ]
   }

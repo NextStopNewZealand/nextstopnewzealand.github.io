@@ -237,7 +237,7 @@ window.JOURNEYS_ROUTE_TABS = [
           name: stayName,
           noteZh: stayNoteZh,
           noteEn: stayNoteEn,
-          url: `https://www.booking.com/searchresults.html?ss=${q}&subid=nsnz_route_${day.toLowerCase().replace(/\s+/g, "")}`
+          url: "https://booking.tpk.lu/lxERA9sG"
         }
       },
       extra || {}
@@ -256,8 +256,8 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 1", "皇后鎮至瓦納卡湖畔", "Queenstown to Lake Wānaka", "翻越皇冠山脈抵達瓦納卡湖，傍晚沿湖濱散步看孤獨樹日落。", "Cross Crown Range into Wānaka for a quiet lakefront sunset.", "Edgewater Lake Wānaka", "陽台正對湖濱步道與晨霧。", "Balconies facing the calm lakefront track.", {
           inlineZh: "預約瓦納卡湖畔遊船與日落體驗",
           inlineEn: "Book Wānaka Lake Sunset Cruise",
-          inlineUrlZh: "https://www.klook.com/zh-TW/search/result/?query=%E7%93%A6%E7%B4%8D%E5%8D%A1",
-          inlineUrlEn: "https://www.getyourguide.com/s/?q=Wanaka+New+Zealand"
+          inlineUrlZh: "https://trip.tpk.lu/5lJiJcRC",
+          inlineUrlEn: "https://getyourguide.tpk.lu/6HupJNot"
         }),
         d("Day 2", "瓦納卡山徑與酒莊午後", "Wānaka Ridge & Winery", "清晨走訪熨斗山步道俯瞰湖景，午後在 Rippon 酒莊品飲黑皮諾。", "Morning Mt Iron walk followed by lakeside pinot noir tasting.", "Edgewater Lake Wānaka", "連住第二晚免搬行李，輕鬆享受慢活。", "Stay a second night without packing."),
         d("Day 3", "瓦納卡至箭鎮與吉布斯頓谷", "Wānaka to Arrowtown", "漫步箭鎮歷史木屋街區，午後搭專車走訪吉布斯頓谷洞穴酒窖。", "Stroll historic Arrowtown and visit Gibbston Valley wine caves.", "Millbrook Resort", "山谷裡的莊園套房與日式湯泉。", "Quiet valley suites with Japanese hot pools."),
@@ -268,9 +268,9 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 8", "蒂卡波湖至基督城賦歸", "Tekapo to Christchurch", "途經傑拉爾丁小鎮買手工起司與咖啡，午後從容抵達基督城機場。", "Stop in Geraldine for artisan cheese before flying out of Christchurch.", "The Observatory Hotel Christchurch", "若晚班機或續住一晚，步行可達藝術區。", "Ideal heritage city stay if extending a night.")
       ],
       topStays: [
-        { name: "Edgewater Lake Wānaka", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Lake%20Okareka%20Cottage.jpg", noteZh: "瓦納卡湖岸零距離水景公寓，情侶晨間散步首選。", noteEn: "Direct Wānaka lakefront suites ideal for quiet couple mornings.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_top_edgewater_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Edgewater+Lake+Wanaka&subid=nsnz_top_edgewater_booking" },
-        { name: "Millbrook Resort", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Millbrook%20Resort.jpg", noteZh: "箭鎮山谷莊園與日式湯泉，鄰近中奧塔哥酒鄉。", noteEn: "Arrowtown alpine estate with Japanese hot pools near wineries.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_top_millbrook_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Millbrook+Resort+Arrowtown&subid=nsnz_top_millbrook_booking" },
-        { name: "The Hermitage Hotel Mount Cook", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Hermitage%20Hotel%20Mount%20Cook.jpg", noteZh: "整面落地窗正對庫克山雪峰，南島最具代表性一夜。", noteEn: "Unobstructed glass views onto Aoraki / Mount Cook.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_top_hermitage_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=The+Hermitage+Hotel+Mount+Cook&subid=nsnz_top_hermitage_booking" }
+        { name: "Edgewater Lake Wānaka", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Lake%20Okareka%20Cottage.jpg", noteZh: "瓦納卡湖岸零距離水景公寓，情侶晨間散步首選。", noteEn: "Direct Wānaka lakefront suites ideal for quiet couple mornings.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "Millbrook Resort", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Millbrook%20Resort.jpg", noteZh: "箭鎮山谷莊園與日式湯泉，鄰近中奧塔哥酒鄉。", noteEn: "Arrowtown alpine estate with Japanese hot pools near wineries.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "The Hermitage Hotel Mount Cook", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Hermitage%20Hotel%20Mount%20Cook.jpg", noteZh: "整面落地窗正對庫克山雪峰，南島最具代表性一夜。", noteEn: "Unobstructed glass views onto Aoraki / Mount Cook.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" }
       ]
     },
     {
@@ -284,8 +284,8 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 1", "奧克蘭落地休整", "Auckland Arrival", "機場專車直達市區公寓，下午在海港與水族館輕鬆調整時差。", "Private transfer to city apartments and an easy harbour walk.", "Quest on Queen Serviced Apartments", "雙臥室附廚房與洗衣機，落地最省心。", "Two-bedroom family kitchen and laundry.", {
           inlineZh: "預訂奧克蘭機場專車與海港水族館",
           inlineEn: "Book Auckland Airport Transfer & Aquarium",
-          inlineUrlZh: "https://www.klook.com/zh-TW/search/result/?query=%E5%A5%A7%E5%85%8B%E8%98%AD%E6%B0%B4%E6%97%8F%E9%A4%A8",
-          inlineUrlEn: "https://www.getyourguide.com/s/?q=Auckland+Sea+Life+Aquarium"
+          inlineUrlZh: "https://trip.tpk.lu/5lJiJcRC",
+          inlineUrlEn: "https://getyourguide.tpk.lu/6HupJNot"
         }),
         d("Day 2", "奧克蘭至哈比屯與羅托魯瓦", "Auckland to Hobbiton & Rotorua", "上午走進哈比屯電影村袋底洞，傍晚抵達羅托魯瓦泡天然地熱池。", "Visit Hobbiton Movie Set before soaking in Rotorua's thermal pools.", "Sudima Lake Rotorua", "館內附地熱恆溫泳池與寬敞家庭房。", "On-site geothermal heated pool for kids."),
         d("Day 3", "愛歌頓牧場與紅木森林吊橋", "Agrodome Farm & Redwoods", "上午看剪羊毛與親手餵草泥馬，下午走平緩的紅木森林樹冠吊橋。", "Morning sheep farm tour and gentle Redwood Treewalk.", "Sudima Lake Rotorua", "連住湖畔免換房，晚餐散步即達。", "Second night lakeside without repacking."),
@@ -298,9 +298,9 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 10", "蒂阿瑙至皇后鎮機場賦歸", "Te Anau to Queenstown Airport", "從容北返皇后鎮機場搭機，結束不趕路的親子南北島之旅。", "Easy morning drive back to Queenstown Airport.", "The Rees Hotel Queenstown", "若搭隔日早班機，距機場僅 10 分鐘。", "10 minutes from airport if staying an extra night.")
       ],
       topStays: [
-        { name: "Hilton Lake Taupo", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Hilton%20Lake%20Taupo.jpg", noteZh: "天然地熱戶外泳池與寬敞家庭套房，北島親子首選。", noteEn: "Geothermal outdoor pool and generous family suites in Taupō.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_fam_taupo_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Hilton+Lake+Taupo&subid=nsnz_fam_taupo_booking" },
-        { name: "Millbrook Resort", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Millbrook%20Resort.jpg", noteZh: "雙臥室別墅附廚房、洗衣機與大片安全草地。", noteEn: "Two-bedroom villas with kitchens, laundry, and safe open lawns.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_fam_millbrook_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Millbrook+Resort+Arrowtown&subid=nsnz_fam_millbrook_booking" },
-        { name: "Distinction Te Anau Hotel & Villas", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Distinction%20Te%20Anau%20Hotel%20%26%20Villas.jpg", noteZh: "峽灣門戶湖畔家庭別墅，帶孩子走米爾福德最輕鬆。", noteEn: "Lakeside family villas at Fiordland's doorstep.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_fam_teanau_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Distinction+Te+Anau+Hotel&subid=nsnz_fam_teanau_booking" }
+        { name: "Hilton Lake Taupo", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Hilton%20Lake%20Taupo.jpg", noteZh: "天然地熱戶外泳池與寬敞家庭套房，北島親子首選。", noteEn: "Geothermal outdoor pool and generous family suites in Taupō.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "Millbrook Resort", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Millbrook%20Resort.jpg", noteZh: "雙臥室別墅附廚房、洗衣機與大片安全草地。", noteEn: "Two-bedroom villas with kitchens, laundry, and safe open lawns.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "Distinction Te Anau Hotel & Villas", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Distinction%20Te%20Anau%20Hotel%20%26%20Villas.jpg", noteZh: "峽灣門戶湖畔家庭別墅，帶孩子走米爾福德最輕鬆。", noteEn: "Lakeside family villas at Fiordland's doorstep.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" }
       ]
     },
     {
@@ -314,8 +314,8 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 1", "基督城藝術區與雅芳河", "Christchurch Arts Precinct", "漫步植物園、獨立咖啡館與 Tūranga 圖書館，展開獨旅節奏。", "Explore Botanic Gardens, specialty coffee, and Tūranga Library.", "The Observatory Hotel Christchurch", "步行可達咖啡館與超市，安全感極佳。", "Walkable heritage design hotel in the Arts Centre.", {
           inlineZh: "預訂基督城雅芳河撐篙與城市電車",
           inlineEn: "Book Christchurch Punting & Tram",
-          inlineUrlZh: "https://www.klook.com/zh-TW/search/result/?query=%E5%9F%BA%E7%9D%A3%E5%9F%8E",
-          inlineUrlEn: "https://www.getyourguide.com/s/?q=Christchurch+New+Zealand"
+          inlineUrlZh: "https://trip.tpk.lu/5lJiJcRC",
+          inlineUrlEn: "https://getyourguide.tpk.lu/6HupJNot"
         }),
         d("Day 2", "基督城至蒂卡波湖", "Christchurch to Lake Tekapo", "駛入麥肯齊盆地，傍晚獨自散步湖畔等待粉紫晚霞與繁星。", "Drive into Mackenzie Basin for pastel dusk light and stars.", "Peppers Bluewater Resort Tekapo", "安靜面湖房型，夜觀銀河步程即達。", "Quiet lake-view rooms steps from dark skies."),
         d("Day 3", "蒂卡波至庫克山胡克谷步道", "Tekapo to Hooker Valley", "完成三小時胡克谷往返步道，感受冰川湖浮冰的純粹安靜。", "Walk the 3-hour Hooker Valley Track in unhurried solitude.", "The Hermitage Hotel Mount Cook", "步道歸來直接於館內餐廳與雪山大廳休息。", "Seamless trail access and alpine dining."),
@@ -325,9 +325,9 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 7", "法蘭克頓湖畔咖啡與賦歸", "Frankton Coffee & Departure", "清晨在百年湖畔木屋喝杯 Flat White，悠閒前往機場搭機。", "Morning flat white at The Boatshed before your flight.", "The Rees Hotel Queenstown", "距皇后鎮機場僅十分鐘車程。", "Ten minutes from Queenstown Airport.")
       ],
       topStays: [
-        { name: "The Observatory Hotel Christchurch", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/The%20Observatory%20Hotel%20Christchurch.jpg", noteZh: "基督城哥德式石造設計旅店，獨旅安全便利。", noteEn: "Gothic heritage design hotel ideal for solo arrivals.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_solo_obs_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=The+Observatory+Hotel+Christchurch&subid=nsnz_solo_obs_booking" },
-        { name: "Aoraki Mount Cook Alpine Lodge", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Aoraki%20Mount%20Cook%20Alpine%20Lodge.jpg", noteZh: "溫潤木造山屋與雪峰窗景，深受獨行健行者喜愛。", noteEn: "Warm timber lodge with alpine views for solo hikers.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_solo_mtcook_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Aoraki+Mount+Cook+Alpine+Lodge&subid=nsnz_solo_mtcook_booking" },
-        { name: "The Rees Hotel Queenstown", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Rees%20Hotel%20Queenstown.jpg", noteZh: "避開喧鬧的湖岸藏書室與陽台，獨處質感極佳。", noteEn: "Quiet lakeside suites and library lounge away from crowds.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_solo_rees_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=The+Rees+Hotel+Queenstown&subid=nsnz_solo_rees_booking" }
+        { name: "The Observatory Hotel Christchurch", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/The%20Observatory%20Hotel%20Christchurch.jpg", noteZh: "基督城哥德式石造設計旅店，獨旅安全便利。", noteEn: "Gothic heritage design hotel ideal for solo arrivals.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "Aoraki Mount Cook Alpine Lodge", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Aoraki%20Mount%20Cook%20Alpine%20Lodge.jpg", noteZh: "溫潤木造山屋與雪峰窗景，深受獨行健行者喜愛。", noteEn: "Warm timber lodge with alpine views for solo hikers.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "The Rees Hotel Queenstown", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Rees%20Hotel%20Queenstown.jpg", noteZh: "避開喧鬧的湖岸藏書室與陽台，獨處質感極佳。", noteEn: "Quiet lakeside suites and library lounge away from crowds.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" }
       ]
     },
     {
@@ -341,8 +341,8 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 1", "基督城抵達與市區整裝", "Christchurch Arrival", "取車採買物資，午後在雅芳河與植物園輕鬆展開南島大環線。", "Pick up your car, stock up, and stroll the Botanic Gardens.", "The George Christchurch", "正對海格利公園，停車與出發順暢。", "Facing Hagley Park with easy departure.", {
           inlineZh: "預訂 TranzAlpine 高山火車或南島租車",
           inlineEn: "Explore TranzAlpine & South Island Tours",
-          inlineUrlZh: "https://www.klook.com/zh-TW/search/result/?query=%E9%98%BF%E7%91%9F%E9%9A%98%E5%8F%A3",
-          inlineUrlEn: "https://www.getyourguide.com/s/?q=Arthurs+Pass+New+Zealand"
+          inlineUrlZh: "https://trip.tpk.lu/5lJiJcRC",
+          inlineUrlEn: "https://getyourguide.tpk.lu/6HupJNot"
         }),
         d("Day 2", "亞瑟隘口至霍基蒂卡", "Arthur's Pass to Hokitika", "翻越 73 號高山公路走訪城堡山與飛瀑，傍晚在西岸看塔斯曼海落日。", "Cross SH73 via Castle Hill to Hokitika's Tasman sunset.", "Beachfront Hotel Hokitika", "緊鄰海灘與玉石小鎮中心。", "Directly on Hokitika's oceanfront."),
         d("Day 3", "霍基蒂卡峽谷至法蘭茲約瑟夫", "Hokitika Gorge to Franz Josef", "探訪乳藍色的霍基蒂卡峽谷，午後抵達溫帶雨林冰川小鎮。", "Walk Hokitika Gorge before arriving in glacier country.", "Te Waonui Forest Retreat", "隱身西岸雨林樹冠中的靜謐莊園。", "Five-star rainforest canopy retreat."),
@@ -359,9 +359,9 @@ window.JOURNEYS_ROUTE_TABS = [
         d("Day 14", "蒂卡波湖返抵基督城賦歸", "Tekapo to Christchurch", "最後一眼好牧羊人教堂湖景，午後從容返回基督城還車搭機。", "Final lake views before returning to Christchurch Airport.", "The Observatory Hotel Christchurch", "若續住一晚，步行可達市中心。", "Walkable city base if extending.")
       ],
       topStays: [
-        { name: "Te Waonui Forest Retreat", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Rainforest%20Retreat.jpg", noteZh: "西岸溫帶雨林樹冠莊園，冰川健行後最療癒。", noteEn: "West Coast rainforest canopy sanctuary near the glaciers.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_cls_tewaonui_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Te+Waonui+Forest+Retreat&subid=nsnz_cls_tewaonui_booking" },
-        { name: "Fiordland Lodge Te Anau", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/Fiordland%20Lodge%20Te%20Anau.jpg", noteZh: "巨木樑柱與湖景大廳，進入峽灣最從容的基地。", noteEn: "Monumental timber lodge at Fiordland's gateway.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_cls_fiordland_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=Fiordland+Lodge+Te+Anau&subid=nsnz_cls_fiordland_booking" },
-        { name: "The Hermitage Hotel Mount Cook", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Hermitage%20Hotel%20Mount%20Cook.jpg", noteZh: "正對庫克山雪峰，為十四天南島環線畫下高潮。", noteEn: "Direct summit views crowning a 14-day South Island loop.", tripUrl: "https://www.trip.com/hotels/?subid=nsnz_cls_hermitage_trip", bookingUrl: "https://www.booking.com/searchresults.html?ss=The+Hermitage+Hotel+Mount+Cook&subid=nsnz_cls_hermitage_booking" }
+        { name: "Te Waonui Forest Retreat", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Rainforest%20Retreat.jpg", noteZh: "西岸溫帶雨林樹冠莊園，冰川健行後最療癒。", noteEn: "West Coast rainforest canopy sanctuary near the glaciers.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "Fiordland Lodge Te Anau", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/Fiordland%20Lodge%20Te%20Anau.jpg", noteZh: "巨木樑柱與湖景大廳，進入峽灣最從容的基地。", noteEn: "Monumental timber lodge at Fiordland's gateway.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { name: "The Hermitage Hotel Mount Cook", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Hermitage%20Hotel%20Mount%20Cook.jpg", noteZh: "正對庫克山雪峰，為十四天南島環線畫下高潮。", noteEn: "Direct summit views crowning a 14-day South Island loop.", tripUrl: "https://trip.tpk.lu/5lJiJcRC", bookingUrl: "https://booking.tpk.lu/lxERA9sG" }
       ]
     }
   ];
@@ -385,8 +385,8 @@ window.JOURNEYS_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Hermitage%20Hotel%20Mount%20Cook.jpg",
     noteZh: "整面落地窗毫無遮擋地正對紐西蘭最高峰奧拉基庫克山。清晨不必驅車即可在房內看見日照金山，午後沿胡克谷步道散步歸來，夜晚抬頭即是純淨暗空銀河。",
     noteEn: "Floor-to-ceiling glass frames Aoraki / Mount Cook directly from bed — watch sunrise gild the summit before walking Hooker Valley, then step outside beneath dark-sky stars.",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_journeys_hermitage_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=The+Hermitage+Hotel+Mount+Cook&subid=nsnz_journeys_hermitage_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     routeId: "family",
@@ -399,8 +399,8 @@ window.JOURNEYS_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Millbrook%20Resort.jpg",
     noteZh: "座落於卓越山脈腳下的寬廣綠地莊園，獨棟別墅與套房配備完整廚房、壁爐與洗衣設施。園區內設有恆溫泳池、日式湯泉池與安全單車徑，讓大人與孩子各自找到最舒服的節奏。",
     noteEn: "Spread across tranquil alpine fairways beneath the Remarkables, offering spacious villas with full kitchens, fireplaces, heated pools, and safe paths for children.",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_journeys_millbrook_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Millbrook+Resort+Arrowtown&subid=nsnz_journeys_millbrook_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     routeId: "solo",
@@ -413,8 +413,8 @@ window.JOURNEYS_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/The%20Rees%20Hotel%20Queenstown.jpg",
     noteZh: "刻意與熱鬧鎮中心保持五分鐘距離，換來瓦卡蒂普湖岸最沉靜的陽台與私人碼頭。館內藏書室、酒窖餐桌與湖景套房，特別適合渴望安靜獨處又重視品質的旅人。",
     noteEn: "Set five quiet minutes from downtown along Lake Wakatipu, pairing a calm library lounge and private jetty with refined lake-view suites.",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_journeys_rees_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=The+Rees+Hotel+Queenstown&subid=nsnz_journeys_rees_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     routeId: "classic",
@@ -427,8 +427,8 @@ window.JOURNEYS_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/Fiordland%20Lodge%20Te%20Anau.jpg",
     noteZh: "以巨型原木樑柱與石造壁爐築起的南島建築代表作，面向開闊的蒂阿瑙湖與遠方雪峰。入住於此能以最從容的步調迎接翌日清晨的米爾福德峽灣公路。",
     noteEn: "Crafted from monumental timber beams and river stone overlooking Lake Te Anau — the finest unhurried staging point before driving into Milford Sound.",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_journeys_fiordland_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Fiordland+Lodge+Te+Anau&subid=nsnz_journeys_fiordland_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     routeId: "couple",
@@ -441,7 +441,7 @@ window.JOURNEYS_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Routes%20%26%20Stays/Solitaire%20Lodge%20Lake%20Tarawera.jpg",
     noteZh: "隱身北島火山湖半島尖端，被原生灌木林與澄澈湖水三面包圍。清晨划一艘獨木舟探索天然地熱湖岸，夜晚在無光害的湖畔享用地產季節餐桌。",
     noteEn: "Tucked onto a quiet volcanic peninsula surrounded by native bush and clear lake water — kayak to natural hot-water beaches by morning and dine lakeside at dusk.",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_journeys_solitaire_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Solitaire+Lodge+Lake+Tarawera&subid=nsnz_journeys_solitaire_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   }
 ];

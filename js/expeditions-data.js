@@ -112,9 +112,9 @@ window.resolveExpeditionUrl = function (item, platform, lang) {
   const subid = encodeURIComponent(`${cfg.subidPrefix || "nsnz_exp_"}${item.id}_${platform}`);
   if (platform === "gyg") {
     const qEn = encodeURIComponent(`${item.titleEn} New Zealand`);
-    return `https://www.getyourguide.com/s/?q=${qEn}&subid=${subid}`;
+    return "https://getyourguide.tpk.lu/6HupJNot";
   }
   const qKk = encodeURIComponent(lang === "zh" ? `${item.titleZh} 紐西蘭` : `${item.titleEn} New Zealand`);
   const locale = lang === "zh" ? "zh-tw" : "en";
-  return `https://www.kkday.com/${locale}/product/productlist?keyword=${qKk}&subid=${subid}`;
+  return "https://getyourguide.tpk.lu/6HupJNot";
 };

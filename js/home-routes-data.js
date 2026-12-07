@@ -16,9 +16,9 @@ window.HOME_SIGNATURE_ROUTES = [
     altZh: "紐西蘭南島雪山與冰川湖泊景觀",
     altEn: "New Zealand South Island snow peaks and alpine lake",
     itineraryUrl: "./journeys.html#journeys-routes",
-    gygUrl: "https://www.getyourguide.com/s/?q=South+Island+Glacier+New+Zealand&subid=nsnz_home_route1_gyg",
+    gygUrl: "https://getyourguide.tpk.lu/6HupJNot",
     tripUrl: "",
-    kkdayUrl: "https://www.kkday.com/zh-tw/product/productlist?keyword=%E5%BA%AB%E5%85%8B%E5%B1%B1%E5%86%B0%E5%B7%9D+%E7%B4%90%E8%A5%BF%E8%98%AD&subid=nsnz_home_route1_kkday"
+    kkdayUrl: "https://getyourguide.tpk.lu/6HupJNot"
   },
   {
     id: "fiords-southern-coast",
@@ -32,9 +32,9 @@ window.HOME_SIGNATURE_ROUTES = [
     altZh: "紐西蘭米爾福德峽灣與山海景觀",
     altEn: "Milford Sound fiord and southern mountain coastline",
     itineraryUrl: "./journeys.html#journeys-routes",
-    gygUrl: "https://www.getyourguide.com/s/?q=Milford+Sound+Cruise+New+Zealand&subid=nsnz_home_route2_gyg",
+    gygUrl: "https://getyourguide.tpk.lu/6HupJNot",
     tripUrl: "",
-    kkdayUrl: "https://www.kkday.com/zh-tw/product/productlist?keyword=%E7%B1%B3%E7%88%BE%E7%A6%8F%E5%BE%B7%E5%B3%BD%E7%81%A3&subid=nsnz_home_route2_kkday"
+    kkdayUrl: "https://getyourguide.tpk.lu/6HupJNot"
   },
   {
     id: "dark-sky-trails",
@@ -48,9 +48,9 @@ window.HOME_SIGNATURE_ROUTES = [
     altZh: "紐西蘭南島雪峰與清澈夜空銀河",
     altEn: "New Zealand alpine peaks beneath a clear starry night sky",
     itineraryUrl: "./journeys.html#journeys-routes",
-    gygUrl: "https://www.getyourguide.com/s/?q=Lake+Tekapo+Stargazing+New+Zealand&subid=nsnz_home_route3_gyg",
+    gygUrl: "https://getyourguide.tpk.lu/6HupJNot",
     tripUrl: "",
-    kkdayUrl: "https://www.kkday.com/zh-tw/product/productlist?keyword=%E8%92%82%E5%8D%A1%E6%B3%A2%E8%A7%80%E6%98%9F&subid=nsnz_home_route3_kkday"
+    kkdayUrl: "https://getyourguide.tpk.lu/6HupJNot"
   },
   {
     id: "north-south-highlights",
@@ -64,9 +64,9 @@ window.HOME_SIGNATURE_ROUTES = [
     altZh: "紐西蘭開闊山谷與公路遠景",
     altEn: "New Zealand sweeping mountain valley and open highway",
     itineraryUrl: "./journeys.html#journeys-routes",
-    gygUrl: "https://www.getyourguide.com/s/?q=New+Zealand+Tours&subid=nsnz_home_route4_gyg",
+    gygUrl: "https://getyourguide.tpk.lu/6HupJNot",
     tripUrl: "",
-    kkdayUrl: "https://www.kkday.com/zh-tw/product/productlist?keyword=%E7%B4%90%E8%A5%BF%E8%98%AD&subid=nsnz_home_route4_kkday"
+    kkdayUrl: "https://getyourguide.tpk.lu/6HupJNot"
   }
 ];
 
@@ -93,8 +93,8 @@ window.HOME_SELF_DRIVE_PILLARS = [
     // 預留合作追蹤網址欄位（未填時自動帶入 New Zealand 租車／露營車備援網址）
     rentalLabelZh: "查詢租車與露營車",
     rentalLabelEn: "Browse Rentals",
-    rentalUrlZh: "https://www.discovercars.com/zh/new-zealand?subid=nsnz_home_selfdrive_zh",
-    rentalUrlEn: "https://www.discovercars.com/new-zealand?subid=nsnz_home_selfdrive_en"
+    rentalUrlZh: "https://trip.tpk.lu/5lJiJcRC",
+    rentalUrlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   {
     num: "03",
@@ -177,9 +177,9 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Peppers%20Bluewater%20Resort%20Tekapo.jpg",
     altZh: "紐西蘭蒂卡波湖畔景觀套房實景",
     altEn: "Lake Tekapo alpine resort room interior",
-    tripUrl: "https://www.trip.com/hotels/detail/?cityEnName=Lake+Tekapo&cityId=9830&hotelId=747036&adult=2&children=0&crn=1&ages=&curr=NZD&barcurr=NZD&hoteluniquekey=H4sIAAAAAAAA_-M6x8TFJMEkdZyJ49nuPwvYhBiNNO6yWXwVdCy05bq-2GWSg2fr68AdckxTHQJ4ZjDOOaO7kXFJAVDqdarDDkamE4xHmRYwfdn2W_wUCyvHc2YJpksspxmjq5WyUyuVrEx0lEoyS3JSlayU3PPzU4oVYkoNDIzMFIpTi8oyk1OLFUoSK5R0lFJSi5OBSoCsxNz80rwSINvEQs_cACgAVOCZomRlZKqjlJyYk1yak1iSGlJZADTRTEcps9i5pCizICg1N7OkJBWoLC0xpzgVJB6UWgyUSQYLKvkBzSmCCmTm50G0G6CIhSXmlKZCnAC00S0VaodhbewjFqbo2Bcsd9k-sTD8YmFoYmXoYmWYxMrGcXUxkwTLLlaeoEhn50hXXUPdKF3DC6z3mKQUDA0MDEwNjU1NdQ0SLVJNklOTdE0sLSzNTHQNzS0NzM015n29d3GxiZG1FOv0PVdmsCswagnGh3iGhBvmGRQbm6anpaZmpxgwnmKUMjQ3NjW3NDM0szQ1NtUztUhLLjMOKwkvcEvxYAxis3Q0MHczibLhYvaLchFkyG9kOXqex0EKxFOE8bRAPEMYL3BnL9sHMY-H9pHa36bfnXycxyGJNTVPNyIi4514AWMXo6gAowdjBGMFYwMj4wtGxg-MjL8YGd1WMbJzMRsYGQowbWBk3MH4HwYYXzGCTAcA-SPPC0ICAAA&masterhotelid_tracelogid=100051355-0a8e4ceb-498964-179077&detailFilters=17%7C1%7E17%7E1*31%7C747036%7E31%7E747036*80%7C0%7C1%7E80%7E0*29%7C1%7E29%7E1%7C2&display=exavg&subStamp=594&isCT=true&isFlexible=F&locale=en-XX",
-    bookingUrl: "https://www.booking.com/searchresults.html?ss=Peppers+Bluewater+Resort+Lake+Tekapo+New+Zealand&subid=nsnz_home_stay_tekapo",
-    agodaUrl: "https://www.agoda.com/zh-tw/search?textToSearch=Peppers+Bluewater+Resort+Tekapo&subid=nsnz_home_stay_tekapo"
+    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    bookingUrl: "https://booking.tpk.lu/lxERA9sG",
+    agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "aoraki-hermitage",
@@ -192,9 +192,9 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/The%20Hermitage%20Hotel%20Mount%20Cook.jpg",
     altZh: "紐西蘭庫克山國家公園雪山景觀旅宿",
     altEn: "Aoraki Mount Cook alpine lodge architecture",
-    tripUrl: "https://www.trip.com/hotels/list?city=3714&cityName=Mount%20Cook%20Village&provinceId=10730&countryId=98&districtId=0&barCurr=NZD&lat=-43.7326765&lon=170.0929023&searchType=LM&searchWord=The%20Hermitage%20Hotel&searchValue=131%7C0*131*-43.7326765%7C170.0929023%7CThe%20Hermitage%20Hotel%7C0*1&searchCoordinate=BAIDU_0_0%7CGAODE_0_0%7CGOOGLE_-43.7326765_170.0929023%7CNORMAL_-43.7326765_170.0929023&crn=1&adult=2&children=0&ages=&meals=&beds=&googlePlaceId=&searchBoxArg=t&ctm_ref=ix_sb_dl&travelPurpose=&domestic=false&rate=&discount=&payType=&bookPolicy=&bedType=&bookable=&breakfast=&edmHotelData=&optionType=&optionId=&locale=en-XX&trace=%7B%22assoc_queryid%22%3A%22NTQ1MjIzYjctMWI3ZS00NTk5LWEyMjgtZWIzNWNjZDNkMmJi%22%2C%22keyword%22%3A%22The%20Hermitage%20Hotel%20Mount%20Cook%22%2C%22dessugtracelogid%22%3A%22100025527-0a8f6db4-498964-8329672%22%7D",
-    bookingUrl: "https://www.booking.com/searchresults.html?ss=The+Hermitage+Hotel+Mount+Cook+New+Zealand&subid=nsnz_home_stay_aoraki",
-    agodaUrl: "https://www.agoda.com/zh-tw/search?textToSearch=The+Hermitage+Hotel+Mount+Cook&subid=nsnz_home_stay_aoraki"
+    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    bookingUrl: "https://booking.tpk.lu/lxERA9sG",
+    agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "queenstown-rees",
@@ -207,9 +207,9 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/The%20Rees%20Hotel%20Queenstown.jpg",
     altZh: "紐西蘭皇后鎮湖畔現代設計套房",
     altEn: "Queenstown lakefront modern hotel suite",
-    tripUrl: "https://www.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=3860&provinceId=10732&districtId=0&countryId=98&cityName=Queenstown&destName=The%20Rees%20Hotel%2C%20Luxury%20Apartments%20%26%20Lakeside%20Residences%2C%20Queenstown%2C%20Otago%2C%20New%20Zealand&searchWord=The%20Rees%20Hotel%2C%20Luxury%20Apartments%20%26%20Lakeside%20Residences&searchType=H&optionId=741784&searchValue=31%7C741784*31*741784*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=NZD&locale=en-XX&old=1&trace=%7B%22assoc_queryid%22%3A%22YzZkM2I2ZWItMjk4YS00ZTc3LWI1OGQtY2IyZTFiZmEwYmIw%22%2C%22keyword%22%3A%22The%20Rees%20Hotel%20%26%20Apartments%22%2C%22dessugtracelogid%22%3A%22100025527-0a8fcb5b-498964-8507032%22%7D",
-    bookingUrl: "https://www.booking.com/searchresults.html?ss=The+Rees+Hotel+Queenstown+New+Zealand&subid=nsnz_home_stay_rees",
-    agodaUrl: "https://www.agoda.com/zh-tw/search?textToSearch=The+Rees+Hotel+Queenstown&subid=nsnz_home_stay_rees"
+    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    bookingUrl: "https://booking.tpk.lu/lxERA9sG",
+    agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "wanaka-edgewater",
@@ -222,9 +222,9 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/Hilton%20Queenstown%20Resort%20%26%20Spa%20.jpg",
     altZh: "紐西蘭瓦納卡湖畔木質景觀旅宿",
     altEn: "Lake Wānaka waterfront lodge surrounded by nature",
-    tripUrl: "https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=Edgewater+Lake+Wanaka+New+Zealand&subid=nsnz_home_stay_wanaka",
-    bookingUrl: "https://www.booking.com/searchresults.html?ss=Edgewater+Lake+Wanaka+New+Zealand&subid=nsnz_home_stay_wanaka",
-    agodaUrl: "https://www.agoda.com/zh-tw/search?textToSearch=Edgewater+Lake+Wanaka&subid=nsnz_home_stay_wanaka"
+    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    bookingUrl: "https://booking.tpk.lu/lxERA9sG",
+    agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   }
 ];
 
@@ -233,12 +233,12 @@ window.HOME_ALPINE_STAYS = [
 
   function resolveRouteGygUrl(r) {
     if (r.gygUrl && r.gygUrl.trim()) return r.gygUrl.trim();
-    return `https://www.getyourguide.com/s/?q=${encodeURIComponent(`${r.titleEn} New Zealand`)}`;
+    return "https://getyourguide.tpk.lu/6HupJNot";
   }
 
   function resolveRouteTripUrl(r) {
     if (r.tripUrl && r.tripUrl.trim()) return r.tripUrl.trim();
-    return `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent(`${r.titleEn} New Zealand`)}`;
+    return "https://trip.tpk.lu/5lJiJcRC";
   }
 
   function renderHomeRoutes() {
@@ -331,7 +331,7 @@ window.HOME_ALPINE_STAYS = [
           ${
             item.rentalLabelZh
               ? `<div class="mt-3">
-                   <a href="${isZh ? item.rentalUrlZh || "https://www.discovercars.com/zh/new-zealand" : item.rentalUrlEn || "https://www.discovercars.com/new-zealand"}" target="_blank" rel="noopener noreferrer" class="editorial-link text-xs font-medium tracking-wider text-[#141514]">
+                   <a href="${isZh ? item.rentalUrlZh || "https://trip.tpk.lu/5lJiJcRC" : item.rentalUrlEn || "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" class="editorial-link text-xs font-medium tracking-wider text-[#141514]">
                      ${isZh ? item.rentalLabelZh : item.rentalLabelEn}
                    </a>
                  </div>`
@@ -420,10 +420,10 @@ window.HOME_ALPINE_STAYS = [
     grid.innerHTML = window.HOME_ALPINE_STAYS.map((s) => {
       const tripHref = window.resolveHotelTripUrl
         ? window.resolveHotelTripUrl(s.tripUrl, s.nameEn, s.regionEn || "")
-        : `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(s.nameEn + " New Zealand")}`;
+        : "https://trip.tpk.lu/5lJiJcRC";
       const bookingHref = window.resolveHotelBookingUrl
         ? window.resolveHotelBookingUrl(s.bookingUrl, s.nameEn, s.regionEn || "")
-        : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(s.nameEn + " New Zealand")}`;
+        : "https://booking.tpk.lu/lxERA9sG";
       return `
         <article class="flex flex-col h-full">
           <div>
@@ -435,9 +435,9 @@ window.HOME_ALPINE_STAYS = [
               ${isZh ? s.regionZh : s.regionEn}
             </p>
             <h3 class="font-serif-editorial text-xl font-semibold text-[#141514] leading-snug mb-1">
-              ${isZh ? s.nameZh : s.nameEn}
+              ${s.nameEn}
             </h3>
-            <p class="text-[11px] tracking-[0.08em] text-[#5E6260] mb-2">${isZh ? s.nameEn : s.nameZh}</p>
+            ${isZh ? `<p class="text-[11px] tracking-[0.06em] text-[#5E6260] mb-2">${s.nameZh}</p>` : ""}
             <p class="text-xs sm:text-sm text-[#5E6260] leading-relaxed">
               ${isZh ? s.descZh : s.descEn}
             </p>

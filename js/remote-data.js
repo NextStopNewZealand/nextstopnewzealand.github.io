@@ -314,6 +314,6 @@ window.REMOTE_ESIM = {
   ],
   ctaZh: "查看紐西蘭 eSIM 流量方案",
   ctaEn: "Explore New Zealand eSIM Plans",
-  esimUrlZh: "https://www.airalo.com/zh-TW/new-zealand-esim?subid=nsnz_remote_esim_zh",
-  esimUrlEn: "https://www.airalo.com/new-zealand-esim?subid=nsnz_remote_esim_en"
+  esimUrlZh: "https://airalo.tpk.lu/6vcPZlFF",
+  esimUrlEn: "https://airalo.tpk.lu/6vcPZlFF"
 };

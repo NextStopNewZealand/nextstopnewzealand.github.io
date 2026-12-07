@@ -324,10 +324,10 @@
 
         const tripHref = window.resolveHotelTripUrl
           ? window.resolveHotelTripUrl(h.tripUrl || h.tpTripUrl, h.nameEn, h.regionEn || "")
-          : `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(`${h.nameEn} New Zealand`)}`;
+          : "https://trip.tpk.lu/5lJiJcRC";
         const bookingHref = window.resolveHotelBookingUrl
           ? window.resolveHotelBookingUrl(h.bookingUrl || h.tpBookingUrl, h.nameEn, h.regionEn || "")
-          : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${h.nameEn} New Zealand`)}`;
+          : "https://booking.tpk.lu/lxERA9sG";
 
         return `
           <article class="bg-white border border-[#E2E4E3] rounded-none grid grid-cols-1 lg:grid-cols-12 items-stretch overflow-hidden">
@@ -343,8 +343,8 @@
                   <span>${isZh ? h.regionZh : h.regionEn}</span>
                 </div>
                 <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">
-                  ${isZh ? h.nameZh : h.nameEn}
-                  <span class="block text-xs font-sans font-normal tracking-[0.12em] text-[#5E6260] mt-1">${isZh ? h.nameEn : h.nameZh}</span>
+                  ${h.nameEn}
+                  ${isZh ? `<span class="block text-xs font-sans font-normal tracking-[0.08em] text-[#5E6260] mt-1">${h.nameZh}</span>` : ""}
                 </h3>
                 <p class="mt-4 text-sm text-[#5E6260] leading-relaxed">${isZh ? h.noteZh : h.noteEn}</p>
 

@@ -203,7 +203,7 @@
   function resolveSpotTripUrl(spot) {
     if (spot.tripUrl && spot.tripUrl.trim()) return spot.tripUrl.trim();
     const q = spot.en || spot.zh;
-    return `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent(`${q} New Zealand`)}`;
+    return "https://trip.tpk.lu/5lJiJcRC";
   }
 
   function renderRoutes() {
@@ -236,8 +236,8 @@
               ${
                 d.inlineUrlZh || d.gygUrl || d.tripUrl
                   ? `<div class="mt-2.5 flex flex-wrap items-center gap-2">
-                       <a href="${(d.tripUrl && d.tripUrl.trim()) || `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent((d.titleEn || d.titleZh) + " New Zealand")}`}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">Trip.com</a>
-                       <a href="${d.gygUrl || d.inlineUrlEn || `https://www.getyourguide.com/s/?q=${encodeURIComponent((d.titleEn || d.titleZh) + " New Zealand")}`}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">GetYourGuide</a>
+                       <a href="${(d.tripUrl && d.tripUrl.trim()) || "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">Trip.com</a>
+                       <a href="${d.gygUrl || d.inlineUrlEn || "https://getyourguide.tpk.lu/6HupJNot"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-none border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[11px] font-medium tracking-wider whitespace-nowrap transition-colors">GetYourGuide</a>
                      </div>`
                   : ""
               }
@@ -245,8 +245,8 @@
                 <div class="flex flex-wrap items-center gap-2 mb-1">
                   <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260]">${isZh ? "當晚住宿" : "Stay"}</span>
                   <span class="font-semibold text-[#141514]">${d.stay.name}</span>
-                  <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("trip_hotel", d.stay.tripUrl, d.stay.name) : `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(d.stay.name + " New Zealand")}`}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Trip.com</a>
-                  <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("booking", d.stay.bookingUrl || d.stay.url, d.stay.name) : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(d.stay.name + " New Zealand")}`}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-white border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Booking.com</a>
+                  <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("trip_hotel", d.stay.tripUrl, d.stay.name) : "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Trip.com</a>
+                  <a href="${window.resolveAffiliateUrl ? window.resolveAffiliateUrl("booking", d.stay.bookingUrl || d.stay.url, d.stay.name) : "https://booking.tpk.lu/lxERA9sG"}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 rounded-none bg-white border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[10px] font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors">Booking.com</a>
                 </div>
                 <p class="text-[#5E6260]">${isZh ? d.stay.noteZh : d.stay.noteEn}</p>
               </div>
@@ -268,10 +268,10 @@
       .map((st) => {
         const tripHref = window.resolveHotelTripUrl
           ? window.resolveHotelTripUrl(st.tripUrl, st.name, "")
-          : `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(`${st.name} New Zealand`)}`;
+          : "https://trip.tpk.lu/5lJiJcRC";
         const bookingHref = window.resolveHotelBookingUrl
           ? window.resolveHotelBookingUrl(st.bookingUrl, st.name, "")
-          : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${st.name} New Zealand`)}`;
+          : "https://booking.tpk.lu/lxERA9sG";
 
         return `
           <article class="pb-8 border-b border-[#E2E4E3] last:border-b-0">
@@ -355,10 +355,10 @@
       const bodyOrder = reverse ? "lg:order-1" : "lg:order-2";
       const tripHref = window.resolveHotelTripUrl
         ? window.resolveHotelTripUrl(s.tripUrl || s.tpTripUrl, s.nameEn, s.regionEn || "")
-        : `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(`${s.nameEn} New Zealand`)}`;
+        : "https://trip.tpk.lu/5lJiJcRC";
       const bookingHref = window.resolveHotelBookingUrl
         ? window.resolveHotelBookingUrl(s.bookingUrl || s.tpBookingUrl, s.nameEn, s.regionEn || "")
-        : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${s.nameEn} New Zealand`)}`;
+        : "https://booking.tpk.lu/lxERA9sG";
 
       return `
         <article class="grid grid-cols-1 lg:grid-cols-2 w-full border-t border-[#E2E4E3] bg-[#FFFFFF]">
@@ -371,9 +371,9 @@
               <p class="font-serif-editorial italic text-sm text-[#141514]">${isZh ? s.fitZh : s.fitEn}</p>
               <p class="text-[11px] font-medium uppercase tracking-[0.16em] text-[#5E6260]">${isZh ? s.regionZh : s.regionEn}</p>
               <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">
-                ${isZh ? s.nameZh : s.nameEn}
+                ${s.nameEn}
               </h3>
-              <p class="text-xs tracking-[0.12em] text-[#5E6260]">${isZh ? s.nameEn : s.nameZh}</p>
+              ${isZh ? `<p class="text-xs tracking-[0.08em] text-[#5E6260]">${s.nameZh}</p>` : ""}
               <p class="text-sm text-[#141514]/85 leading-relaxed pt-2">
                 ${isZh ? s.noteZh : s.noteEn}
               </p>

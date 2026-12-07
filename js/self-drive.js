@@ -78,13 +78,13 @@
           : "New Zealand state highways are largely two-lane winding roads where real driving times run about 20% longer than map estimates; always plan to arrive before dusk.";
       }
       if (tripLink) {
-        tripLink.href = `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(`${route.destEn} New Zealand`)}`;
+        tripLink.href = "https://trip.tpk.lu/5lJiJcRC";
         tripLink.textContent = "Trip.com";
       }
       if (rentalLink) {
         rentalLink.href = isZh
-          ? "https://www.discovercars.com/zh/new-zealand"
-          : "https://www.discovercars.com/new-zealand";
+          ? "https://trip.tpk.lu/5lJiJcRC"
+          : "https://trip.tpk.lu/5lJiJcRC";
         rentalLink.textContent = isZh ? "查詢租車與露營車" : "Browse Rentals";
       }
       if (routesLink) {
@@ -320,10 +320,10 @@
     grid.innerHTML = window.SELFDRIVE_FLEET_ITEMS.map((item) => {
       const tripHref = window.resolveAffiliateUrl
         ? window.resolveAffiliateUrl("trip_car", item.type === "campervan" ? cfg.campervanTripUrl : cfg.tripCarUrl, item.titleEn)
-        : "https://www.trip.com/carhire/";
+        : "https://trip.tpk.lu/5lJiJcRC";
       const discoverHref = window.resolveAffiliateUrl
         ? window.resolveAffiliateUrl("discovercars", item.type === "campervan" ? cfg.campervanDiscoverUrl : cfg.discoverCarsUrl, item.titleEn)
-        : "https://www.discovercars.com/new-zealand";
+        : "https://trip.tpk.lu/5lJiJcRC";
 
       return `
         <article class="flex flex-col h-full bg-[#FFFFFF] border border-[#E2E4E3] rounded-none">

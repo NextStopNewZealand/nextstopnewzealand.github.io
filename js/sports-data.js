@@ -117,8 +117,8 @@ window.SPORTS_LOGISTICS = {
     descEn: "Arriving rested matters when tee times or race days follow your flight. From Asia, Air New Zealand, Singapore Airlines, and Cathay Pacific lead; from North America and Europe, United, Air Canada, Qantas, and Emirates offer smooth premium-cabin hubs via LAX, SFO, YVR, or Dubai into Auckland and Christchurch.",
     ctaZh: "前往 Trip 航班查詢與預訂",
     ctaEn: "Search Global Flights",
-    urlZh: "https://tw.trip.com/flights/?subid=nsnz_sports_flights_zh",
-    urlEn: "https://www.trip.com/flights/?subid=nsnz_sports_flights_en"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   },
   gear: {
     eyebrowZh: "02 / OVERSIZED SPORTS BAGGAGE",
@@ -133,7 +133,7 @@ window.SPORTS_LOGISTICS = {
     golfLinkEn: "View Golf Transfers & Club Hire",
     golfGygUrl: "",
     golfViatorUrl: "",
-    golfFallbackUrl: "https://www.getyourguide.com/s/?q=New+Zealand+private+transfer+golf",
+    golfFallbackUrl: "https://getyourguide.tpk.lu/6HupJNot",
     bikeTitleZh: "自行車裝箱與單車道接駁",
     bikeTitleEn: "Bicycle Transport & Trail Shuttles",
     bikeDescZh: "須裝入硬殼單車箱或專用攜車袋，龍頭轉正、拆踏板並適度洩壓；CO2 氣瓶與電子變速鋰電池須遵守航空規範，起飛前請向航空公司確認機型貨艙限制。",
@@ -142,7 +142,7 @@ window.SPORTS_LOGISTICS = {
     bikeLinkEn: "View E-Bike Hire & Luggage Shuttles",
     bikeGygUrl: "",
     bikeViatorUrl: "",
-    bikeFallbackUrl: "https://www.getyourguide.com/s/?q=New+Zealand+e-bike+hire+shuttle"
+    bikeFallbackUrl: "https://getyourguide.tpk.lu/6HupJNot"
   },
   transfer: {
     img: "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1600&q=80",
@@ -154,8 +154,8 @@ window.SPORTS_LOGISTICS = {
     descEn: "Skip taxi limits—private spacious vans deliver your bike boxes and golf bags straight to your lodge.",
     ctaZh: "預約機場包車直送飯店",
     ctaEn: "Reserve Private Gear Transfer",
-    urlZh: "https://tw.trip.com/airport-transfers/?subid=nsnz_sports_transfer_zh",
-    urlEn: "https://www.trip.com/airport-transfers/?subid=nsnz_sports_transfer_en"
+    urlZh: "https://trip.tpk.lu/5lJiJcRC",
+    urlEn: "https://trip.tpk.lu/5lJiJcRC"
   }
 };
 
@@ -193,9 +193,9 @@ window.SPORTS_HOTELS = [
     recoveryZh: "附設戶外恆溫泳池、日式湯泉區、水療中心與清早開球早餐服務",
     recoveryEn: "Heated outdoor pool, Japanese hot pools, spa, and early tee-time breakfast",
     // Travelpayouts Trip.com 追蹤網址（請替換為實際 deep link 並附帶 subid）
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_millbrook_trip",
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
     // Travelpayouts Booking.com 追蹤網址（請替換為實際 deep link 並附帶 subid）
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Millbrook+Resort+Arrowtown&subid=nsnz_sports_millbrook_booking"
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "cape-kidnappers",
@@ -213,8 +213,8 @@ window.SPORTS_HOTELS = [
     distanceEn: "4-minute estate shuttle directly to the Tom Doak clifftop clubhouse",
     recoveryZh: "崖景無邊際恆溫池、深層運動按摩芳療與當地酒莊晚間餐桌",
     recoveryEn: "Clifftop infinity pool, deep-tissue sports massage, and Hawke's Bay estate dining",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_kidnappers_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Cape+Kidnappers+Hawkes+Bay&subid=nsnz_sports_kidnappers_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "kinloch-manor",
@@ -232,8 +232,8 @@ window.SPORTS_HOTELS = [
     distanceEn: "Bordering The Kinloch Club fairways, within walking distance of the clubhouse",
     recoveryZh: "房內深浸浴缸、莊園有機餐飲與高蛋白賽前早餐客製",
     recoveryEn: "Deep soaking tubs, estate-to-plate dining, and tailored early golfer breakfasts",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_kinloch_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=The+Kinloch+Manor+Taupo&subid=nsnz_sports_kinloch_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "olivers-clyde",
@@ -251,8 +251,8 @@ window.SPORTS_HOTELS = [
     distanceEn: "2-minute pedal to both the Otago Central Rail Trail and Lake Dunstan Trail",
     recoveryZh: "附設手工烘焙早午餐、精釀啤酒餐館與自助洗衣烘衣設備",
     recoveryEn: "Artisan bakery breakfasts, craft brewery dining, and rider laundry facilities",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_olivers_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Olivers+Central+Otago+Clyde&subid=nsnz_sports_olivers_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "sudima-rotorua",
@@ -270,8 +270,8 @@ window.SPORTS_HOTELS = [
     distanceEn: "8-minute drive to Whakarewarewa Forest MTB trailheads and rental hubs",
     recoveryZh: "館內設有地熱恆溫泳池、私人溫泉泡池與自助洗衣間",
     recoveryEn: "On-site geothermal heated pool, private spa pools, and guest laundry",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_sudima_rotorua_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Sudima+Lake+Rotorua&subid=nsnz_sports_sudima_rotorua_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "the-rees-queenstown",
@@ -289,8 +289,8 @@ window.SPORTS_HOTELS = [
     distanceEn: "Steps from the lakeside running track and 5 minutes from marathon shuttle hubs",
     recoveryZh: "公寓房附全套廚房與洗烘衣機，另設健身房與賽前早鳥早餐盒",
     recoveryEn: "In-room kitchens and washer-dryers, fitness room, and early race-morning breakfast",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_therees_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=The+Rees+Hotel+Queenstown&subid=nsnz_sports_therees_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   },
   {
     id: "hilton-taupo",
@@ -308,7 +308,7 @@ window.SPORTS_HOTELS = [
     distanceEn: "7-minute drive to Lake Taupō transition zones and race start/finish",
     recoveryZh: "戶外天然地熱恆溫泳池、桑拿烤箱、網球場與高碳水賽前餐食",
     recoveryEn: "Geothermal heated outdoor pool, sauna, tennis courts, and pre-race dining",
-    tpTripUrl: "https://www.trip.com/hotels/?subid=nsnz_sports_hilton_taupo_trip",
-    tpBookingUrl: "https://www.booking.com/searchresults.html?ss=Hilton+Lake+Taupo&subid=nsnz_sports_hilton_taupo_booking"
+    tpTripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tpBookingUrl: "https://booking.tpk.lu/lxERA9sG"
   }
 ];

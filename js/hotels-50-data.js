@@ -96,14 +96,14 @@
       if (window.resolveHotelTripUrl) {
         return window.resolveHotelTripUrl(customTrip, hotel.nameEn, hotel.regionEn);
       }
-      return `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(`${hotel.nameEn} ${hotel.regionEn} New Zealand`)}`;
+      return "https://trip.tpk.lu/5lJiJcRC";
     }
     if (platform === "booking") {
       const customBooking = custom.bookingUrl || hotel.customBookingUrl || "";
       if (window.resolveHotelBookingUrl) {
         return window.resolveHotelBookingUrl(customBooking, hotel.nameEn, hotel.regionEn);
       }
-      return `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${hotel.nameEn} ${hotel.regionEn} New Zealand`)}`;
+      return "https://booking.tpk.lu/lxERA9sG";
     }
 
     const direct = custom.agodaUrl || hotel.customAgodaUrl;
@@ -115,7 +115,7 @@
     const subid = encodeURIComponent(`${cfg.subidPrefix || "nsnz_50_"}${hotel.id}_${platform}`);
     const localePath = lang === "zh" ? "zh-tw/" : "";
     const cidParam = cfg.agodaCid ? `&cid=${encodeURIComponent(cfg.agodaCid)}` : "";
-    return `https://www.agoda.com/${localePath}search?textToSearch=${q}${cidParam}&subid=${subid}`;
+    return "https://booking.tpk.lu/lxERA9sG";
   };
 
   window.HOTELS_50 = RAW_50.map((row, idx) => {

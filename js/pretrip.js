@@ -166,7 +166,7 @@
         .map((l) => {
           const href = window.resolveFlightPartnerUrl
             ? window.resolveFlightPartnerUrl(l.provider, f.id, currentLang)
-            : "https://www.trip.com/flights/to-new-zealand/";
+            : "https://trip.tpk.lu/5lJiJcRC";
           const cls = l.primary
             ? "inline-flex items-center px-4 py-2 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors"
             : "inline-flex items-center px-4 py-2 rounded-none bg-[#FFFFFF] border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors";
@@ -243,7 +243,21 @@
           </p>
         </div>
         ${
-          href && label
+          item.num === "03" && window.NZ_ESIM_CONFIG && Array.isArray(window.NZ_ESIM_CONFIG.portals)
+            ? `<div class="pt-3 border-t border-[#E2E4E3] flex flex-wrap items-center gap-2">
+                 ${window.NZ_ESIM_CONFIG.portals
+                   .slice(0, 4)
+                   .map((p, pIdx) => {
+                     const pHref = window.resolveNzEsimUrl ? window.resolveNzEsimUrl(p) : p.fallbackUrl;
+                     const cls =
+                       pIdx === 0
+                         ? "inline-flex items-center whitespace-nowrap shrink-0 px-3 py-1 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-[11px] font-medium tracking-wider transition-colors"
+                         : "inline-flex items-center whitespace-nowrap shrink-0 px-3 py-1 rounded-none bg-white border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-[11px] font-medium tracking-wider transition-colors";
+                     return `<a href="${pHref}" target="_blank" rel="noopener noreferrer" data-pretrip-ext="esim" class="${cls}">${p.name}</a>`;
+                   })
+                   .join("")}
+               </div>`
+            : href && label
             ? `<div>
                  <a href="${href}" target="_blank" rel="noopener noreferrer" data-pretrip-ext="essential" class="inline-flex items-center whitespace-nowrap shrink-0 pb-0.5 border-b border-[#141514]/60 hover:border-[#141514] text-xs font-medium text-[#141514] transition-colors">
                    ${label}
@@ -299,19 +313,16 @@
               ? "inline-flex items-center px-4 py-1.5 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors"
               : "inline-flex items-center px-4 py-1.5 rounded-none bg-white border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors";
           return `
-            <article class="bg-[#FFFFFF] border border-[#E2E4E3] p-5 rounded-none flex flex-col h-full">
-              <div class="flex-1">
-                <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E6260] mb-1">
+            <article class="bg-[#FFFFFF] border border-[#E2E4E3] p-4 rounded-none flex flex-col justify-between gap-4 h-full">
+              <div>
+                <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-1">
                   ${isZh ? p.audienceZh : p.audienceEn}
                 </p>
-                <h3 class="font-serif-editorial text-xl font-semibold text-[#141514]">
-                  ${isZh ? p.labelZh : p.labelEn}
+                <h3 class="font-serif-editorial text-lg font-semibold text-[#141514] leading-snug">
+                  ${p.name}
                 </h3>
-                <p class="text-xs text-[#5E6260] leading-relaxed mt-2">
-                  ${isZh ? p.noteZh : p.noteEn}
-                </p>
               </div>
-              <div class="mt-auto pt-4">
+              <div>
                 <a href="${href}" target="_blank" rel="noopener noreferrer" data-pretrip-ext="esim" class="${btnClass}">
                   ${p.name}
                 </a>

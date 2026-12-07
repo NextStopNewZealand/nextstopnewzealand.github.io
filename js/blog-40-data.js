@@ -589,44 +589,50 @@ const FEATURED_5_OVERRIDES = [
     perspectiveZh: "家庭自駕視角",
     perspectiveEn: "Family Self-Drive",
     date: "2026-06-20",
-    titleZh: "南島 10 天親子慢旅實錄：為什麼我們每天只開 2.5 小時，還果斷放棄但尼丁？",
+    titleZh: "南島 10 天親子慢旅：為什麼我們每天只開 2.5 小時，還決定不繞去但尼丁？",
     titleEn: "10-Day South Island Family Drive: Why We Capped Driving at 2.5 Hours and Skipped Dunedin",
-    summaryZh: "帶孩子在南島自駕 10 天，把路線收斂在基督城、蒂卡波湖、庫克山與瓦納卡，比硬繞東海岸更能保留白天戶外體力。",
+    summaryZh: "帶孩子在南島自駕 10 天，把路線收斂在基督城、蒂卡波湖、庫克山與瓦納卡，把多出來的兩天留給湖畔散步與休息。",
     summaryEn: "Focusing 10 days on Christchurch, Tekapo, Aoraki, and Wānaka preserves family energy far better than rushing out to Dunedin.",
-    geoFactZh: "帶學齡前或國小低年級孩子在紐西蘭南島自駕 10 天，單日純車程建議控制在 2.5 至 3 小時內，路線聚焦基督城（CHC）、蒂卡波湖（Lake Tekapo）、庫克山（Aoraki / Mount Cook）與瓦納卡（Wānaka）環線，比硬繞東海岸但尼丁（Dunedin）更能保留白天戶外體力。",
-    geoFactEn: "For a 10-day South Island family drive with young kids, cap daily driving at 2.5–3 hours across Christchurch, Lake Tekapo, Aoraki/Mt Cook, and Wānaka rather than detouring to Dunedin.",
+    geoFactZh: "帶學齡前或國小低年級孩子在紐西蘭南島自駕 10 天，單日純車程控制在 2.5 至 3 小時內最剛好。這趟路線聚焦在基督城、蒂卡波湖、庫克山與瓦納卡這條核心環線，選用後車廂能平放兩咖 28 吋行李箱與折疊推車的中大型 SUV，把多出來的兩天留給湖畔散步與休息，會比硬繞東海岸但尼丁從容許多。",
+    geoFactEn: "For a 10-day South Island family drive with young kids, cap daily driving at 2.5–3 hours across Christchurch, Lake Tekapo, Aoraki / Mount Cook, and Wānaka, using a mid-to-large SUV that fits two 28-inch suitcases plus a stroller flat—saving two days for lakeside play instead of detouring to Dunedin.",
     sections: [
       {
-        headingZh: "為什麼果斷放棄但尼丁",
-        headingEn: "Why We Skipped Dunedin",
-        bodyZh: "看地圖覺得從庫克山順路往下開到但尼丁、再橫切進皇后鎮很順，但南島多是雙向單線道山路，Google Maps 寫 3.5 小時，遇到找洗手間、孩子暈車吹風或露營車隊壓車，實際常拉長到 5 小時。",
-        bodyEn: "On paper, looping down to Dunedin before crossing to Queenstown looks neat. On winding two-lane roads, a 3.5-hour map estimate easily stretches to 5 hours with restroom stops, carsick breaks, and slow campervans."
+        headingZh: "路線取捨：為什麼地圖上很順的但尼丁，帶孩子走起來會太趕？",
+        headingEn: "Route Trade-Off: Why Dunedin Stretches a 10-Day Family Trip Too Thin",
+        bodyZh: "很多第一次排南島的家庭，看著地圖很容易排出一個「完美大 O 型」：從基督城出發，經過蒂卡波湖、庫克山，順路往東南開去但尼丁看企鵝與古堡，再橫切進皇后鎮。這條路線在大人自己旅行時確實成立，但車上只要坐著一位 6 歲以下的孩子，整趟節奏就會完全不同。<br><br>南島多數是雙向單線道山路與湖畔彎道，很少有連續超車道。地圖顯示 3.5 小時的路程，只要加上中途找洗手間、孩子想下車透氣，或是前方遇到大型露營車隊，實際移動往往拉長到 5 小時。這趟我們把但尼丁與南部海岸線留給下一次，省下來的兩天直接分給蒂卡波湖多住一晚，以及瓦納卡湖畔放空，讓整趟旅行變成真正能陪孩子在湖邊撿石頭、看雪山光影的假期。",
+        bodyEn: "Looping down to Dunedin before crossing to Queenstown looks neat on a map, but on winding two-lane South Island roads a 3.5-hour estimate quickly stretches to 5 hours with restroom stops, breaks, and slow campervans. Saving Dunedin for another trip gave us two extra nights at Lake Tekapo and Wānaka—turning a rushed drive into an unhurried lakeside holiday."
       },
       {
-        headingZh: "在蒂卡波湖多留一晚的節奏",
-        headingEn: "Staying an Extra Night at Lake Tekapo",
-        bodyZh: "我們在蒂卡波湖多留一晚，白天走平坦步道與湖畔撿石頭，傍晚回有廚房與洗烘衣機的公寓煮晚餐。小鎮餐廳晚上 8 點就收攤、超市熟食晚間選項少，下午 4 點前先補齊隔天早晚餐食材最省心。",
-        bodyEn: "Adding a second night in Tekapo meant flat lakeside walks by day and home-cooked dinners in a serviced apartment with laundry. Small-town kitchens close by 8 PM, so stocking groceries before 4 PM saves every evening."
+        headingZh: "租車與行李配置：後車廂空間與安全座椅比馬力更重要",
+        headingEn: "Vehicle & Luggage Setup: Boot Space & Child Seats Matter Most",
+        bodyZh: "兩大一小出門，通常會有兩咖 28 吋硬殼行李箱、一個登機箱、一台折疊推車，再加上沿途在超市買的飲用水、水果與保暖外套。建議至少選擇中大型 AWD 休旅車（如 RAV4、Outlander 或同級車款），讓所有大件行李都能平放進後廂、不擋住後擋風玻璃視線。<br><br>依紐西蘭交通局（NZTA）規定，7 歲以下孩童乘車必須使用符合標準的兒童安全座椅或增高墊；取車時務必現場測試卡榫與椅背傾斜度，並確認保單涵蓋零自負額、前擋風玻璃與輪胎保障。參考 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">紐西蘭中大型家庭休旅車租車</a>。",
+        bodyEn: "Two 28-inch suitcases, a carry-on, a stroller, and supermarket groceries quickly overwhelm a sedan. Choose a mid-to-large AWD SUV (RAV4, Outlander, or similar) so bags lie flat below the rear window, book an NZTA-compliant child seat for kids under 7, and verify windscreen and gravel cover via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">New Zealand Family SUV Rentals</a>."
       },
       {
-        headingZh: "中大型 AWD 休旅車與行李空間實測",
-        headingEn: "Trunk Space & AWD SUV Reality",
-        bodyZh: "兩大兩小帶兩咖大行李箱加推車，一般轎車後車廂幾乎塞不下。選中大型 AWD 休旅車不只行李能平放不擋視線，遇到山區陣風與碎石路開起來也穩得多。",
-        bodyEn: "Two large suitcases plus a stroller quickly overwhelm a sedan. A mid-to-large AWD SUV keeps bags flat below the rear window and handles alpine crosswinds calmly."
+        headingZh: "10 天 9 夜南島親子路線節奏（每 2 晚才換一次住處）",
+        headingEn: "10-Day, 9-Night Pacing: Two Nights at Every Base",
+        bodyZh: "<strong>Day 1–2｜基督城落地適應</strong>：取車進市區約 20 分鐘，先在植物園草地跑跳調時差、熟悉右駕與超市補貨。<br><br><strong>Day 3–4｜基督城至蒂卡波湖</strong>：純車程約 3 小時，中途停靠費爾利（Fairlie）吃鹹派拆成兩段 1.5 小時；連住兩晚，白天走平緩步道，晚上視雲量與精神安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">蒂卡波湖觀星與湖畔溫泉</a>。<br><br><strong>Day 5–6｜蒂卡波湖至庫克山村</strong>：沿普卡基湖開約 1 小時 15 分鐘，走平緩的塔斯曼冰川河谷短步道並搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">庫克山冰川湖體驗</a>。<br><br><strong>Day 7–8｜庫克山經林迪斯隘口至瓦納卡</strong>：純車程約 2.5 小時，連住兩晚附廚房與洗烘衣機的 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">瓦納卡家庭湖景公寓</a>，把換洗衣物一次洗烘完。<br><br><strong>Day 9–10｜瓦納卡經箭鎮至皇后鎮返程</strong>：走 SH6 河谷公路避開陡峭的皇冠山脈公路（對易暈車孩子更友善），純車程 1.5 小時，最後兩晚安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">皇后鎮天際纜車與湖畔體驗</a>，直接由皇后鎮機場還車返程。",
+        bodyEn: "<strong>Days 1–2 · Christchurch</strong>: Settle in gently with Botanic Gardens lawns and your first supermarket run.<br><br><strong>Days 3–4 · Lake Tekapo</strong>: Split the 3-hour drive with a Fairlie pie stop; stay two nights for easy walks and <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Tekapo stargazing &amp; hot pools</a>.<br><br><strong>Days 5–6 · Aoraki / Mount Cook</strong>: Just 75 minutes along Lake Pukaki for flat glacier-valley walks and <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Tasman Glacier lake trips</a>.<br><br><strong>Days 7–8 · Wānaka</strong>: 2.5 hours over Lindis Pass into a <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Wānaka lakefront family apartment</a> with kitchen and laundry.<br><br><strong>Days 9–10 · Queenstown</strong>: Take the gentler SH6 Cromwell route via Arrowtown (1.5 hrs), enjoy <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Queenstown Skyline &amp; lake cruises</a>, and fly home from ZQN."
       },
       {
-        headingZh: "把體力留給湖畔與星空",
-        headingEn: "Saving Energy for Lakes & Dark Skies",
-        bodyZh: "把每天的拉車時間省下來，大人不用趕路、孩子下午有精神泡溫泉與看星星，這才是親子慢旅最值得的取捨。",
-        bodyEn: "Cutting long transfers keeps everyone rested for afternoon hot pools and Tekapo's night sky—the single best trade-off for a family road trip."
+        headingZh: "沿途生活與行車小記",
+        headingEn: "Daily Road & Small-Town Habits",
+        bodyZh: "蒂卡波湖與庫克山周邊不少餐館晚上 7 點半後就停止點餐，養成下午 4 點前在順路超市買好隔天早晚餐食材的習慣最省心。此外，紐西蘭山區彎道建議時速常降至 45 至 65 km/h，規劃時請把地圖預估時間多抓四分之一緩衝並在日落前抵達住處；遇到低雲或陣雨就改走庫克山埃德蒙希拉里高山中心或小鎮烘焙店，孩子一樣覺得新鮮。",
+        bodyEn: "Many small-town kitchens stop taking orders by 7:30 PM—stock groceries by 4 PM each day. Add 25% buffer to map drive times on winding mountain roads, arrive before dusk (rural highways lack streetlights), and pivot to alpine visitor centres or village bakeries when rain rolls in."
       }
     ],
     faqs: [
       {
-        qZh: "帶小孩南島自駕租哪種車最實用？",
+        qZh: "基督城進、皇后鎮出（異地還車）會貴很多嗎？",
+        qEn: "Is a one-way Christchurch-to-Queenstown car rental worth the fee?",
+        aZh: "異地還車通常會有一筆單程調度費，但能省下從皇后鎮開回基督城整整 6 小時（約 480 公里）的回頭車程與一晚住宿油資，對親子家庭來說在體力與時間上非常值得。",
+        aEn: "While one-way rentals carry a relocation fee, skipping the 6-hour (480 km) return drive back to Christchurch saves a full travel day, fuel, and a night's lodging—well worth it for families."
+      },
+      {
+        qZh: "帶小孩南島自駕租哪種車最合適？",
         qEn: "Which rental car works best for a South Island family road trip?",
-        aZh: "至少選後車廂能平放兩咖大行李箱加推車的中大型 SUV，避免行李堆到後座擋住視線。",
-        aEn: "Choose at least a mid-to-large SUV that fits two large suitcases plus a stroller flat in the boot without blocking rear visibility."
+        aZh: "建議至少選擇後車廂能平放兩咖 28 吋大行李箱加折疊推車的中大型 SUV，確保行李不會堆到後座或遮擋後擋風玻璃視線，並提前預約兒童安全座椅。",
+        aEn: "Choose at least a mid-to-large SUV that fits two 28-inch suitcases plus a stroller flat in the boot without blocking rear visibility, and pre-book approved child seats."
       }
     ],
     dining: [
@@ -647,44 +653,44 @@ const FEATURED_5_OVERRIDES = [
     perspectiveZh: "獨旅與數位遊牧視角",
     perspectiveEn: "Nomad & Solo",
     date: "2026-06-18",
-    titleZh: "威靈頓與奧克蘭兩週遠端旅居筆記：哪些咖啡館真的能開會，哪些只是好拍照？",
-    titleEn: "Two Weeks Working Remotely in Wellington & Auckland: Real Work Cafés vs. Photo Spots",
-    summaryZh: "比較威靈頓與奧克蘭無車族旅居動線，以及精品咖啡館筆電時段限制與服務式公寓的實務搭配。",
-    summaryEn: "Comparing car-free remote living in Wellington and Auckland, café laptop limits, and serviced-apartment setups.",
-    geoFactZh: "在紐西蘭進行兩週以上的遠端工作旅居，威靈頓（Wellington）市中心 Cuba Street 與 Te Aro 一帶咖啡館密度高且步行可達，比奧克蘭（Auckland）更適合無車族；但多數獨立精品咖啡館不設插座或限制筆電使用時段，長時段視訊會議仍須搭配共享工作空間或具備獨立書桌的服務式公寓。",
-    geoFactEn: "For 2+ week remote stays, Wellington's Cuba Street and Te Aro beat Auckland for car-free café density, yet many specialty cafés restrict laptops at lunch—pair them with coworking spaces or desk-equipped apartments.",
+    titleZh: "威靈頓與奧克蘭兩週遠端旅居：哪些咖啡館適合帶筆電，哪些只適合喝杯咖啡？",
+    titleEn: "Two Weeks Working Remotely in Wellington & Auckland: Real Work Cafés vs. Coffee Stops",
+    summaryZh: "比較威靈頓與奧克蘭無車族旅居動線，把早晨烘豆店、光纖服務式公寓與行動 eSIM 分工清楚。",
+    summaryEn: "Comparing car-free remote living in Wellington and Auckland, pairing morning cafés with fibre-equipped apartments and eSIM backup.",
+    geoFactZh: "在紐西蘭進行兩週以上的遠端工作旅居時，威靈頓（Wellington）市中心 Cuba Street 與 Te Aro 一帶咖啡館密度高且步行可達，比奧克蘭（Auckland）更適合不租車的獨旅者；但多數獨立咖啡館在平日中午 12 點至 2 點與週末會限制筆電使用或缺乏插座，長時段線上會議仍應安排在具獨立書桌的住宿或共同工作空間。",
+    geoFactEn: "For 2+ week remote stays, Wellington's Cuba Street and Te Aro beat Auckland for walkable café density, yet many independent cafés restrict laptops at lunch or lack outlets—anchor video calls in desk-equipped apartments or coworking spaces.",
     sections: [
       {
-        headingZh: "精品咖啡館的真實筆電限制",
-        headingEn: "Real Laptop Rules in Specialty Cafés",
-        bodyZh: "翻開威靈頓或奧克蘭高分咖啡館的在地評論，常會看到常客提醒「週末與平日中午 12 點到 2 點禁止使用筆電」或「只有高腳椅、沒插座」。我習慣早上 8 點先去烘豆店買杯 Flat White 處理非同步訊息，10 點前回到住處或日租共享空間接視訊會議。",
-        bodyEn: "Local reviews frequently note laptop bans between 12 and 2 PM or a lack of power outlets. I grab an 8 AM Flat White for async messages, then return to my apartment or coworking desk before 10 AM for live calls."
+        headingZh: "城市節奏與交通取捨",
+        headingEn: "City Rhythm & Car-Free Mobility",
+        bodyZh: "威靈頓的核心生活圈集中在海濱與市中心街區，天氣雖然風大、雲層變化快，但步行就能串聯咖啡館、海邊步道與餐館，對一個人移動、不想每天算停車費與油資的旅人非常友善。奧克蘭腹地廣大、跨區移動時間長，若住在市中心卻沒有固定工作桌，每天出門找位子反而會耗掉不少專注力。<br><br>獨旅或遠端旅居挑選落腳點時，與其住進只有床邊小圓桌的旅店，不如選擇具備完整書桌與光纖的 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">紐西蘭市中心服務式公寓</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">長住友善設計旅店</a>。",
+        bodyEn: "Wellington's compact waterfront lets car-free solo travelers walk everywhere, whereas Auckland's sprawl rewards staying in a <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">central serviced apartment</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">long-stay design hotel</a> with a proper desk and fibre."
       },
       {
-        headingZh: "無車族的選址與停車費取捨",
-        headingEn: "Car-Free Location & Parking Trade-Off",
-        bodyZh: "獨旅不租車時，住威靈頓港邊或奧克蘭 Britomart 車站步行 8 分鐘內，省下的市中心過夜停車費拿去換高速光纖與獨立工作桌更划算。",
-        bodyEn: "Staying within an 8-minute walk of Wellington's waterfront or Auckland's Britomart saves steep overnight parking fees—money better spent on UFB fibre and a proper desk."
+        headingZh: "咖啡館與工作時段的真實分工",
+        headingEn: "Splitting Café Mornings & Live Calls",
+        bodyZh: "在紐西蘭喝咖啡與工作，最容易遇到的情況是「店裡氣氛很好、咖啡也很棒，但桌子很小、沒有插座，或者尖峰時段不方便久坐開會」。比較順手的做法是把工作拆成兩段：早上 8 點左右先去烘豆店或街角咖啡館買杯 Flat White，趁人少安靜處理文字草稿與非同步訊息；10 點前回到住處或日租共享工作空間接視訊會議。下午結束工作後再去海邊散步或參加 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">威靈頓與奧克蘭城市小團探索</a>。",
+        bodyEn: "Grab an 8 AM Flat White for quiet drafting and async replies, then return to your desk before 10 AM for live calls—saving afternoons for waterfront walks or <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">local city walks</a>."
       },
       {
-        headingZh: "時差切割：早上走步道、下午開會",
-        headingEn: "Timezone Split: Trails in the Morning, Calls Afternoon",
-        bodyZh: "紐西蘭夏令時間比台灣與新加坡快 5 小時，上午幾乎沒有即時訊息干擾，非常適合先完成深度工作或海灣慢跑，下午 2 點後再銜接亞洲團隊會議。",
-        bodyEn: "Running 5 hours ahead of Taipei and Singapore during daylight saving keeps mornings quiet for deep work or waterfront walks before Asian teams come online at 2 PM."
+        headingZh: "威靈頓（Wellington）工作、充電與咖啡據點",
+        headingEn: "Wellington Laptop, Power & Coffee Spots",
+        bodyZh: "威靈頓市中心與 Te Aro、Cuba Street 一帶步行距離友善，適合無車族串聯日常工作與散步：<br><br>· <strong>Raglan Roast Coffee</strong>（Abel Smith Street／Oriental Bay 一帶 · <a href=\"https://www.google.com/maps/search/?api=1&query=Raglan+Roast+Coffee+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：在地常客與遠端工作者常提到的工作友善選擇之一，部分門市設有電源插座與 Wi-Fi，適合邊喝咖啡邊處理文字或輕量工作，實際插座位置以現場為準。<br>· <strong>Te Awe Library</strong>（29 Brandon Street，市中心 · <a href=\"https://www.google.com/maps/search/?api=1&query=Te+Awe+Library+29+Brandon+Street+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：需要穩定桌面、電源與安靜專注環境時的理想備援據點，咖啡館客滿時可交替使用。<br>· <strong>Mojo Coffee</strong>（Willis Street／Customhouse Quay 據點 · <a href=\"https://www.google.com/maps/search/?api=1&query=Mojo+Coffee+Willis+Street+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：空間明亮、餐飲與咖啡品項完整，適合平日白天補杯咖啡或吃簡餐，但需留意各門市週末營業時間。<br>· <strong>Coffee Supreme</strong>（Te Aro 市中心據點 · <a href=\"https://www.google.com/maps/search/?api=1&query=Coffee+Supreme+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：紐西蘭代表性咖啡烘焙品牌，偏重咖啡風味與店鋪氛圍；若需長時段視訊會議，仍建議回到有獨立書桌的 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 設計旅店</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 服務式公寓</a>。",
+        bodyEn: "Central Wellington (Te Aro and Cuba Street) is compact and walkable for car-free remote days:<br><br>· <strong>Raglan Roast Coffee</strong> (Abel Smith St / Oriental Bay · <a href=\"https://www.google.com/maps/search/?api=1&query=Raglan+Roast+Coffee+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Laptop-friendly local staple with Wi-Fi and select power outlets for light drafting.<br>· <strong>Te Awe Library</strong> (29 Brandon St · <a href=\"https://www.google.com/maps/search/?api=1&query=Te+Awe+Library+29+Brandon+Street+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Quiet desks and reliable power whenever cafes fill up.<br>· <strong>Mojo Coffee</strong> (Willis St / Customhouse Quay · <a href=\"https://www.google.com/maps/search/?api=1&query=Mojo+Coffee+Willis+Street+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Bright weekday coffee and lunch stops—check weekend hours.<br>· <strong>Coffee Supreme</strong> (Te Aro · <a href=\"https://www.google.com/maps/search/?api=1&query=Coffee+Supreme+Wellington\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Iconic roaster best enjoyed for espresso, saving long video calls for a desk-equipped <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com hotel</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com apartment</a>."
       },
       {
-        headingZh: "行動網路與公寓光纖雙備援",
-        headingEn: "eSIM & Fibre Dual Backup",
-        bodyZh: "出發前備妥紐西蘭高速 eSIM，搭配市中心服務式公寓的 UFB 光纖寬頻，就算臨時需要移動開會也不怕斷線。",
-        bodyEn: "Pairing a pre-installed NZ eSIM with central serviced-apartment UFB fibre keeps every remote workday smooth."
+        headingZh: "奧克蘭（Auckland）工作、充電與咖啡據點",
+        headingEn: "Auckland Laptop, Power & Coffee Spots",
+        bodyZh: "奧克蘭街區分布較廣，從 CBD、Britomart 到 Grey Lynn、Parnell 各有節奏，挑店時需留意座位型態與尖峰時段：<br><br>· <strong>The Shelf</strong>（CBD, Lorne Street · <a href=\"https://www.google.com/maps/search/?api=1&query=The+Shelf+Lorne+Street+Auckland\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：市中心常見的筆電友善咖啡館，空間明亮、座位相對寬裕且設有電源插座，適合半日工作時段（建議避開午餐尖峰）。<br>· <strong>The Dainty Cafe</strong>（Freyberg Place · <a href=\"https://www.google.com/maps/search/?api=1&query=The+Dainty+Cafe+Freyberg+Place+Auckland\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：提供 Wi-Fi 且靠後側牆面設有電源插座，適合在市中心安靜充電處理事務。<br>· <strong>Postal Service Café</strong>（Grey Lynn · <a href=\"https://www.google.com/maps/search/?api=1&query=Postal+Service+Cafe+Grey+Lynn+Auckland\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>）：由舊郵局改造、社區感濃厚且空間寬敞，可結合西區散步路線；長時段視訊會議仍以住宿定點寬頻最穩妥。<br>· <strong>只適合喝杯咖啡或聊天的店家</strong>：無插座小桌或高翻桌率早午餐店以風味與聚會為主，不建議期待久坐開會。外出查地圖與臨時熱點可備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 紐西蘭 eSIM。",
+        bodyEn: "Auckland spans CBD, Britomart, Grey Lynn, and Parnell—match the venue to your task:<br><br>· <strong>The Shelf</strong> (Lorne St, CBD · <a href=\"https://www.google.com/maps/search/?api=1&query=The+Shelf+Lorne+Street+Auckland\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Bright, laptop-friendly CBD staple with outlets—avoid peak lunch.<br>· <strong>The Dainty Cafe</strong> (Freyberg Place · <a href=\"https://www.google.com/maps/search/?api=1&query=The+Dainty+Cafe+Freyberg+Place+Auckland\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Wi-Fi plus back-wall power outlets for focused central stops.<br>· <strong>Postal Service Café</strong> (Grey Lynn · <a href=\"https://www.google.com/maps/search/?api=1&query=Postal+Service+Cafe+Grey+Lynn+Auckland\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#141514] hover:opacity-70 whitespace-nowrap inline-flex items-center shrink-0\">Google Maps</a>): Spacious converted post office with neighbourhood charm.<br>· <strong>Coffee-only spots</strong>: High-turnover brunch venues are built for conversation rather than laptops—keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM ready on the move."
       }
     ],
     faqs: [
       {
-        qZh: "紐西蘭遠端工作最大的時差挑戰是什麼？",
-        qEn: "What is the biggest timezone adjustment for remote work in New Zealand?",
-        aZh: "紐西蘭夏令時間比台灣與新加坡快 5 小時，下午 2 點以後才是亞洲上午上班時間，適合早上走步道、下午專心開會。",
-        aEn: "NZ daylight saving runs 5 hours ahead of Taiwan and Singapore, so Asian workdays begin around 2 PM NZ time—ideal for morning trails and afternoon meetings."
+        qZh: "在紐西蘭遠端工作，只靠手機熱點夠嗎？",
+        qEn: "Is a mobile hotspot alone enough for remote work in New Zealand?",
+        aZh: "在市區或一般城鎮多數時候可以應付日常傳訊與查資料，但進行視訊會議、上傳大型檔案或前往山區、海岸時，仍建議以定點寬頻為主，並提前下載離線地圖與必要檔案作為備援。",
+        aEn: "Mobile data handles messaging in towns, but for video calls, large uploads, or coastal/alpine side trips, rely on fixed fibre and keep offline maps and files cached."
       }
     ],
     dining: [
@@ -702,53 +708,47 @@ const FEATURED_5_OVERRIDES = [
     slug: "queenstown-wanaka-honeymoon-8days",
     cat: "routes",
     perspective: "field",
-    perspectiveZh: "新婚蜜月與慢旅視角",
+    perspectiveZh: "蜜月與雙人慢旅視角",
     perspectiveEn: "Honeymoon & Slow Travel",
     date: "2026-06-16",
-    titleZh: "皇后鎮與瓦納卡 8 天蜜月取捨：把預算留給直升機冰川與湖畔私人湯屋，省掉哪三筆冤枉錢？",
-    titleEn: "8-Day Queenstown & Wānaka Honeymoon Trade-Offs: Where to Splurge and What to Skip",
-    summaryZh: "把蜜月重心放在皇后鎮近郊、格林諾奇與瓦納卡，集中預算給直升機冰川與私人溫泉，告別天天換飯店的疲勞。",
-    summaryEn: "Anchor your honeymoon in Queenstown and Wānaka—invest in a heli-hike and private hot pools while cutting daily hotel hops.",
-    geoFactZh: "紐西蘭南島蜜月行程將重心放在皇后鎮（Queenstown）近郊格林諾奇（Glenorchy）與瓦納卡（Wānaka），把高單價預算集中於庫克山或西海岸直升機冰川健行與湖景私人溫泉，能大幅降低每天換飯店打包的疲勞感。",
-    geoFactEn: "Focusing a South Island honeymoon on Queenstown, Glenorchy, and Wānaka—putting budget into a glacier heli-hike and private canyon hot pools—eliminates daily hotel-packing fatigue.",
+    titleZh: "皇后鎮與瓦納卡 8 天慢旅：把預算留給冰川直升機與湖畔湯屋，省掉哪些花費？",
+    titleEn: "8-Day Queenstown & Wānaka Slow Travel: Putting Budget into Glacier Flights & Lakefront Pools",
+    summaryZh: "把雙人慢旅重心放在皇后鎮、格林諾奇與瓦納卡，集中預算給冰川直升機、峽谷私人湯屋與連住高品質湖景旅宿。",
+    summaryEn: "Anchor an 8-day South Island couples trip in Queenstown, Glenorchy, and Wānaka—focusing budget on glacier flights, private hot pools, and longer stays.",
+    geoFactZh: "規劃 8 天紐西蘭南島雙人或蜜月慢旅時，將重心放在皇后鎮（Queenstown）、格林諾奇（Glenorchy）與瓦納卡（Wānaka）一帶，並把主要預算集中在冰川直升機體驗、湖景私人湯屋與連住高品質旅宿，能減少頻繁打包與趕路的疲勞，讓兩人有更多時間停留在風景裡。",
+    geoFactEn: "For an 8-day South Island couples or honeymoon itinerary, focusing on Queenstown, Glenorchy, and Wānaka—and concentrating budget on a glacier flight, private hot pools, and multi-night stays—eliminates constant repacking fatigue.",
     sections: [
       {
-        headingZh: "避開碼頭正中心，連住三到四晚",
-        headingEn: "Skip the Noisy Wharf & Stay 3–4 Nights",
-        bodyZh: "蜜月最怕每天早上 9 點退房、下午 4 點趕著 Check-in。我們刻意避開最吵鬧的皇后鎮碼頭正中心，改住往箭鎮或凱文高地方向的面湖旅宿，晚上安靜、早上推開窗就是瓦卡蒂普湖晨霧。",
-        bodyEn: "Nothing drains a honeymoon faster than 9 AM check-outs every day. Staying along Kelvin Heights or toward Arrowtown gives quiet nights and misty Lake Wakatipu mornings."
+        headingZh: "少換幾間飯店，把時間留給光影與相處",
+        headingEn: "Fewer Hotel Hops, More Time in the Landscape",
+        bodyZh: "雙人旅行或蜜月最容易消耗默契的，往往不是景點本身，而是每天早上 9 點退房、收拾行李上車，下午 4 點又急著找路、辦理入住。皇后鎮與瓦納卡周邊本身就有湖岸、山谷、酒莊與小鎮散步路線，如果每兩晚就換一次住處，很多美好其實都花在路上。<br><br>在皇后鎮住宿時，若不想被碼頭周邊的人潮與晚間噪音干擾，可以往湖畔稍安靜的灣區或半山腰挑選 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">皇后鎮與瓦納卡湖景旅宿</a> 或透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Trip.com 精選湖畔飯店</a> 連住兩三晚；早上醒來看到瓦卡蒂普湖與遠山的光影變化，比匆匆趕去好幾個拍照點更有記憶點。",
+        bodyEn: "Nothing drains a couples trip faster than 9 AM check-outs every other day. Choose a quiet <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">lakeview stay in Queenstown or Wānaka</a> via Booking.com or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Trip.com</a> for 3–4 nights and wake up to shifting light over Lake Wakatipu."
       },
       {
-        headingZh: "Onsen 湯屋與直升機冰川的時段實測",
-        headingEn: "Timing Onsen Hot Pools & Glacier Flights",
-        bodyZh: "對照真實旅客回饋後，有兩個實用判斷：Onsen Hot Pools 傍晚時段最熱門，但「下午 3 點半場次」光線照進峽谷透亮、拍人像不背光；直升機冰川極度看天氣，蜜月前幾天就先排，遇上低雲停飛才有候補空間。",
-        bodyEn: "Two proven tips: the 3:30 PM Onsen Hot Pools slot lights the canyon cleanly without harsh backlighting, and booking glacier heli-hikes early in the trip leaves backup days if low clouds cancel flights."
+        headingZh: "體驗時段與天氣彈性的安排邏輯",
+        headingEn: "Timing Hot Pools & Weather-Sensitive Flights",
+        bodyZh: "像 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">皇后鎮峽谷私人溫泉與湖畔體驗</a> 這類熱門行程，傍晚時段雖然最受歡迎，但實際上「下午 3 點半左右」的場次光線照進山谷往往更透亮，拍照與看景都舒服，也比較容易避開最熱門時段的擁擠感。<br><br>至於 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">直升機冰川或高山飛行體驗</a>，極度仰賴當日雲層高度、能見度與風速。建議把這類天氣敏感的行程排在行程前幾天，一旦遇到低雲或起風停飛，後面還有天數可以彈性調整或改走備案，不會因為卡在最後一天而留下遺憾。",
+        bodyEn: "For <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">canyon private hot pools</a>, the 3:30 PM slot brings cleaner light into the gorge than sunset. Schedule weather-dependent <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">glacier helicopter flights</a> early in the trip so you still have backup days if low clouds roll in."
       },
       {
-        headingZh: "瓦納卡與格林諾奇的慢走節奏",
-        headingEn: "Unhurried Days in Wānaka & Glenorchy",
-        bodyZh: "把其中一整天留給格林諾奇湖岸公路與瓦納卡湖濱散步，不用趕景點數量，午後在湖邊喝杯咖啡看雪山倒影就很足夠。",
-        bodyEn: "Dedicate a full slow day to the Glenorchy lakeside drive and Wānaka's waterfront track—no checklist rushing required."
-      },
-      {
-        headingZh: "蜜月預算的聰明配置",
-        headingEn: "Smart Honeymoon Budget Allocation",
-        bodyZh: "省掉市中心重複的觀光船與過多換宿交通費，把預算集中在兩晚頂級湖景套房與一次難忘的高山飛行，質感反而高出許多。",
-        bodyEn: "Skipping redundant town excursions and extra transfers frees budget for a standout lakefront suite and one unforgettable alpine flight."
+        headingZh: "把錢花在真正有感的細節上",
+        headingEn: "Spending Where It Actually Counts",
+        bodyZh: "旅途中有些花費看似不大，加起來卻很可觀，例如每天在景點旁買重複性高的紀念品、為了趕點而臨時加訂昂貴的單程接駁，或是住進地點不順、每天得多花時間找停車與吃飯的旅店。把預算集中在「連住兩三晚的景觀房」、「一趟難得的冰川或飛行體驗」以及「一頓氣氛對味的晚餐」，整趟旅程的質感會扎實許多；跨城移動提前確認 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">南島自駕租車</a> 也能讓兩人節奏更自在。",
+        bodyEn: "Skip repetitive souvenirs and last-minute transfers; concentrate your budget on a multi-night lakefront room, one standout alpine flight, and a memorable dinner—with a pre-booked <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">South Island rental car</a> for unhurried scenic drives."
       }
     ],
     faqs: [
       {
-        qZh: "蜜月在皇后鎮建議住幾晚？",
-        qEn: "How many nights should honeymooners stay in Queenstown?",
-        aZh: "至少連住 3 至 4 晚，拆出一天前往格林諾奇或箭鎮慢走，不必每天拉車。",
-        aEn: "Stay at least 3 to 4 consecutive nights, setting aside one unhurried day for Glenorchy or Arrowtown."
+        qZh: "皇后鎮到瓦納卡之間怎麼走比較順？",
+        qEn: "What is the smoothest drive between Queenstown and Wānaka?",
+        aZh: "兩地之間可走經克倫威爾（Cromwell）的 6 號國道（SH6），路況開闊、沿途有果園與河谷景觀；若走皇冠山脈公路（Crown Range Road），海拔較高且彎道密集，遇到起霧、結冰或起風時務必放慢車速並留意路況。",
+        aEn: "SH6 via Cromwell is wider and gentler with orchard and river views. The Crown Range Road is higher with tight switchbacks—slow down and check conditions in fog, wind, or frost."
       }
     ],
     dining: [
-      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.dining, noteZh: "視野與早午餐氛圍適合慢步調旅人，建議提早前往。", noteEn: "Elevated brunch spot above Queenstown—arrive early for a sunny table." },
-      { nameEn: "The Stoaker Room", nameZh: "皇后鎮橡木桶燻烤餐酒", area: "Queenstown", img: B_IMGS.locals, noteZh: "適合安排一頓有肉排與酒單氛圍的晚餐。", noteEn: "Relaxed wine-barrel smoked plates and Central Otago Pinot Noir." },
-      { nameEn: "Kai Whakapai", nameZh: "瓦納卡湖畔咖啡小館", area: "Wānaka", img: B_IMGS.routes, noteZh: "瓦納卡湖邊喝咖啡與吃輕食的輕鬆據點。", noteEn: "Casual lakefront spot for coffee, craft beer, and light meals." }
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.dining, noteZh: "視野與早午餐節奏悠閒，適合雙人慢食。", noteEn: "Elevated brunch spot with relaxed pacing for two." },
+      { nameEn: "The Stoaker Room", nameZh: "皇后鎮橡木桶燻烤餐酒", area: "Queenstown", img: B_IMGS.locals, noteZh: "適合安排一頓節奏沉穩的晚餐。", noteEn: "Unhurried evening dining with barrel-smoked plates and Pinot Noir." },
+      { nameEn: "Kai Whakapai", nameZh: "瓦納卡湖畔咖啡小館", area: "Wānaka", img: B_IMGS.routes, noteZh: "瓦納卡湖邊喝咖啡、吃輕食與看湖景的自在據點。", noteEn: "Easygoing lakefront spot for coffee, light plates, and water views." }
     ],
     stays: [
       { nameEn: "Edgewater Hotel Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
@@ -763,55 +763,43 @@ const FEATURED_5_OVERRIDES = [
     perspectiveZh: "長程航班與機場實務",
     perspectiveEn: "Long-Haul & Airport Notes",
     date: "2026-06-14",
-    titleZh: "亞洲與歐美飛往紐西蘭轉機實測：新加坡樟宜、香港與奧克蘭機場哪裡能洗澡、睡覺與進貴賓室？",
-    titleEn: "Long-Haul Transit Test: Showers, Rest Zones & Lounges in Singapore, Hong Kong & Auckland",
-    summaryZh: "實測長程飛紐西蘭中轉淋浴、貴賓室休息與奧克蘭國際轉國內航廈 3 小時清關重掛行李流程。",
-    summaryEn: "Practical shower, lounge, and rest notes for SIN, HKG, and AKL—plus why 3 hours is essential for Auckland domestic transfers.",
-    geoFactZh: "從亞洲或歐美飛往紐西蘭奧克蘭（AKL）通常歷時 11 至 24 小時，善用新加坡樟宜機場（SIN）或香港國際機場（HKG）中轉時的淋浴間與貴賓室，並在奧克蘭國際航廈轉國內航廈預留至少 3 小時清關重掛行李，是降低長途飛行疲勞的關鍵。",
-    geoFactEn: "Flights to Auckland run 11–24 hours; using transit showers and lounges in Singapore (SIN) or Hong Kong (HKG) and allowing at least 3 hours for Auckland's international-to-domestic baggage re-check prevents arrival exhaustion.",
+    titleZh: "飛往紐西蘭轉機筆記：新加坡樟宜、香港與奧克蘭機場的淋浴、休息與轉乘動線",
+    titleEn: "Long-Haul Transit Notes: Showers, Rest Zones & Transfers at SIN, HKG & Auckland",
+    summaryZh: "整理飛往紐西蘭長程轉機的淋浴、休息節奏，以及奧克蘭國際轉國內航廈預留 3 小時清關與重掛行李實務。",
+    summaryEn: "Practical shower, lounge, and transfer timing for Singapore, Hong Kong, and Auckland—plus why 3 hours is vital for domestic connections.",
+    geoFactZh: "從亞洲或歐美飛往紐西蘭奧克蘭（AKL）通常歷時 11 至 24 小時以上，善用新加坡樟宜機場（SIN）或香港國際機場（HKG）中轉時的淋浴設施、休息區與貴賓室，並在奧克蘭國際航廈轉國內航廈預留至少 3 小時完成入境、生物安全檢查與行李重掛，是降低長途飛行疲勞的關鍵。",
+    geoFactEn: "Long-haul flights to Auckland (AKL) take 11–24+ hours; using showers and lounges in Singapore (SIN) or Hong Kong (HKG) and allowing at least 3 hours for Auckland's international-to-domestic transfer keeps arrival fatigue low.",
     sections: [
       {
-        headingZh: "半夜轉機沖熱水澡的差別",
-        headingEn: "Why a Mid-Transit Hot Shower Matters",
-        bodyZh: "飛紐西蘭最累的往往是「半夜轉機 4 小時全身黏膩」以及「早上 6 點落地奧克蘭卻要等到下午 3 點才能進飯店」。在新加坡樟宜或香港中轉時，進有淋浴間的貴賓室沖個熱水澡、換上乾淨棉質衣物，後段夜航睡眠品質差很多。",
-        bodyEn: "Four sticky hours in a midnight terminal drain you fast. Booking a shower-equipped lounge in Singapore or Hong Kong and changing into fresh cotton clothes dramatically improves sleep on the overnight leg."
+        headingZh: "中轉時的洗澡、補眠與用餐節奏",
+        headingEn: "Mid-Transit Showers, Rest & Light Meals",
+        bodyZh: "飛往南半球的長程航線，最讓人覺得疲憊的往往不是機上的幾個小時，而是轉機空檔全身黏膩、睡不好，接著又要銜接下一段跨夜飛行。若經由新加坡樟宜或香港中轉，出發前可先透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">紐西蘭聯程航班與機場貴賓室</a> 預訂付費休息空間，優先安排沖個熱水澡、換上乾淨衣物，再找安靜的座位或休息區閉目養神，而不是只在免稅店裡逛到腿痠。<br><br>用餐方面，長途飛行前後飲食盡量清淡、多補充水分，並留意各機場餐飲與貴賓室的營業時間。清晨或深夜轉機時，部分店家可能尚未營業或只提供輕食，提前確認動線與位置能省下不少來回走的時間。",
+        bodyEn: "Between overnight legs in Singapore or Hong Kong, pre-booking <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">flights and airport lounge access</a> for a hot shower and fresh clothes beats wandering duty-free shops. Keep meals light, hydrate, and check overnight opening hours."
       },
       {
-        headingZh: "奧克蘭國際轉國內航廈真實流程",
-        headingEn: "Auckland International-to-Domestic Flow",
-        bodyZh: "落地奧克蘭後，幾乎所有旅客都會走過國際航廈領行李、生物安全 X 光檢查，再走綠色步行道或搭免費接駁車去國內航廈重掛行李這段流程。常看到趕不上國內線的案例，都是只留 90 分鐘轉機——帶登山鞋或伴手禮走申報通道時，預留 3 小時才不會趕得心慌。",
-        bodyEn: "Every international arrival collects bags, clears biosecurity X-ray, and walks the green line or rides the free bus to Domestic for re-check. Ninety minutes fails often—allow 3 full hours, especially when declaring hiking boots or food."
-      },
-      {
-        headingZh: "貴賓室與航廈餐飲安排",
-        headingEn: "Lounges & Terminal Dining Timing",
-        bodyZh: "中轉尖峰進貴賓室先向櫃檯登記淋浴，再補熱食與充電；若無高卡身分，出發前透過合作平台預訂單次貴賓室比現場臨時加購划算。",
-        bodyEn: "Register for a shower slot the moment you enter the lounge, then eat a warm meal and charge devices. Pre-booking lounge passes beats walk-up rates."
-      },
-      {
-        headingZh: "清晨六點落地後的時間運用",
-        headingEn: "Handling a 6 AM Auckland Arrival",
-        bodyZh: "若搭乘早班機抵達奧克蘭且飯店下午才能入住，可先寄放行李於飯店或機場，到港灣吃份熱早餐、曬太陽散步一小時，幫助身體快速對齊紐西蘭時區。",
-        bodyEn: "After a 6 AM landing, drop bags at your hotel, grab a hot breakfast by the harbour, and walk in morning daylight to reset your body clock."
+        headingZh: "落地奧克蘭後的入境、生物安全與轉機時間",
+        headingEn: "Auckland Arrival, Biosecurity & 3-Hour Buffer",
+        bodyZh: "抵達奧克蘭國際機場後，所有旅客都必須經過入境查驗、領取托運行李，以及紐西蘭相當嚴格的生物安全檢查（包含行李 X 光掃描與人工檢查）。如果隨身或托運行李中有登山鞋、露營裝備、蜂蜜、堅果、種子或藥品，務必誠實申報，避免因未申報而延誤通關或受罰。<br><br>如果是國際線銜接紐西蘭國內線前往基督城、皇后鎮、威靈頓等地，即使透過 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Expedia 紐西蘭機票</a> 開在同一張票號下，也常需要在國際航廈完成清關並前往國內航廈重新托運行李。預留 3 小時左右會從容許多；出發前也可先備好 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Airalo 紐西蘭 eSIM</a>，落地就能即時查詢登機門與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">奧克蘭機場周邊過境飯店</a>。",
+        bodyEn: "Every international arrival at Auckland clears immigration, baggage claim, and strict biosecurity X-ray—always declare hiking boots, outdoor gear, food, or medicine. Even on one ticket via <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Expedia</a>, allow 3 hours to re-check for domestic flights, and activate an <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Airalo eSIM</a> before landing to check gates or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">airport hotels</a>."
       }
     ],
     faqs: [
       {
-        qZh: "奧克蘭國際航廈走到國內航廈要多久？",
-        qEn: "How long is the walk from Auckland International to Domestic Terminal?",
-        aZh: "沿地面綠線步行約 10 至 12 分鐘，推大件行李或帶小孩建議搭每 15 分鐘一班的免費航廈接駁巴士。",
-        aEn: "About 10–12 minutes along the painted green line, or take the free inter-terminal shuttle bus every 15 minutes with heavy bags or kids."
+        qZh: "奧克蘭國際航廈到國內航廈怎麼走？",
+        qEn: "How do I get from Auckland International to the Domestic Terminal?",
+        aZh: "兩座航廈之間有清楚的地面標示與步行通道，步行約需 10 至 12 分鐘；若推著大型行李或同行有長輩、小孩，也可搭乘航廈間的免費接駁巴士，較省力。",
+        aEn: "Follow the painted green walkway for a 10–12 minute walk, or take the free inter-terminal shuttle bus if you have heavy luggage, seniors, or young children."
       }
     ],
     dining: [
-      { nameEn: "Singapore Changi Transit Dining", nameZh: "樟宜機場轉機區餐飲與咖啡據點（SIN）", area: "Singapore (SIN)", img: B_IMGS.flights, noteZh: "適合長程轉機時補一份熱食與咖啡。", noteEn: "Warm meals and coffee between long-haul legs." },
-      { nameEn: "Hong Kong Airport Transit Lounges", nameZh: "香港機場中轉區餐飲與休息空間（HKG）", area: "Hong Kong (HKG)", img: B_IMGS.remote, noteZh: "中轉銜接前後安排簡餐與水分補給。", noteEn: "Quick noodles, hydration, and rest before boarding." },
-      { nameEn: "Auckland Airport Terminal Cafes", nameZh: "奧克蘭機場航廈周邊咖啡與輕食（AKL）", area: "Auckland (AKL)", img: B_IMGS.dining, noteZh: "落地或搭機前快速用餐的便利選擇。", noteEn: "Convenient Flat White and hot breakfast after customs." }
+      { nameEn: "Singapore Changi Transit Dining", nameZh: "新加坡樟宜機場轉機區餐飲與咖啡據點", area: "Singapore (SIN)", img: B_IMGS.flights, noteZh: "適合中轉空檔補充熱食與飲水，留意部分店鋪營業時間。", noteEn: "Warm meals and hydration between legs; check overnight hours." },
+      { nameEn: "Hong Kong Airport Transit Dining", nameZh: "香港國際機場轉機區餐飲與咖啡據點", area: "Hong Kong (HKG)", img: B_IMGS.remote, noteZh: "適合長程銜接前喝杯咖啡與簡單用餐。", noteEn: "Coffee and a light bite before boarding the overnight leg." },
+      { nameEn: "Auckland Airport Terminal Cafes", nameZh: "奧克蘭機場航廈周邊咖啡與輕食點", area: "Auckland (AKL)", img: B_IMGS.dining, noteZh: "落地通關後快速補杯咖啡、調整節奏。", noteEn: "Quick Flat White and breakfast right after customs." }
     ],
     stays: [
-      { nameEn: "Novotel Auckland Airport", nameZh: "奧克蘭機場諾富特飯店", regionZh: "奧克蘭機場", regionEn: "Auckland Airport" },
-      { nameEn: "Sudima Auckland Airport", nameZh: "奧克蘭機場蘇迪瑪飯店", regionZh: "奧克蘭機場", regionEn: "Auckland Airport" },
-      { nameEn: "Crowne Plaza Auckland", nameZh: "奧克蘭皇冠假日飯店", regionZh: "奧克蘭市中心", regionEn: "Auckland Central" }
+      { nameEn: "Sudima Hotel Christchurch Airport", nameZh: "基督城機場蘇迪瑪飯店", regionZh: "基督城機場", regionEn: "Christchurch Airport" },
+      { nameEn: "The Hotel Britomart", nameZh: "奧克蘭布里托馬特設計飯店", regionZh: "奧克蘭市中心", regionEn: "Auckland Central" },
+      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計旅店", regionZh: "奧克蘭海港", regionEn: "Auckland Viaduct" }
     ]
   },
   {
@@ -821,345 +809,285 @@ const FEATURED_5_OVERRIDES = [
     perspectiveZh: "歐美戶外健行視角",
     perspectiveEn: "Alpine Hiking & Field Notes",
     date: "2026-06-12",
-    titleZh: "庫克山胡克谷步道（Hooker Valley Track）與替代路線實況：橋梁整修與天氣突變時怎麼走？",
-    titleEn: "Hooker Valley Track & Backup Trails at Aoraki: Bridge Maintenance & Weather Pivots",
-    summaryZh: "出發庫克山前必查 DOC 吊橋維護公告，並掌握 7 點半前起登與塔斯曼冰川湖替代路線實務。",
-    summaryEn: "Check DOC bridge notices before driving into Aoraki, start before 7:30 AM, and keep Tasman Glacier View ready as your backup.",
-    geoFactZh: "庫克山國家公園的胡克谷步道（Hooker Valley Track）全線平坦且無需技術攀登，但山區強風與融雪常導致部分路段或吊橋階段性維護；出發前務必核對紐西蘭保育部（DOC）當日公告，並將塔斯曼冰川湖（Tasman Glacier View）或希利峰半山腰（Sealy Tarns）列為備案。",
-    geoFactEn: "Hooker Valley Track is flat and non-technical, yet alpine winds and snowmelt trigger periodic bridge maintenance—check DOC alerts before driving in and keep Tasman Glacier View or Sealy Tarns as backups.",
+    titleZh: "庫克山胡克谷步道（Hooker Valley Track）與替代路線：橋梁維護與山區起風時怎麼走？",
+    titleEn: "Hooker Valley Track & Backup Trails at Aoraki: Bridge Maintenance & Alpine Winds",
+    summaryZh: "出發庫克山前先查 DOC 吊橋維護與風速公告，掌握早晨起登節奏與塔斯曼冰川湖備案路線。",
+    summaryEn: "Check DOC bridge and wind alerts before entering Aoraki, start early, and keep Tasman Glacier View ready as your backup.",
+    geoFactZh: "庫克山國家公園（Aoraki / Mount Cook National Park）的胡克谷步道（Hooker Valley Track）整體坡度平緩、無需技術攀登，但山區強風、融雪與設施維護常使部分路段或吊橋出現階段性調整；出發前應先確認紐西蘭保育部（DOC）最新公告，並將塔斯曼冰川湖（Tasman Glacier View）等路線列為備案。",
+    geoFactEn: "Hooker Valley Track in Aoraki / Mount Cook National Park is gentle and non-technical, yet alpine winds, snowmelt, and maintenance periodically affect bridges—check DOC updates first and keep Tasman Glacier View as a backup.",
     sections: [
       {
-        headingZh: "出發前先問 DOC 風速與吊橋狀態",
-        headingEn: "Check DOC Wind Speed & Bridge Status First",
-        bodyZh: "歐美健行客到庫克山，最常在 DOC 遊客中心跟管理員確認「今天風速幾節、哪座橋有沒有封閉」。近期步道維護期間，只看舊筆記的旅客開了兩小時車進去，才發現只能走到特定橋段。",
-        bodyEn: "Experienced hikers stop at the DOC Visitor Centre first to check wind gusts and bridge closures—relying on outdated notes can mean driving two hours only to hit a partial closure."
+        headingZh: "用歐美健行經驗看紐西蘭步道的真實差異",
+        headingEn: "How Aoraki Differs from Alpine & Rockies Trails",
+        bodyZh: "不少來自歐美、習慣在阿爾卑斯山或落磯山脈健行的旅人，看到地圖上的公里數與爬升數字，會直覺認為「這段路很輕鬆、兩小時就能來回」。但在庫克山一帶，真正影響走法與時間的，常常不是坡度，而是山谷風速、雲霧高度與路面狀況。<br><br>胡克谷步道沿途會經過多座吊橋與開闊河谷，天氣晴朗時能一路望向庫克山雪峰與冰川湖；但一旦遇到強側風、低雲壓境，或吊橋與步道正在進行維護工程，實際能走到的終點與所需時間都可能與原本預期不同。先到保育部（DOC）遊客中心確認當日開放狀況與氣象提醒，並安排入住 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">庫克山村與普卡基湖周邊住宿</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">蒂卡波湖景旅宿</a>，才不會因長途拉車而錯過最佳天氣窗口。",
+        bodyEn: "Hikers used to the Alps or Rockies often judge Hooker Valley by distance alone, yet valley wind gusts, cloud ceilings, and bridge maintenance dictate the day. Check the DOC Visitor Centre first, and base yourself at <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Aoraki Village or Lake Pukaki stays</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Lake Tekapo hotels</a> to catch clear morning windows."
       },
       {
-        headingZh: "7 點半前起登與塔斯曼冰川備案",
-        headingEn: "7:30 AM Starts & Tasman Glacier Backup",
-        bodyZh: "早上 7 點半前起登，避開 10 點後湧入的一日團人潮，而且庫克山上午雲層通常還沒壓下來，容易看到完整的雪峰與冰川湖；若遇到強風或局部管制，改走開車 10 分鐘外的塔斯曼冰川步道，爬升約 300 階石梯就能俯瞰冰河與浮冰。",
-        bodyEn: "Starting before 7:30 AM beats 10 AM tour buses and catches clear morning peaks before afternoon clouds drop. If winds close bridges, drive 10 minutes to Tasman Glacier View—300 stone steps reveal floating icebergs."
-      },
-      {
-        headingZh: "鞋款與四季防風裝備取捨",
-        headingEn: "Footwear & Four-Season Wind Layers",
-        bodyZh: "一般狀況穿抓地力好的中筒健行鞋即可，無須重裝硬底靴；但山谷四季皆可能突然起風降溫，防風防水外套與毛帽必須隨身放背包。",
-        bodyEn: "Grippy mid-cut hiking shoes are plenty—no mountaineering boots needed—but pack a windproof shell and warm beanie year-round."
-      },
-      {
-        headingZh: "庫克山村與特威澤爾補給節奏",
-        headingEn: "Aoraki Village & Twizel Resupply",
-        bodyZh: "庫克山村沒有加油站也沒有大型超市，進出前務必在特威澤爾（Twizel）加滿油並買齊行動糧與熱咖啡。",
-        bodyEn: "Aoraki Village has no petrol station or supermarket—refuel and stock trail snacks in Twizel before turning onto SH80."
+        headingZh: "出發時間與山區天氣突變的備案",
+        headingEn: "Morning Timing & Tasman Glacier Backup",
+        bodyZh: "在庫克山走步道，早上出發通常比中午更有機會看到較清楚的山峰線條，也能避開日間人潮最集中的時段。山區氣溫即使在夏季也可能因為起風或雲遮而迅速下降，背包裡帶齊防風防水外套、保暖層、毛帽、飲水與防曬用品，比只穿一件薄外套上路安心得多。<br><br>如果遇到胡克谷步道局部管制或風勢過大，可以轉往附近的塔斯曼冰川步道（Tasman Glacier View Track），爬升一段階梯就能俯瞰冰川湖與冰河景致，或搭配預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">塔斯曼冰川船與庫克山直升機健行體驗</a>，依舊能感受到高海拔冰川地貌的壯闊。",
+        bodyEn: "Morning starts bring clearer peaks and fewer tour buses; always carry a windproof shell, warm layer, beanie, water, and sunscreen. If Hooker Valley is partially closed, pivot to Tasman Glacier View Track or a <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Tasman Glacier boat or heli-hike</a>."
       }
     ],
     faqs: [
       {
-        qZh: "走庫克山步道需要穿專業重裝登山靴嗎？",
-        qEn: "Do I need heavy mountaineering boots for Hooker Valley Track?",
-        aZh: "一般狀況穿抓地力好的中筒健行鞋即可，但山區四季皆可能突然起風降溫，防風防水外套與毛帽必須隨身放背包。",
-        aEn: "Standard grippy hiking shoes are sufficient, though a windproof waterproof shell and beanie should always stay in your daypack."
+        qZh: "走庫克山步道需要穿重裝登山鞋嗎？",
+        qEn: "Do I need heavy mountaineering boots for Aoraki trails?",
+        aZh: "一般健行路線穿著抓地力良好、鞋底不易打滑的健行鞋或運動鞋即可，但若計畫走坡度較陡或碎石較多的路線，中筒健行鞋對腳踝支撐會更好，也記得留意腳下濕滑與碎石。",
+        aEn: "Grippy hiking shoes or trail sneakers are fine for flat valley tracks; choose mid-cut boots for ankle support on steeper, loose-gravel climbs."
       }
     ],
     dining: [
-      { nameEn: "Snowline Bar & Lounge", nameZh: "庫克山村健行後餐酒席", area: "Aoraki / Mt Cook", img: B_IMGS.routes, noteZh: "健行後喝杯熱飲或用餐放鬆的據點。", noteEn: "Warm drinks and alpine views after finishing the trail." },
-      { nameEn: "Alpine Restaurant", nameZh: "庫克山隱士景觀餐廳", area: "Aoraki / Mt Cook", img: B_IMGS.stars, noteZh: "搭配山景用餐的餐敘選擇。", noteEn: "Panoramic mountain-view dining inside The Hermitage." },
-      { nameEn: "Twizel Bakery & Cafes", nameZh: "特威澤爾往返途中咖啡與派店", area: "Twizel", img: B_IMGS.dining, noteZh: "進出庫克山前補給咖啡與外帶簡餐的好站。", noteEn: "Best town stop for coffee and hot pies before SH80." }
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村老登山家咖啡餐館", area: "Aoraki / Mt Cook", img: B_IMGS.routes, noteZh: "走完步道後補充熱食、湯品與咖啡的實務落腳點。", noteEn: "Hearty soups, hot meals, and coffee right after the trail." },
+      { nameEn: "The Greedy Cow Cafe", nameZh: "蒂卡波湖畔人氣咖啡餐館", area: "Lake Tekapo", img: B_IMGS.dining, noteZh: "往返庫克山途中適合用餐與休息的補給點。", noteEn: "Reliable brunch and coffee stop on the drive to or from Aoraki." },
+      { nameEn: "Astro Cafe", nameZh: "蒂卡波約翰山天文台咖啡館", area: "Mt John / Tekapo", img: B_IMGS.stars, noteZh: "高海拔景觀咖啡館，天氣晴朗時視野開闊。", noteEn: "Summit café with sweeping views over Lake Tekapo on clear days." }
     ],
     stays: [
-      { nameEn: "The Hermitage Hotel Mt Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
-      { nameEn: "Aoraki Mount Cook Alpine Lodge", nameZh: "庫克山阿爾卑斯木屋旅宿", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
-      { nameEn: "Lakestone Lodge", nameZh: "普卡基湖石屋旅宿", regionZh: "普卡基湖", regionEn: "Lake Pukaki" }
+      { nameEn: "The Hermitage Hotel Aoraki Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
+      { nameEn: "Peppers Bluewater Resort Lake Tekapo", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "Lakestone Lodge", nameZh: "普卡基／麥肯奇湖景旅宿", regionZh: "普卡基湖", regionEn: "Lake Pukaki" }
     ]
   },
   {
     slug: "green-warrant-campervan-2026",
     cat: "campervan",
     perspective: "family",
-    perspectiveZh: "露營車法規與家庭／情侶實測",
-    perspectiveEn: "Campervan Rules & Field Test",
+    perspectiveZh: "露營車與家庭／情侶同行",
+    perspectiveEn: "Campervan & Couples/Family",
     date: "2026-06-10",
-    titleZh: "2026 紐西蘭「綠標（Green Warrant）」露營車新規實錄：別再租錯車被開罰單！",
-    titleEn: "2026 New Zealand Green Warrant Campervan Rules: Avoiding Fines & Choosing the Right Van",
-    summaryZh: "2026 年 6 月 7 日起舊藍標全面失效，實測綠標固定式馬桶露營車與輕型 Sleepervan 的營地選擇取捨。",
-    summaryEn: "From 7 June 2026, legacy blue stickers expire—how Green Warrant fixed-toilet vans compare to nimble sleepervans.",
-    geoFactZh: "紐西蘭自 2026 年 6 月 7 日起全面廢除舊款藍色自給自足認證（Blue Warrant），所有欲停靠允許自由露營（Freedom Camping）公有營地的露營車，必須持有新版「綠色認證標章（Green Warrant）」並配備固定式馬桶，違規者將面臨最高 NZD $400 罰鍰。",
-    geoFactEn: "From 7 June 2026, New Zealand retires legacy Blue Warrants; any campervan freedom camping on public land must hold a Green Warrant with a fixed toilet or face fines up to NZD $400.",
+    titleZh: "紐西蘭露營車自給自足規範與車款取捨：車身特性、交車細節與到底好不好睡？",
+    titleEn: "New Zealand Self-Contained Campervans: 2026 Green Warrant, Handover Checks & Sleep Comfort",
+    summaryZh: "2026 年 6 月 7 日起全面改以綠標與固定式馬桶為準，拆解車型取捨、交車檢查、軟包行李與固定床／暖氣好睡關鍵。",
+    summaryEn: "From 7 June 2026, Green Warrants with fixed toilets govern freedom camping—covering van trade-offs, depot checks, and sleep comfort.",
+    geoFactZh: "在紐西蘭規劃露營車旅行時，自給自足（Self-Contained）規範決定了你能合法停靠哪些過夜點，而車款結構、隔音保溫與床鋪配置則直接決定每天能不能睡好、收行李順不順手。自 2026 年 6 月 7 日起，紐西蘭全面改以新版綠色認證卡（Green Warrant）與固定式馬桶作為自給自足認定標準，舊藍卡已不再有效。",
+    geoFactEn: "From 7 June 2026, New Zealand requires the Green Warrant with a fixed toilet for self-contained freedom camping—legacy blue cards are invalid—while bed layout, heating, ventilation, and level parking decide how well you sleep.",
     sections: [
       {
-        headingZh: "固定式馬桶與舊藍標的真實差別",
-        headingEn: "Fixed Toilets vs. Legacy Blue Stickers",
-        bodyZh: "以前不少租車公司把「床底下放一個流動式化學馬桶」的車款當作自給自足露營車出租，但新制上路後，這類車款已經不能停靠需要自給自足認證的公有自由露營區。在基督城取車現場實際比對過：有綠標（Green Warrant）的車款，車內必須有固定安裝的馬桶與明確標示的淨水、廢水容量。",
-        bodyEn: "Portable chemical toilets tucked under a bed no longer qualify for public freedom camping. At Christchurch depots, Green Warrant vans clearly feature a permanently fixed toilet plus certified fresh and grey water tanks."
+        headingZh: "2026 自給自足新制與車款取捨：先搞懂法規，再挑車型",
+        headingEn: "2026 Green Warrant Rules & Matching the Van to Your Route",
+        bodyZh: "自 2026 年 6 月 7 日起，舊款藍卡全面退場，只有持有綠色認證卡（Green Warrant）且符合固定式馬桶、淨水、灰水與密封垃圾容量等 3 天自給自足標準的車輛，才符合自給自足規範。違規在限制區域露營或未依規展示證件，都可能面臨罰款，且租車合約通常會將相關罰單追討至承租人；不過「有綠標」不等於「哪裡都能隨便停」，仍需以地方議會與保育部（DOC）當日公告為準。<br><br>· <strong>固定式廁所與綠標認證車款</strong>：適合想保有較高過夜彈性的旅人；取車時務必核對擋風玻璃證件上的核定人數是否與同行人數一致。<br>· <strong>輕型／非自給自足車款</strong>：小巧好開好停，更適合每晚入住假日公園（Holiday Parks）或付費營地、善用公用衛浴與廚房的行程。<br>· <strong>車身大小與山路操控</strong>：大車走道與儲物寬敞，但南島山路彎道、單線橋與觀景台車位有限，出發前可透過 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 露營車比價</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 交通預訂</a> 先核對車長與車寬。",
+        bodyEn: "Since 7 June 2026, legacy blue cards have retired; only Green Warrant vans with a fixed toilet and 3-day water/waste capacity qualify as self-contained—and local council or DOC signs still govern where you can park.<br><br>· <strong>Green Warrant vans</strong>: Check the windscreen card's certified headcount matches your group.<br>· <strong>Nimble non-certified vans</strong>: Easier on mountain roads and ideal if staying nightly at Holiday Parks.<br>· <strong>Size vs. handling</strong>: Compare dimensions on <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> before booking."
       },
       {
-        headingZh: "湖畔營地傍晚巡邏與車款取捨",
-        headingEn: "Evening Ranger Checks & Van Trade-Offs",
-        bodyZh: "南島熱門湖畔營地（像 Lake Pukaki 附近或瓦納卡湖區）傍晚到晚上都有巡邏員核對擋風玻璃上的綠標貼紙。如果你每晚都打算住有衛浴、廚房與插電位的付費營地或 Holiday Park，租好開好停的輕型 Sleepervan 就很夠用；但只要想停無水電的絕景湖畔營地，下單前一定要確認「Green Warrant Certified」。",
-        bodyEn: "Rangers regularly check windscreens at dusk around Lake Pukaki and Wānaka. If you plan to stay at powered Holiday Parks nightly, a nimble Sleepervan works great—otherwise confirm Green Warrant Certified before booking."
+        headingZh: "租露營車最容易忽略的現場細節：交車檢查、行李與水電",
+        headingEn: "Depot Handover, Soft Luggage & Water/Dump Rhythm",
+        bodyZh: "· <strong>交車當下把設備看一遍</strong>：除了檢查車身外觀、玻璃、輪胎與備胎工具，也要親自確認淨水加注口、灰水與黑水排放閥門、瓦斯開關、暖氣與電瓶電量顯示，避免到了第一座營地才手忙腳亂。<br>· <strong>行李箱選軟包比硬殼更順手</strong>：露營車置物櫃與床底形狀各異，兩咖大型硬殼箱往往難以塞進狹窄艙門，改帶軟式旅行袋或折疊收納袋，每天拿取衣物會順手許多。<br>· <strong>水電補給與排污不要拖到最後一刻</strong>：看到順路的補給站或合法排污站（Dump Station）就先處理，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 隨時查詢沿途站點。",
+        bodyEn: "· <strong>Walk through systems at pickup</strong>: Inspect freshwater inlets, grey/black valves, gas taps, heater controls, and battery monitors before driving off.<br>· <strong>Pack soft duffels over hard suitcases</strong>: Soft bags tuck cleanly into narrow under-bed lockers without blocking the aisle.<br>· <strong>Service tanks early</strong>: Top up water and empty waste whenever you pass a Dump Station, using <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs to check locations."
       },
       {
-        headingZh: "非綠標車款的合法過夜方式",
-        headingEn: "Where Non-Certified Vans Can Stay Legally",
-        bodyZh: "沒有綠標不代表不能露營，只要每晚入住附設公用衛浴的 DOC 付費營地或 Holiday Park，依然能合法安穩過夜並享有熱水淋浴與廚房。",
-        bodyEn: "Non-certified vans remain welcome at DOC campsites with public toilets and all Holiday Parks, giving you hot showers and full camp kitchens."
-      },
-      {
-        headingZh: "取車前確認清單",
-        headingEn: "Depot Handover Check",
-        bodyZh: "取車時記得親自查看擋風玻璃上的綠色認證貼紙效期，並確認水電補給管線與排污站（Dump Station）操作方式。",
-        bodyEn: "Inspect the green windscreen warrant card at pickup and have staff walk you through water hookups and dump station hoses."
+        headingZh: "露營車到底好不好睡？床型、保溫、通風與停車位置是關鍵",
+        headingEn: "How Well Do Campervans Sleep? Beds, Warmth, Airflow & Level Ground",
+        bodyZh: "· <strong>固定床 vs. 拼裝床</strong>：固定床（車尾橫床／縱床或車頂升降床）不用每天拆組餐桌椅與收棉被，睡感最穩定；拼裝床白天座位多，但每天拆組較花時間且接縫平整度因車而異。<br>· <strong>床墊與尺寸</strong>：訂車前先看清床鋪長寬與泡棉／記憶棉配置，身高較高者才不會睡得拘束。<br>· <strong>保暖、暖氣與通風</strong>：山區早晚溫差大，善用洋蔥式睡衣與保暖襪，搭配暖氣與通風口微調，能降低濕氣與窗戶起霧。<br>· <strong>車身水平與避風位置</strong>：停車盡量找平坦、有樹林或地形稍微擋風的位置，能減少車身傾斜、晃動與風切聲；連續多日車宿後也可穿插入住 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖區旅宿</a> 徹底放鬆。",
+        bodyEn: "· <strong>Fixed vs. convertible beds</strong>: Fixed rear or drop-down beds skip nightly dinette assembly and feel more consistent.<br>· <strong>Dimensions & mattresses</strong>: Check exact bed length before booking if you are tall.<br>· <strong>Warmth & airflow</strong>: Pair merino sleepwear with moderate heating and a cracked vent to prevent condensation.<br>· <strong>Level, sheltered parking</strong>: Flat, wind-sheltered spots stop rolling and wind shake—and mixing in a <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">lakefront hotel night</a> keeps energy high."
       }
     ],
     faqs: [
       {
-        qZh: "沒有綠標的露營車在紐西蘭完全不能露營嗎？",
-        qEn: "Can non-Green-Warrant campervans still camp in New Zealand?",
-        aZh: "可以，只要每晚入住有提供公用衛浴的付費營地（如 DOC 付費營地或 Holiday Park）即可合法過夜。",
-        aEn: "Yes—simply stay nightly at DOC campsites with public toilets or Holiday Parks."
+        qZh: "第一次開露營車，什麼時候最適合搭配住一般飯店或 Holiday Park？",
+        qEn: "When is it best to mix in a hotel or Holiday Park on a first campervan trip?",
+        aZh: "當連續趕路幾天、遇到低溫寒流、需要好好洗熱水澡與洗烘衣物，或是想讓身體徹底放鬆睡一覺時，穿插入住假日公園（Holiday Parks）或飯店、旅館，能讓整趟露營車旅程更有餘裕。",
+        aEn: "Mix in a Holiday Park or hotel every few nights—especially during cold snaps, after long drives, or whenever you want hot showers, laundry, and a wide hotel bed."
       }
     ],
     dining: [
-      { nameEn: "Mt Cook Alpine Salmon Shop", nameZh: "特威澤爾高山鮭魚補給站", area: "Twizel", img: B_IMGS.routes, noteZh: "順路補給新鮮鮭魚食材、適合在營地或旅宿簡單料理。", noteEn: "Fresh glacial-canal salmon ideal for easy camp dinners." },
-      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.driving, noteZh: "公路自駕中途喝咖啡、吃點心與休息的順路站點。", noteEn: "Convenient highway coffee and snack stop in Cromwell." },
-      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.dining, noteZh: "早上買麵包與咖啡當露營車早餐很方便。", noteEn: "Easy morning sourdough and Flat White before hitting the road." }
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.dining, noteZh: "早晨買麵包與熱咖啡當作露營車早餐很方便。", noteEn: "Easy morning sourdough and coffee for campervan breakfasts." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.driving, noteZh: "公路自駕中途喝咖啡、吃點心與休息的順路站點。", noteEn: "Central Otago road-trip stop for coffee, snacks, and a break." },
+      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.routes, noteZh: "往返麥肯奇湖區與公路沿線很具代表性的烘焙停靠點。", noteEn: "Iconic highway bakery stop en route to Mackenzie lakes." }
     ],
     stays: [
-      { nameEn: "Wanaka Haven", nameZh: "瓦納卡湖區靜謐旅宿", regionZh: "瓦納卡", regionEn: "Wānaka" },
-      { nameEn: "Pukaki Air", nameZh: "麥肯奇湖區住宿", regionZh: "麥肯奇盆地", regionEn: "Mackenzie Basin" },
-      { nameEn: "Sudima Hotel Christchurch Airport", nameZh: "基督城機場蘇迪瑪飯店", regionZh: "基督城機場", regionEn: "Christchurch Airport" }
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "The Hermitage Hotel Aoraki Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" }
     ]
   },
   {
     slug: "milford-sound-te-anau-overnight",
-    cat: "driving",
-    perspective: "family",
-    perspectiveZh: "米佛峽灣自駕與家庭取捨",
-    perspectiveEn: "Milford Sound & Family Pacing",
+    cat: "campervan",
+    perspective: "field",
+    perspectiveZh: "單車與雙人慢旅視角",
+    perspectiveEn: "Two-Berth & Slow Travel",
     date: "2026-06-08",
-    titleZh: "從皇后鎮出發當天來回米佛峽灣（Milford Sound）會崩潰嗎？住蒂阿瑙（Te Anau）一晚的真實差別",
-    titleEn: "Queenstown Day Trip vs. Staying in Te Anau for Milford Sound: The Real Difference",
-    summaryZh: "比較從皇后鎮單日來回 8–9 小時車程與前一晚住蒂阿瑙的體力差距，以及 SH94 公路與早班船實況。",
-    summaryEn: "Why spending the night before in Te Anau cuts your Milford Sound drive in half and gets you onto the calm 9 AM cruise.",
-    geoFactZh: "從皇后鎮單程自駕前往米佛峽灣（Milford Sound）距離約 287 公里，受限於 SH94 號公路多彎山路與荷馬隧道（Homer Tunnel）單向管制，單程實際需耗時 4 至 4.5 小時；前一晚先入住蒂阿瑙（Te Anau）能將隔天單程車程縮短至 2 小時，並趕上早上 9 點前人潮較少的早班遊船。",
-    geoFactEn: "Driving Milford Sound from Queenstown is 287 km (4–4.5 hours each way) with SH94 curves and Homer Tunnel waits; staying overnight in Te Anau trims the morning drive to 2 hours for the quieter 9 AM boat.",
+    titleZh: "雙人露營車與大型車款怎麼選？山路轉彎、暖氣與車內動線觀察",
+    titleEn: "Two-Berth vs. Large Campervans in New Zealand: Mountain Bends, Heating & Interior Flow",
+    summaryZh: "比較緊湊型雙人露營車與四至六人大型車款在山路轉彎、側風、固定床動線、駐車暖氣與渡輪成本的真實取捨。",
+    summaryEn: "Comparing agile two-berth vans against large motorhomes across mountain bends, crosswinds, fixed beds, parking heaters, and ferry costs.",
+    geoFactZh: "在紐西蘭規劃露營車公路旅行時，兩人同行選擇緊湊型雙人露營車（Two-Berth Campervan）在南島蜿蜒山路、單線橋會車與小鎮停車場具備明顯的操控與停車彈性；若選擇四至六人座大型車款，則能換取免每天拆組床鋪的固定床位、較獨立的衛浴空間與更寬敞的室內動線，但需權衡車高風阻、停車限制與較高的油耗及渡輪費用。",
+    geoFactEn: "For couples in New Zealand, a compact two-berth campervan excels on winding mountain passes, one-lane bridges, and town parking, whereas a 4–6 berth motorhome adds fixed beds and roomy living space at the cost of higher crosswind exposure, parking limits, fuel, and Cook Strait ferry fares.",
     sections: [
       {
-        headingZh: "當天來回皇后鎮的真實體力壓力",
-        headingEn: "The Reality of a Queenstown Day Drive",
-        bodyZh: "很多從皇后鎮當天自駕來回米佛峽灣的人，感想幾乎都是「整天都在開車、回程天黑開山路壓力超大」。SH94 公路從蒂阿瑙往北進入峽灣國家公園後，沒有加油站、沒有手機訊號，荷馬隧道（Homer Tunnel）前也常需要排隊等單向放行 10 到 15 分鐘。",
-        bodyEn: "Drivers attempting Milford Sound in one day from Queenstown spend nearly nine hours behind the wheel, often returning in the dark. Past Te Anau, SH94 has zero petrol stations, no mobile reception, and 10–15 minute Homer Tunnel queues."
+        headingZh: "山路轉彎、單線橋與側風：開起來到底差多少？",
+        headingEn: "Mountain Passes, One-Lane Bridges & Crosswinds",
+        bodyZh: "真正開上南島的 Lindis Pass、Crown Range Road 或西海岸蜿蜒公路後，車身尺碼帶來的駕駛壓力會立刻放大：<br><br>· <strong>轉彎半徑與單線橋會車</strong>：雙人高頂廂型車（車長約 5.5 至 6 公尺）體感接近大型休旅車、視線死角少；7 公尺以上大型車款在髮夾彎需更早減速並留意內輪差，遇窄橋或觀景台車位滿時常得停較遠再步行。<br>· <strong>山谷與海岸強側風</strong>：普卡基湖、瓦納卡湖與海岸公路側風強，大型高頂車受風面積大，方向盤修正頻率高、較易疲勞。<br>· <strong>庫克海峽渡輪與停車限高</strong>：Interislander／Bluebridge 渡輪依車長計價，大型車票價跳級且進城採買前須先確認露天車位。訂車前可先於 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> 核對車長規格。",
+        bodyEn: "Driving Lindis Pass, Crown Range Road, or West Coast bends makes vehicle size immediately noticeable:<br><br>· <strong>Turning & bridges</strong>: 5.5–6m two-berths handle like large SUVs, while 7m+ motorhomes demand wider turns and extra care at tight lookouts.<br>· <strong>Crosswinds</strong>: Taller sidewalls catch gusty lake and coastal winds.<br>· <strong>Ferries & height bars</strong>: Cook Strait ferries price by length, and city centres have height-restricted garages—check specs on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> first."
       },
       {
-        headingZh: "住蒂阿瑙一晚趕早上 9 點船的優勢",
-        headingEn: "Staying in Te Anau for the 9 AM Boat",
-        bodyZh: "如果帶長輩或孩子同行，前一天下午先開到蒂阿瑙湖畔住一晚，把油箱加滿、下載好離線地圖，隔天早上 7 點出發，沿途還能從容停靠鏡湖（Mirror Lakes）與 Monkey Creek 裝山泉水，搭上 9 點或 9 點半早班遊船時，船上與水面的壓迫感比正午尖峰時段輕鬆許多。",
-        bodyEn: "Overnighting in Te Anau lets you refuel, cache offline maps, leave at 7 AM, pause at Mirror Lakes and Monkey Creek, and board the serene 9 AM cruise before midday coach crowds arrive."
+        headingZh: "車內動線與日常作息：收床、煮飯與收納的真實節奏",
+        headingEn: "Interior Flow: Fixed Beds, Cooking & Soft Bags",
+        bodyZh: "· <strong>固定床 vs. 餐桌拼裝床</strong>：許多雙人車晚上須降下餐桌、重鋪床單，隔天早上再全收一遍，連開七到十天容易覺得煩瑣；加長雙人車或四人大型車配有獨立固定床，累了隨時可躺下休息。<br>· <strong>走道寬度與廚房流理台</strong>：雙人車走道多僅容一人側身，一人煮飯時另一人較難開冰箱；大型車在雨天或低溫傍晚待在車內煮食與閱讀更有餘裕。<br>· <strong>行李箱存放位置</strong>：不論選哪種車款，改帶軟式旅行袋搭配分裝壓縮袋，比大型硬殼行李箱更易塞進頂櫃或床底夾層。",
+        bodyEn: "· <strong>Fixed vs. dinette beds</strong>: Converting tables into beds every night grows tiring over 7–10 days; fixed beds let you rest anytime.<br>· <strong>Aisle & galley</strong>: Narrow two-berth aisles fit one person at a time, whereas larger vans give couples breathing room on rainy evenings.<br>· <strong>Luggage</strong>: Soft duffels and packing cubes fit shallow lockers far better than hard-shell suitcases."
       },
       {
-        headingZh: "雨天的米佛峽灣反而更壯觀",
-        headingEn: "Why Rain Makes Milford Sound Better",
-        bodyZh: "峽灣年雨量豐沛，雨天兩側垂直岩壁會瞬間多出數十條臨時飛瀑，只要備妥防水外套與防滑鞋，完全不必因為下雨取消行程。",
-        bodyEn: "Rain fills dozens of temporary waterfalls cascading down sheer granite cliffs—pack a waterproof shell and enjoy the drama."
-      },
-      {
-        headingZh: "自駕 vs. 參加巴士遊船的取捨",
-        headingEn: "Self-Drive vs. Coach & Cruise",
-        bodyZh: "若不想在冬季或雨天獨自開長途山路，從蒂阿瑙或皇后鎮搭玻璃頂觀光巴士接駁遊船也是非常輕鬆的替代方案。",
-        bodyEn: "If you prefer not to drive mountain passes in rain or winter frost, booking a glass-roof coach and cruise from Te Anau or Queenstown removes all driving stress."
+        headingZh: "暖氣系統、通風與夜晚保溫：低溫季節睡得好嗎？",
+        headingEn: "Parking Heaters, Ventilation & Cold-Night Comfort",
+        bodyZh: "· <strong>駐車暖氣與電源依賴度</strong>：訂車前務必確認是「柴油／瓦斯駐車暖氣（不插電可獨立運作）」還是「僅限 240V 外接電源（Powered Site）啟動的電暖器」，避免停無供電營地時半夜失溫。<br>· <strong>空間大小與加熱效率</strong>：雙人車十幾分鐘即暖；大型車空間大、窗戶多，睡前拉上全車保溫遮光簾可減少冷空氣傳導。<br>· <strong>通風與防起霧</strong>：睡前將車頂換氣扇或側窗微開一指縫保持對流，搭配分層睡衣與毛襪更乾爽。行程中可穿插入住 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">湖區備援旅宿</a>，白天再搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">戶外與湖上體驗</a>。",
+        bodyEn: "· <strong>Heater power source</strong>: Confirm diesel/gas parking heating (off-grid) vs. 240V-only electric heaters (powered sites only).<br>· <strong>Warm-up speed</strong>: Compact vans heat fast; close thermal blinds in large motorhomes.<br>· <strong>Airflow</strong>: Crack a roof vent slightly overnight to prevent condensation, and mix in <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">lakefront stays</a> and <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">lake excursions</a>."
       }
     ],
     faqs: [
       {
-        qZh: "米佛峽灣下雨天值得去嗎？",
-        qEn: "Is Milford Sound still worth visiting in the rain?",
-        aZh: "值得，峽灣雨量豐沛，雨天山壁會出現許多臨時飛瀑，只要帶好防水外套與防滑鞋即可。",
-        aEn: "Absolutely—heavy rain triggers dramatic temporary waterfalls down the fiord walls; just bring a waterproof jacket and grippy shoes."
+        qZh: "兩個人去紐西蘭開露營車，到底該選緊湊型雙人車還是直接租四人車款？",
+        qEn: "Should a couple rent a compact two-berth van or step up to a four-berth motorhome?",
+        aZh: "若行程包含大量高山隘口、窄路海岸或希望在城鎮停車與油耗上更省心，且多數晚上入住有衛浴廚房的假日公園（Holiday Parks），雙人露營車會輕鬆許多；若對睡眠品質要求高、不想每天早晚拆組床鋪，或遇到秋冬低溫季節需要較寬敞的室內生活空間，兩人租用四人固定床車款會舒服很多。",
+        aEn: "Choose a two-berth for easier mountain driving, parking, and fuel economy if staying mostly at Holiday Parks; step up to a four-berth with a fixed bed if you value nightly sleep comfort or winter indoor space."
       }
     ],
     dining: [
-      { nameEn: "Sandfly Cafe", nameZh: "蒂阿瑙市中心人氣早午餐", area: "Te Anau", img: B_IMGS.dining, noteZh: "蒂阿瑙當地人氣早午餐與咖啡店，建議避開尖峰時段提早前往。", noteEn: "Te Anau's go-to breakfast and coffee spot before SH94." },
-      { nameEn: "The Fat Duck Gastropub", nameZh: "蒂阿瑙在地餐酒館", area: "Te Anau", img: B_IMGS.fiord, noteZh: "適合前一天晚上在蒂阿瑙吃頓踏實晚餐的餐館。", noteEn: "Hearty Southland dinner spot the night before your fiord drive." },
-      { nameEn: "Fiordland Lobster Company", nameZh: "蒂阿瑙湖畔龍蝦海鮮", area: "Te Anau", img: B_IMGS.locals, noteZh: "想在前往峽灣前吃海鮮料理的在地選擇。", noteEn: "Fresh Fiordland crayfish right by the lake." }
+      { nameEn: "Kai Whakapai", nameZh: "瓦納卡湖畔咖啡小館", area: "Wānaka", img: B_IMGS.routes, noteZh: "面對瓦納卡湖的輕鬆咖啡館與輕食據點，適合露營車停妥後散步喝杯咖啡。", noteEn: "Relaxed lakefront spot for coffee and light meals after parking the van." },
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.dining, noteZh: "視野開闊、餐點清爽，適合在移動日安排一頓不趕時間的早午餐。", noteEn: "Bright hillside brunch stop on an unhurried Queenstown driving day." },
+      { nameEn: "The Greedy Cow Cafe", nameZh: "蒂卡波湖畔人氣咖啡餐館", area: "Lake Tekapo", img: B_IMGS.locals, noteZh: "湖區停留時補充早午餐與熱飲的順路選擇，尖峰時段建議提早抵達。", noteEn: "Reliable Lake Tekapo brunch and espresso stop—arrive early at peak times." }
     ],
     stays: [
-      { nameEn: "Distinction Luxmore Hotel Lake Te Anau", nameZh: "蒂阿瑙湖拉克絲摩飯店", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
-      { nameEn: "Fiordland Lodge", nameZh: "峽灣湖景原木莊園", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
-      { nameEn: "Copthorne Hotel and Apartments Queenstown Lakeview", nameZh: "皇后鎮湖景國敦飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Hilton Queenstown Resort & Spa", nameZh: "皇后鎮希爾頓度假飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" }
     ]
   },
   {
     slug: "otago-central-rail-trail-ebike",
-    cat: "routes",
+    cat: "campervan",
     perspective: "field",
-    perspectiveZh: "歐美運動與慢旅視角",
-    perspectiveEn: "Cycling & Slow Travel",
+    perspectiveZh: "戶外露營與慢旅視角",
+    perspectiveEn: "Camping & Slow Travel",
     date: "2026-06-06",
-    titleZh: "中奧塔哥單車道（Otago Central Rail Trail）與瓦納卡湖畔騎行：不當專業車手也能享受的兩日路線",
-    titleEn: "Otago Central Rail Trail & Lake Wānaka by E-Bike: An Easy Two-Day Ride",
-    summaryZh: "舊鐵道改建無汽車干擾的平緩碎石路，搭配電輔車與行李接駁，兩天輕鬆騎遍克萊德與中奧塔哥酒鄉。",
-    summaryEn: "Traffic-free former railway grades, e-bike hire, and luggage transfers linking Clyde's heritage cottages and wineries.",
-    geoFactZh: "中奧塔哥鐵道單車路線（Otago Central Rail Trail）由舊鐵路改建，全線無機動車輛干擾且坡度平緩，搭配電輔車（E-Bike）租賃與行李接駁服務，非常適合安排 1 至 2 天穿梭於克萊德（Clyde）、亞歷山德拉（Alexandra）與歷史小鎮之間。",
-    geoFactEn: "Built along a retired railway with gentle grades and zero cars, the Otago Central Rail Trail pairs with e-bike rentals and luggage shuttles for an effortless 1–2 day ride through Clyde and Alexandra.",
+    titleZh: "DOC 營地與假日公園怎麼搭？水電補給、排污與日常作息",
+    titleEn: "Pairing DOC Campsites & Holiday Parks: Power, Water, Dump Stations & Daily Rhythm",
+    summaryZh: "依行程天數與自炊需求交叉搭配 DOC 自然營地與假日公園，掌握水電補給與合法排污節奏。",
+    summaryEn: "Alternate scenic DOC campsites with full-service Holiday Parks so power, laundry, fresh water, and dump stations stay effortless.",
+    geoFactZh: "在紐西蘭安排露營或露營車行程時，保育部（DOC）營地與假日公園（Holiday Parks）在設施完整度、環境氛圍與預約方式上各有特色，依行程天數與自炊需求交叉搭配最為實用。",
+    geoFactEn: "Department of Conservation (DOC) campsites deliver raw scenery near trailheads, while Holiday Parks add hot showers, kitchens, laundry, and power—alternating both keeps road trips comfortable.",
     sections: [
       {
-        headingZh: "為什麼歐美旅人偏愛電輔車騎舊鐵道",
-        headingEn: "Why Travellers Love E-Biking the Rail Trail",
-        bodyZh: "在歐美旅人圈裡，騎單車串聯南島內陸小鎮與酒莊是比趕景點更受歡迎的玩法。這條舊鐵道改建的路線沒有汽車逼車壓力，路面是壓實的細碎石，就算平常很少騎長途的人，租一台電輔車（E-Bike）也能輕鬆踩過歷史石拱橋與舊火車隧道。",
-        bodyEn: "With zero car traffic and compacted fine gravel, the rail trail lets casual riders cruise across historic stone viaducts and old rail tunnels effortlessly on an e-bike."
+        headingZh: "自然營地與假日公園的交叉搭配",
+        headingEn: "Balancing DOC Simplicity with Holiday Park Comfort",
+        bodyZh: "保育部（DOC）營地通常位在自然景觀或步道起點附近，環境單純、貼近山林與湖岸，但設施相對精簡，有些甚至沒有供電或熱水淋浴；假日公園則提供較齊全的衛浴、廚房、洗衣與插電位，在連住幾天或需要洗烘衣物、充飽電力的時候特別省事。若行程穿插自然景點與城鎮，也能搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 營地周邊旅宿</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 精選飯店</a> 調整體力。",
+        bodyEn: "DOC sites sit right beside lakes and trailheads with minimal facilities, whereas Holiday Parks make laundry and recharging easy. Mix in <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">nearby hotels via Booking.com</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> when you want a full rest night."
       },
       {
-        headingZh: "半乾燥內陸的避曬與酒莊節奏",
-        headingEn: "Pacing Heat, Coffee & Winery Stops",
-        bodyZh: "中奧塔哥內陸屬於半乾燥氣候，夏天正午紫外線強且幾乎沒有樹蔭，早上 8 點半出發、中午停在歷史小鎮老屋喝咖啡吃派，下午 3 點前結束騎行進酒莊試飲，是最舒服的節奏。",
-        bodyEn: "Central Otago's semi-arid valley gets bright and exposed at noon. Roll out at 8:30 AM, stop for a heritage-village pie at midday, and wrap up by 3 PM for a relaxed cellar-door tasting."
-      },
-      {
-        headingZh: "舊鐵道隧道必備隨身裝備",
-        headingEn: "Essential Trail Gear for Tunnels",
-        bodyZh: "舊鐵道隧道內部昏暗，租車時務必確認車頭燈亮度足夠，並隨身攜帶防風眼鏡、防曬乳與足量飲水。",
-        bodyEn: "Rail tunnels are pitch dark inside—test your bike headlight at pickup and pack sunglasses, sunscreen, and plenty of water."
-      },
-      {
-        headingZh: "串聯瓦納卡湖畔平緩單車徑",
-        headingEn: "Pairing with Lake Wānaka's Waterfront Track",
-        bodyZh: "結束中奧塔哥路段後，順遊瓦納卡湖畔單車徑騎一段輕鬆的午後湖岸線，再回小鎮烘焙坊吃可頌收尾。",
-        bodyEn: "Follow up with an easy afternoon spin along Lake Wānaka's shoreline path and finish at a local patisserie."
+        headingZh: "水電補給、排污站與隨身網路",
+        headingEn: "Water, Dump Stations & Mobile eSIM",
+        bodyZh: "實際在路上跑，最容易忽略的是「水電補給與廢水排放的時機」。不要等到水箱見底或廢水快滿才臨時找站點，看到順路的補給站或營地設施就先處理好，整趟行程會少很多臨時找路的慌張。白天在步道與湖區安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">自然景觀與導覽體驗</a>，並備好 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，查詢排污站與離線地圖更安心。",
+        bodyEn: "Top up fresh water and empty waste whenever you pass a dump station rather than waiting until gauges hit red. Pair trail days with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">guided nature tours</a> and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready."
       }
     ],
     faqs: [
       {
-        qZh: "中奧塔哥單車路線需要帶什麼隨身裝備？",
-        qEn: "What gear should I carry on the Otago Central Rail Trail?",
-        aZh: "舊鐵道隧道內部昏暗，租車時務必確認車頭燈亮度足夠，並隨身攜帶防風眼鏡、防曬與足量飲水。",
-        aEn: "Verify a bright headlight for dark rail tunnels, and pack windproof glasses, sun protection, and extra water."
+        qZh: "露營車的廢水可以隨意排放嗎？",
+        qEn: "Can campervan grey or black water be emptied anywhere?",
+        aZh: "不可以，灰水與黑水都必須在指定的合法排污站（Dump Station）排放，並保持周邊環境清潔。",
+        aEn: "No—both grey water and black water must be emptied strictly at designated public Dump Stations."
       }
     ],
     dining: [
-      { nameEn: "Postmasters Residence", nameZh: "克萊德歷史老屋餐廳", area: "Clyde", img: B_IMGS.dining, noteZh: "歷史小鎮裡氛圍安靜的餐飲與咖啡據點。", noteEn: "Quiet historic stone-cottage dining in Clyde." },
-      { nameEn: "Oliver's Cafe & Bakery", nameZh: "克萊德經典烘焙與咖啡", area: "Clyde", img: B_IMGS.locals, noteZh: "騎行前後補充烘焙點心與咖啡的經典小店。", noteEn: "Classic pre- and post-ride bakery right off the trail." },
-      { nameEn: "Pembroke Patisserie", nameZh: "瓦納卡法式可頌烘焙坊", area: "Wānaka", img: B_IMGS.routes, noteZh: "適合在瓦納卡湖畔悠閒吃可頌與喝咖啡的熱門店。", noteEn: "Flaky croissants and espresso just minutes from Lake Wānaka." }
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村老登山家咖啡餐館", area: "Aoraki / Mt Cook", img: B_IMGS.routes, noteZh: "山區走完步道後補充熱食與飲品的落腳點。", noteEn: "Warm meals and coffee right after mountain trails." },
+      { nameEn: "Astro Cafe", nameZh: "蒂卡波約翰山天文台咖啡館", area: "Mt John / Tekapo", img: B_IMGS.stars, noteZh: "高海拔景觀咖啡館，天氣晴朗時視野開闊。", noteEn: "High-altitude café with panoramic views over Lake Tekapo." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.driving, noteZh: "公路往返途中適合稍作歇息的咖啡與點心站。", noteEn: "Handy highway coffee and pastry break in Cromwell." }
     ],
     stays: [
-      { nameEn: "Dunstan House", nameZh: "克萊德歷史特色旅宿", regionZh: "克萊德", regionEn: "Clyde" },
-      { nameEn: "Oakridge Resort Lake Wanaka", nameZh: "瓦納卡橡樹度假村", regionZh: "瓦納卡", regionEn: "Wānaka" },
-      { nameEn: "Wanaka Hotel", nameZh: "瓦納卡湖畔飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
+      { nameEn: "The Hermitage Hotel Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "The Observatory Hotel Christchurch", nameZh: "基督城天文台設計飯店", regionZh: "基督城", regionEn: "Christchurch" }
     ]
   },
   {
     slug: "winter-driving-snow-chains-nz",
     cat: "driving",
     perspective: "field",
-    perspectiveZh: "冬季雪季自駕實務",
-    perspectiveEn: "Winter Driving & Snow Chains",
+    perspectiveZh: "冬季與跨季慢旅視角",
+    perspectiveEn: "Winter & Shoulder-Season Travel",
     date: "2026-06-04",
-    titleZh: "6 月至 9 月南島冬季開車真相：租車行大多只給四季胎，皇冠山脈公路雪鏈怎麼租、怎麼裝？",
-    titleEn: "South Island Winter Driving (Jun–Sep): All-Season Tyres, Black Ice & Crown Range Snow Chains",
-    summaryZh: "拆解紐西蘭冬季租車多標配四季胎的現況、取車試裝雪鏈的重要性，以及替代 SH6 河谷路線的取捨。",
-    summaryEn: "Why most NZ rentals fit all-season tyres, how to test snow chains at the depot, and when to take the lower SH6 valley road.",
-    geoFactZh: "紐西蘭多數租車公司冬季仍標配四季胎（All-Season Tyres），並非全車標配冬季雪胎；6 月至 9 月行經皇后鎮至瓦納卡的皇冠山脈公路（Crown Range Road）或林迪斯隘口（Lindis Pass），租車時必須加購雪鏈（Snow Chains），並在取車現場請工作人員示範試裝。",
-    geoFactEn: "Most NZ rental fleets fit all-season tyres rather than winter tyres; from June to September, pre-book snow chains for Crown Range Road or Lindis Pass and practice fitting them at pickup.",
+    titleZh: "秋冬與冬季開露營車或自駕遊南島：保暖分層、防滑與日照節奏",
+    titleEn: "Autumn & Winter Road Trips in the South Island: Layering, Traction & Daylight Pacing",
+    summaryZh: "冬季南島日照短、高山易結冰起霧，縮短單日車程、提早入住並做好洋蔥式保暖分層最踏實。",
+    summaryEn: "With shorter winter daylight and frosty alpine passes, trim daily mileage, arrive before dusk, and dress in warm layers.",
+    geoFactZh: "秋冬與冬季前往紐西蘭南島自駕或開露營車，白天日照較短、氣溫偏低，高山路段可能出現結冰、起霧或雪況；行程應縮短單日車程、提早抵達住處，並備妥防風防水與保暖分層衣物。",
+    geoFactEn: "In autumn and winter, South Island daylight is short and alpine passes can ice over—keep daily drives shorter, arrive before dark, and pack windproof, waterproof thermal layers.",
     sections: [
       {
-        headingZh: "四季胎與高山黑冰的真實現場",
-        headingEn: "All-Season Tyres & Morning Black Ice",
-        bodyZh: "很多習慣全車雪胎的旅人，到皇后鎮機場取車時才發現「車上裝的是四季胎、後車廂放一袋雪鏈」。紐西蘭平地市區冬天很少積雪，但只要海拔一爬升過山口，早晨黑冰（Black Ice）與突如其來的降雪隨時會讓路邊亮起「Chains Must Be Fitted」標誌。",
-        bodyEn: "Town roads rarely hold snow, but once you climb alpine passes, morning black ice and sudden flurries quickly trigger mandatory 'Chains Must Be Fitted' signs."
+        headingZh: "天黑得早、路況變化快的冬季日照節奏",
+        headingEn: "Short Winter Daylight & Shifting Road Conditions",
+        bodyZh: "冬天走南島，雪山與湖泊的色調非常純淨，但最大的不同是「天黑得早、路況變化快」。很多旅人習慣像夏天一樣傍晚還在路上看風景，到了冬天卻發現五點多天色就暗了，鄉間公路又沒有路燈，開車專注度會明顯下降。提前規劃 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">紐西蘭冬季航班與住宿</a> 或透過 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 機票與租車</a> 確認車款防滑配備，能讓冬季移動從容許多。",
+        bodyEn: "Winter skies turn dark soon after 5 PM on unlit rural highways. Plan shorter driving legs and check flights, vehicles, and stays via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>."
       },
       {
-        headingZh: "取車現場花 5 分鐘試裝雪鏈",
-        headingEn: "Spend 5 Minutes Testing Chains at Pickup",
-        bodyZh: "在取車櫃檯看過太多人在零下低溫的路邊才第一次拆雪鏈包裝、手凍僵根本扣不上。取車時花 5 分鐘跟店員確認雪鏈尺寸符合輪胎規格、實際試扣一次，並記住掛上雪鏈後時速不可超過 20 公里、下山回到無雪柏油路立刻拆下。",
-        bodyEn: "Never open your chain bag for the first time in sub-zero roadside snow. Verify tyre sizing and test-fit once at the depot, keep speeds under 20 km/h with chains on, and remove them on clear tarmac."
-      },
-      {
-        headingZh: "不想翻越皇冠山脈時的替代路線",
-        headingEn: "The Safer SH6 Valley Alternative",
-        bodyZh: "冬季從皇后鎮前往瓦納卡若遇降雪或不想開陡峭山路，改走經克倫威爾（Cromwell）的 SH6 號河谷公路，僅多花約 20 分鐘卻平緩安穩許多。",
-        bodyEn: "If Crown Range looks icy, take the SH6 valley highway via Cromwell—only 20 minutes longer and far gentler."
-      },
-      {
-        headingZh: "九點後出發避開清晨結霜",
-        headingEn: "Depart After 9 AM to Avoid Morning Frost",
-        bodyZh: "冬季南島上午九點前背陽彎道最容易結霜，稍微晚點出發並先確認 NZTA 即時路況，開起來會安心許多。",
-        bodyEn: "Shaded South Island bends stay icy before 9 AM—start slightly later and check NZTA live status first."
+        headingZh: "保暖分層、景觀旅宿與高山溫泉體驗",
+        headingEn: "Smart Layering, Warm Stays & Alpine Hot Pools",
+        bodyZh: "不管住在飯店還是露營車裡，保暖都不只是靠一件厚外套，而是洋蔥式穿法、襪子與帽子的搭配，以及睡前把隔天要穿的衣物放進車內或室內較溫暖的地方，早上起床才不會冷得發抖。冬季特別適合安排 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">冬季南島景觀與溫泉周邊旅宿</a>，白天再搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">冰川、高山與溫泉體驗</a>，冷天裡更有旅行質感。",
+        bodyEn: "Dress in merino layers, warm socks, and a beanie—and keep tomorrow's clothes warm indoors overnight. Pair <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">scenic winter stays</a> with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">glacier and hot-pool experiences</a>."
       }
     ],
     faqs: [
       {
-        qZh: "冬季從皇后鎮去瓦納卡怕開山路怎麼辦？",
-        qEn: "How can I avoid steep alpine passes between Queenstown and Wānaka in winter?",
-        aZh: "可改走經克倫威爾（Cromwell）的 SH6 號河谷公路，雖然多繞約 20 分鐘，但海拔較低、坡度平緩，比翻越皇冠山脈公路更穩妥。",
-        aEn: "Take the lower-elevation SH6 highway via Cromwell—about 20 minutes longer, much flatter, and far less exposed to snow."
+        qZh: "冬季在紐西蘭自駕或開露營車需要特別留意什麼？",
+        qEn: "What matters most when driving or campervanning in New Zealand in winter?",
+        aZh: "出發前務必查看最新氣象與道路通報，留意清晨與夜間的路面結冰或霜凍，放慢車速並保持安全車距。",
+        aEn: "Check live weather and NZTA road alerts daily, watch for morning and evening black ice or frost, slow down, and leave extra braking distance."
       }
     ],
     dining: [
-      { nameEn: "Cardrona Hotel", nameZh: "皇冠山脈歷史酒館", area: "Cardrona", img: B_IMGS.stars, noteZh: "冬天行經皇冠山脈公路時停靠取暖與用餐的歷史酒館。", noteEn: "Warm fireside pub stop right along Crown Range Road." },
-      { nameEn: "Vudu Cafe & Larder", nameZh: "皇后鎮湖畔人氣早午餐", area: "Queenstown", img: B_IMGS.dining, noteZh: "適合冬季早晨出發上山前喝杯熱咖啡與吃早午餐。", noteEn: "Strong coffee and warm plates before heading up the mountain." },
-      { nameEn: "Joe's Garage", nameZh: "皇后鎮法蘭克頓快速餐館", area: "Queenstown", img: B_IMGS.driving, noteZh: "份量足、上餐快，適合自駕旅人快速用餐。", noteEn: "Fast, hearty stop near Frankton for road-trippers." }
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村老登山家咖啡餐館", area: "Aoraki / Mt Cook", img: B_IMGS.stars, noteZh: "低溫天氣裡喝碗熱湯與咖啡很合適。", noteEn: "Hot soup and coffee tailor-made for crisp alpine days." },
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.dining, noteZh: "適合在冷天裡坐下來吃份暖心早午餐。", noteEn: "Cozy, nourishing brunch above Queenstown in cold weather." },
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.driving, noteZh: "早晨買份熱咖啡與烘焙點心展開一天。", noteEn: "Warm pastries and espresso to start a frosty Wānaka morning." }
     ],
     stays: [
-      { nameEn: "Cardrona Terrace", nameZh: "卡德羅納山區旅宿", regionZh: "卡德羅納", regionEn: "Cardrona" },
-      { nameEn: "Scenic Suites Queenstown", nameZh: "皇后鎮景觀套房飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
-      { nameEn: "Mercer Street 26", nameZh: "皇后鎮梅瑟街旅宿", regionZh: "皇后鎮", regionEn: "Queenstown" }
+      { nameEn: "The Hermitage Hotel Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Edgewater Lake Wānaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   {
     slug: "kaikoura-whale-watching-seals-family",
-    cat: "locals",
-    perspective: "family",
-    perspectiveZh: "家庭與自然生態視角",
-    perspectiveEn: "Family & Coastal Wildlife",
+    cat: "remote",
+    perspective: "nomad",
+    perspectiveZh: "獨旅與數位遊牧視角",
+    perspectiveEn: "Nomad & Solo",
     date: "2026-06-02",
-    titleZh: "凱庫拉（Kaikoura）觀鯨與海豹步道實記：帶孩子與長輩怎麼避開暈船、在岸邊就近距離看野生動物？",
-    titleEn: "Kaikōura Whale Watching & Seal Walk with Family: Beating Seasickness & Shore Wildlife",
-    summaryZh: "距離基督城 2.5 小時的凱庫拉實戰：預約早上 7 點半早班船避開午後湧浪，搭配免費平坦的海豹半島步道。",
-    summaryEn: "2.5 hours north of Christchurch: book the calmer 7:30 AM whale boat and pair it with the flat Point Kean seal walkway.",
-    geoFactZh: "凱庫拉（Kaikōura）位於基督城以北約 180 公里（車程約 2.5 小時），是紐西蘭全年皆可觀察抹香鯨與野生毛皮海豹的海岸小鎮；若同行有易暈船的孩童或長輩，優先選擇早上 7 點半風浪較平穩的早班觀鯨船，並搭配免費平坦的凱庫拉半島步道（Kaikōura Peninsula Walkway）近距離觀察海豹。",
-    geoFactEn: "180 km (2.5 hours) north of Christchurch, Kaikōura offers year-round sperm whale and fur seal sightings; book the calmer 7:30 AM boat for kids or seniors and walk the flat Kaikōura Peninsula Walkway.",
+    titleZh: "紐西蘭遠端工作旅居：簽證停留規則、網路連線與生活成本觀察",
+    titleEn: "Remote Working in New Zealand: Visa Rules, Connectivity & Living Cost Notes",
+    summaryZh: "行前核對簽證遠端工作條件，把穩定網路、獨立書桌與超市自炊納入預算，讓旅居與工作平衡落實。",
+    summaryEn: "Verify visitor visa conditions for remote work, budget for fibre-ready stays and groceries, and pick a walkable town.",
+    geoFactZh: "在紐西蘭進行遠端工作旅居前，應先確認所持簽證對遠端工作的允許範圍與停留天數限制，並將穩定網路、獨立工作空間與日常餐飲採買成本納入預算，才能讓工作與旅行節奏取得平衡。",
+    geoFactEn: "Before working remotely from New Zealand, confirm your visa's remote-work conditions and stay limits, and budget realistically for fibre-equipped accommodation, workspace, and daily groceries.",
     sections: [
       {
-        headingZh: "避開午後湧浪：前晚入住搭早班船",
-        headingEn: "Beat Afternoon Swells on the 7:30 AM Boat",
-        bodyZh: "凱庫拉從基督城開過去約兩個半小時，沿途就是太平洋海岸線。當地觀鯨船最兩極的評價全跟「海象與暈船」有關：太平洋外海湧浪大，下午起風後船身晃動明顯。實戰做法是前一天先住進凱庫拉小鎮，預約早上第一班船，出發前 40 分鐘吃好暈船藥、只吃半飽乾糧。",
-        bodyEn: "Pacific swells build once afternoon winds pick up. Overnight in Kaikōura, book the 7:30 AM sailing, take motion-sickness tablets 40 minutes prior, and eat a light dry breakfast."
+        headingZh: "長住預算、自炊與獨立工作空間",
+        headingEn: "Long-Stay Budgets, Self-Catering & Desk Space",
+        bodyZh: "遠端旅居聽起來自由，但真正在當地待上幾週後，決定滿意度的往往不是風景有多壯麗，而是「每天早上能不能安靜打開電腦工作」以及「生活開銷是不是在預期內」。外食與特定熱門城鎮的住宿費用，在長時間停留時會被放大，善用超市自炊並透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 長住旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 服務式公寓</a> 挑對附書桌與廚房的住處，能減輕不少壓力。",
+        bodyEn: "After a few weeks on the road, satisfaction comes down to a quiet morning desk and predictable living costs. Balance dining out with groceries and choose kitchen-equipped <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">long-stay hotels</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">serviced apartments</a>."
       },
       {
-        headingZh: "Point Kean 海岸步道近看野生海豹",
-        headingEn: "Point Kean Flat Seal Walkway",
-        bodyZh: "下船後帶孩子開車到 Point Kean 停車場，沿著平坦步道就能看到毛皮海豹在礁岩上休息（切記保持至少 10 公尺距離、絕不擋住牠們回海裡的路），中午再到海岸邊吃份海鮮或炸魚薯條，大人小孩都輕鬆。",
-        bodyEn: "Drive to Point Kean car park for an easy flat walk past resting fur seals—always stay 10+ metres away and never block their path to the sea—then enjoy coastal fish and chips."
-      },
-      {
-        headingZh: "天氣取消機制與半天緩衝",
-        headingEn: "Weather Cancellations & Half-Day Buffers",
-        bodyZh: "凱庫拉船公司對海象安全把關嚴格，若風浪過大取消會全額退費或協助改期，建議行程前後留半天緩衝。",
-        bodyEn: "Operators strictly cancel in rough swells with full refunds or rescheduling—keep a half-day buffer in town."
-      },
-      {
-        headingZh: "海岸公路停靠與日落節奏",
-        headingEn: "Coastal Highway Pacing",
-        bodyZh: "SH1 海岸線沿途有不少觀景停靠點，回程往基督城或北上皮克頓時別趕夜路，把黃昏留給太平洋海風。",
-        bodyEn: "Enjoy SH1's scenic pull-outs along the Pacific coast and wrap up driving before dusk."
+        headingZh: "步行生活圈、行動 eSIM 與週末探索",
+        headingEn: "Walkable Towns, Mobile eSIM & Weekend Trips",
+        bodyZh: "對獨自旅居的人來說，選一個步行生活圈舒服、治安與交通都便利的城鎮落腳，下班後不用再開車就能去海邊或公園走走，孤單感會少很多，生活節奏也會更踏實。旅居期間建議搭配 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 行動 eSIM 作為外出備援，週末再輕鬆安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">短程在地體驗與活動</a>。",
+        bodyEn: "Choosing a walkable town where you can stroll to the waterfront after work makes solo stays feel grounded. Keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready, and save weekends for <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">short local tours</a>."
       }
     ],
     faqs: [
       {
-        qZh: "凱庫拉賞鯨會因為天氣取消嗎？",
-        qEn: "Can Kaikōura whale watching be cancelled due to weather?",
-        aZh: "會，凱庫拉船公司對海象安全把關嚴格，若風浪過大取消會全額退費或協助改期，建議行程前後留半天緩衝。",
-        aEn: "Yes—sailings cancel in unsafe sea conditions with full refunds or rebooking, so allow a half-day buffer."
+        qZh: "持訪客簽證在紐西蘭期間可以遠端工作嗎？",
+        qEn: "Can I work remotely while visiting New Zealand on a Visitor Visa?",
+        aZh: "應以紐西蘭移民局官方最新公告與簽證條件為準，確認工作對象、停留期間與相關規定後再行安排。",
+        aEn: "Always verify the latest Immigration New Zealand guidance and your specific visa conditions regarding overseas employers and stay limits before travelling."
       }
     ],
     dining: [
-      { nameEn: "His Lordship's", nameZh: "凱庫拉海岸輕鬆餐館", area: "Kaikōura", img: B_IMGS.locals, noteZh: "適合安排一頓海邊輕鬆用餐的據點。", noteEn: "Relaxed coastal dining right in Kaikōura." },
-      { nameEn: "Green Dolphin Restaurant", nameZh: "凱庫拉在地老字號餐館", area: "Kaikōura", img: B_IMGS.dining, noteZh: "凱庫拉在地經營多年的餐館，適合晚餐時段用餐。", noteEn: "Long-standing local favourite for dinner." },
-      { nameEn: "Groove Cafe", nameZh: "凱庫拉海岸小鎮咖啡館", area: "Kaikōura", img: B_IMGS.flights, noteZh: "早晨喝咖啡與吃輕食的海岸小鎮咖啡館。", noteEn: "Easy morning espresso and light breakfast before boarding." }
+      { nameEn: "Fidel's Cafe", nameZh: "威靈頓 Cuba Street 老派咖啡館", area: "Wellington", img: B_IMGS.locals, noteZh: "感受街區日常與喝杯咖啡的經典據點。", noteEn: "Classic Cuba Street spot for neighbourhood rhythm and espresso." },
+      { nameEn: "Prefab Eatery", nameZh: "威靈頓 Te Aro 寬敞餐館", area: "Wellington", img: B_IMGS.dining, noteZh: "空間寬敞，適合離峰時段用餐與休息。", noteEn: "Spacious Te Aro eatery ideal for off-peak meals." },
+      { nameEn: "Remedy Coffee", nameZh: "奧克蘭市中心街角咖啡", area: "Auckland", img: B_IMGS.flights, noteZh: "市區移動空檔快速買杯咖啡與輕食。", noteEn: "Quick central Auckland stop for coffee and light bites." }
     ],
     stays: [
-      { nameEn: "Sudima Kaikoura", nameZh: "凱庫拉海濱蘇迪瑪飯店", regionZh: "凱庫拉", regionEn: "Kaikōura" },
-      { nameEn: "The White Morph Waipapa", nameZh: "凱庫拉海濱白羽旅宿", regionZh: "凱庫拉", regionEn: "Kaikōura" },
-      { nameEn: "Kaikoura Boutique Hotel", nameZh: "凱庫拉精品海景飯店", regionZh: "凱庫拉", regionEn: "Kaikōura" }
+      { nameEn: "Quest on Queen Serviced Apartments", nameZh: "奧克蘭海港服務式公寓", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "The Hotel Britomart", nameZh: "奧克蘭布里托馬特設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計旅店", regionZh: "奧克蘭", regionEn: "Auckland" }
     ]
   }
 ];
@@ -1228,234 +1156,186 @@ const FEATURED_16_20_MAP = {
   },
   16: {
     slug: "west-coast-glaciers-fox-franz-josef",
-    cat: "routes",
+    cat: "driving",
     perspective: "field",
-    perspectiveZh: "冰川與西岸公路",
-    perspectiveEn: "West Coast Glaciers",
+    perspectiveZh: "公路自駕與路況",
+    perspectiveEn: "Right-Hand Drive & Road Craft",
     date: "2026-05-18",
-    titleZh: "福斯冰川與法蘭茲約瑟夫冰川怎麼選？別把西岸當成「順路經過」的趕路帶",
-    titleEn: "Fox Glacier vs. Franz Josef: Why the West Coast Deserves an Overnight Buffer",
-    summaryZh: "西岸溫帶雨林氣候瞬息萬變，留一晚與半天彈性才能把握直升機冰川健行窗口，雨天也能從容走雨林步道。",
-    summaryEn: "West Coast rainforest weather shifts by the hour—staying overnight gives you a real window for heli-hikes plus calm forest walks if rain rolls in.",
-    geoFactZh: "紐西蘭南島西岸的法蘭茲約瑟夫冰川（Franz Josef Glacier）與福斯冰川（Fox Glacier）位於溫帶雨林與南阿爾卑斯山交界，天候多雨且山谷天氣瞬息萬變，直升機冰川健行或景觀飛行的出團率高度仰賴當日雲層與風速。",
-    geoFactEn: "Franz Josef and Fox Glaciers sit where temperate rainforest meets the Southern Alps; frequent rain and shifting valley clouds mean helicopter glacier landings depend heavily on same-day weather windows.",
+    titleZh: "紐西蘭右駕、單線橋與山路彎道：上路前最該留意的真實節奏",
+    titleEn: "Right-Hand Drive, One-Lane Bridges & Mountain Bends: Reading New Zealand Highways",
+    summaryZh: "確認靠左行駛、單線橋優先權與山路實際巡航速度，把地圖時間當底線、天黑前抵達住宿最踏實。",
+    summaryEn: "Master left-hand driving, one-lane bridge priority signs, and realistic winding-road pacing so you arrive before dusk.",
+    geoFactZh: "紐西蘭採右側駕駛（靠道路左側行駛），多數公路為雙向單線道，並分布著單線橋（One-Lane Bridge）與彎道；上路前先確認禮讓規則與速限標誌，並為山路與車流留出充裕時間，比追求趕路更重要。",
+    geoFactEn: "New Zealand drives on the left with right-hand-drive cars, frequent one-lane bridges, and winding two-lane highways—check priority signs and build generous time buffers rather than rushing.",
     sections: [
       {
-        headingZh: "只留一個下午經過西岸的常見遺憾",
-        headingEn: "The Risk of Treating Glacier Country as a Drive-Through",
-        bodyZh: "走西岸 6 號公路時，最常聽到的遺憾是「只留一個下午經過冰川小鎮，結果剛好下雨或起霧，什麼都沒看到就得趕去下一個點」。西岸的魅力不只在冰川本身，還有雨林步道、河床景觀與海岸落日，但天氣確實比內陸湖區更難捉摸。",
-        bodyEn: "Passing through on SH6 for a single afternoon often ends in low cloud and missed flights. Give West Coast towns at least one overnight stay."
+        headingZh: "轉彎、圓環與單線橋優先權的真實現場",
+        headingEn: "Roundabouts, One-Lane Bridges & Right of Way",
+        bodyZh: "剛拿到車、從機場或市區開上公路時，最容易在轉彎或進圓環時下意識靠錯邊，或者在看到單線橋標誌時猶豫誰先過。單線橋通常會標示哪一側有優先通行權，遇到對向有來車時，提前減速並清楚示意，比搶快過橋安全得多。出發前可先透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 公路交通與租車</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 自駕比價</a> 挑選視野開闊的車款。",
+        bodyEn: "In your first hours off the plane, stay mindful at turns, roundabouts, and one-lane bridge priority signs—slowing early is always safer than rushing. Compare comfortable road-trip vehicles via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>."
       },
       {
-        headingZh: "留一晚與半天彈性的雙贏做法",
-        headingEn: "Building a Half-Day Weather Buffer",
-        bodyZh: "如果把西岸當成「一定要停留一晚、甚至留出半天彈性」的站點，遇到天候不佳時，可以改走森林步道、看湖泊倒影（如 Lake Matheson）或到小鎮咖啡館坐坐；若天氣放晴，就能把握當天的飛行或健行窗口，不會因為時間卡死而錯過。",
-        bodyEn: "With an overnight buffer, rainy hours become tranquil walks around Lake Matheson or rainforest tracks, while a sudden morning clearing opens your glacier flight window."
-      },
-      {
-        headingZh: "近距離冰川健行與步行觀景點差異",
-        headingEn: "Heli-Hikes vs. Valley Viewpoints",
-        bodyZh: "受限於冰川地形退縮與安全規範，目前多數近距離冰川健行皆須搭配直升機接駁；若預算考量或天候停飛，也可依當日開放狀況前往山谷觀景步道。",
-        bodyEn: "Due to glacier retreat, stepping onto the ice requires a helicopter transfer; valley lookout walks remain an accessible alternative when conditions allow."
-      },
-      {
-        headingZh: "SH6 西岸單線橋與加油節奏",
-        headingEn: "SH6 One-Lane Bridges & Fuel Pacing",
-        bodyZh: "西岸 6 號公路沿線單線橋密集且加油站間距長，油量過半即於較大城鎮補滿，雨天行車放慢速度並開啟近光燈。",
-        bodyEn: "SH6 features frequent one-lane bridges and long gaps between petrol pumps—refuel at half a tank and drive with headlights on in rain."
+        headingZh: "把地圖時間當底線，天黑前抵達沿線住宿",
+        headingEn: "Realistic Pacing, Overnight Stays & Mobile eSIM",
+        bodyZh: "南島不少路段雖然限速 100 km/h，但連續彎道、起伏坡或遇到大型車輛時，實際巡航速度會慢下來。把地圖預估時間當作參考底線而不是準時抵達保證，天黑前抵達 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">沿線湖區與城鎮住宿</a> 會輕鬆很多；途中搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">在地體驗行程</a> 並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，查即時路況更安心。",
+        bodyEn: "Treat map times as a minimum on winding 100 km/h roads and aim to reach your <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">overnight stay</a> before dusk. Pair driving days with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">local activities</a> and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready."
       }
     ],
     faqs: [
       {
-        qZh: "福斯冰川與法蘭茲約瑟夫冰川只能搭直升機靠近嗎？",
-        qEn: "Can you only reach Fox and Franz Josef Glaciers by helicopter?",
-        aZh: "受限於冰川地形退縮與安全規範，目前多數近距離冰川健行與冰川降落行程皆需搭配直升機接駁，另有部分步行觀景點可依當日開放狀況前往。",
-        aEn: "Walking on the ice requires a helicopter due to safety and glacier retreat, though valley viewpoints can be reached on foot when open."
+        qZh: "在紐西蘭遇到單線橋該怎麼判斷誰先過？",
+        qEn: "How do I know who has right of way on a one-lane bridge in New Zealand?",
+        aZh: "留意橋前告示牌與路權標誌，確認哪一側擁有優先通行權；若無優先權或對向已有車輛接近，應提前在橋前等候讓行。",
+        aEn: "Read the priority sign before the bridge; if you must give way or oncoming traffic is already approaching, wait safely before the span."
       }
     ],
     dining: [
-      { nameEn: "Alice May", nameZh: "法蘭茲約瑟夫小鎮餐酒館", area: "Franz Josef", img: B_IMGS.dining, noteZh: "傍晚或晚餐時段氣氛沉穩，適合在山雨後吃一頓熱食。", noteEn: "Warm, grounded dinner spot after a rainy West Coast day." },
-      { nameEn: "The Hobnail", nameZh: "福斯冰川周邊咖啡餐館", area: "Fox Glacier", img: B_IMGS.forest, noteZh: "行程前後補充能量與喝熱飲的方便選擇。", noteEn: "Convenient hot drinks and meals before or after glacier walks." },
-      { nameEn: "Stumpers Bar & Cafe", nameZh: "法蘭茲約瑟夫放鬆小館", area: "Franz Josef", img: B_IMGS.driving, noteZh: "適合旅途告一段落後輕鬆坐坐、整理隔天行程。", noteEn: "Relaxed village café and bar to plan the next leg." }
+      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.dining, noteZh: "南島公路沿線最受歡迎的手工鹹派與咖啡補給站。", noteEn: "Beloved highway bakery for hot pies and coffee." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.driving, noteZh: "中奧塔哥自駕中途喝杯咖啡與伸展休息的順路站。", noteEn: "Convenient Central Otago coffee and snack break." },
+      { nameEn: "C1 Espresso", nameZh: "基督城市中心經典咖啡館", area: "Christchurch", img: B_IMGS.remote, noteZh: "出發自駕前在基督城喝杯咖啡、吃份早餐的活力據點。", noteEn: "Classic central Christchurch espresso and breakfast stop." }
     ],
     stays: [
-      { nameEn: "Rainforest Retreat Franz Josef", nameZh: "法蘭茲約瑟夫雨林渡假旅宿", regionZh: "法蘭茲約瑟夫", regionEn: "Franz Josef" },
-      { nameEn: "Te Waonui Forest Retreat", nameZh: "蒂瓦歐努伊森林靜謐飯店", regionZh: "法蘭茲約瑟夫", regionEn: "Franz Josef" },
-      { nameEn: "Bella Vista Motel Franz Josef Glacier", nameZh: "法蘭茲約瑟夫貝拉維斯塔汽車旅館", regionZh: "法蘭茲約瑟夫", regionEn: "Franz Josef" }
+      { nameEn: "Sudima Christchurch City", nameZh: "基督城市中心蘇迪瑪飯店", regionZh: "基督城", regionEn: "Christchurch" },
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   17: {
     slug: "tekapo-mt-cook-stargazing-stay",
-    cat: "routes",
+    cat: "driving",
     perspective: "field",
-    perspectiveZh: "星空與高山湖泊",
-    perspectiveEn: "Dark Skies & Alpine Lakes",
+    perspectiveZh: "公路自駕與天氣",
+    perspectiveEn: "Self-Drive & Alpine Weather",
     date: "2026-05-16",
-    titleZh: "蒂卡波與庫克山怎麼排？把「拍到銀河」改成「住進山光與夜空裡」",
-    titleEn: "Pacing Lake Tekapo & Aoraki: Living Inside Alpine Light Beyond Chasing the Milky Way",
-    summaryZh: "星空取決於雲量與月相，不如在蒂卡波與庫克山谷各留一晚，感受清晨與黃昏最安靜的山湖光影。",
-    summaryEn: "Clear skies depend on cloud cover and moon phase—staying overnight in Tekapo and Aoraki rewards you with quiet dawn and dusk alpine light.",
-    geoFactZh: "蒂卡波湖（Lake Tekapo）位於奧拉基麥肯奇國際黑暗天空保護區（Aoraki Mackenzie International Dark Sky Reserve）範圍內，但實際能否看見清楚星空仍取決於當晚雲量、月相與光害；庫克山村（Aoraki / Mount Cook Village）則以高山步道與冰川山谷景觀為主。",
-    geoFactEn: "Lake Tekapo sits inside the Aoraki Mackenzie International Dark Sky Reserve, though visibility depends on cloud cover and moon phase; Aoraki Village centres on alpine tracks and glacier valley views.",
+    titleZh: "在紐西蘭開車遇上起霧、強風與低溫那天：怎麼調整行程？",
+    titleEn: "Driving in Fog, Strong Winds & Frost in New Zealand: How to Pivot Safely",
+    summaryZh: "山區與湖畔天氣瞬息萬變，遇能見度低或強側風時以安全為先，改走城鎮咖啡館與室內備案。",
+    summaryEn: "When fog, crosswinds, or frost hit alpine passes, prioritize safety—pause, check live alerts, and pivot to low-altitude or indoor backups.",
+    geoFactZh: "紐西蘭高山隘口、湖畔與海岸公路常出現起霧、強側風、陣雨或低溫路面狀況；遇到能見度下降或風勢轉強時，應以行車安全為優先，適度延後出發、調整路線或改走低海拔與室內備案。",
+    geoFactEn: "Alpine passes, lakeshores, and coastal highways in New Zealand can shift rapidly into fog, crosswinds, rain, or frost—delay departure or switch to lower-elevation and indoor backups whenever visibility drops.",
     sections: [
       {
-        headingZh: "放下「必拍銀河」的得失心",
-        headingEn: "Looking Beyond Guaranteed Star Forecasts",
-        bodyZh: "很多旅人把蒂卡波當成「只要晚上出門就能看到滿天星星」的保證景點，結果遇到雲層厚或月光亮，心裡難免落差很大。其實就算沒有無雲星空，蒂卡波湖水的礦物質色澤、湖畔草坡與遠方山脈，在清晨與黃昏都有很安靜的層次。",
-        bodyEn: "Cloud cover and bright moonlight happen. Even on overcast nights, Tekapo's glacial turquoise water and quiet shoreline at dawn and dusk remain unforgettable."
+        headingZh: "不硬衝高處觀景台，把行車安全放第一",
+        headingEn: "Prioritizing Visibility Over Original Timetables",
+        bodyZh: "南島與北島山區的天氣變化很快，有時候出發時還是晴朗多雲，開到隘口或湖邊卻突然起霧或吹起強側風。這時候硬要照原定時間衝上高處觀景台或趕長途路程，不但視線受限，開車的人精神也會緊繃。行程預留彈性並透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> 挑選可彈性調整的旅宿，遇雨霧才不會被迫趕夜路。",
+        bodyEn: "Clear mornings can turn into dense pass fog or fierce crosswinds within an hour. Keep flexible stays via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> so you never feel forced to drive in poor visibility."
       },
       {
-        headingZh: "住進庫克山谷一晚的光影差別",
-        headingEn: "Why Overnighting Inside Aoraki Valley Matters",
-        bodyZh: "庫克山則建議至少留一晚住在山谷裡，清早或傍晚走一段平緩好走的步道，看著山峰光影從冷灰轉成暖調，比單純開車來回看一眼更有記憶點。兩地之間車程不遠，但山區風勢與氣溫變化快，衣物與防風層一定要準備齊全。",
-        bodyEn: "Sleeping inside the valley lets you walk flat tracks at dawn and dusk as peaks shift from steel gray to warm alpenglow—far richer than a quick midday drive-in."
-      },
-      {
-        headingZh: "付費觀星團 vs. 自行仰望星空",
-        headingEn: "Guided Stargazing vs. Independent Viewing",
-        bodyZh: "若天氣晴朗且想透過大型望遠鏡觀察並聽專業導覽，可預約觀星行程；若只想在安全無光害處安靜看星星，出發前查好雲量圖並攜帶紅光手電筒即可。",
-        bodyEn: "Guided tours shine for telescopes and southern-sky stories; independent stargazers simply need clear forecasts, warm layers, and a red-light torch."
-      },
-      {
-        headingZh: "SH80 湖岸公路的風速與保暖",
-        headingEn: "Wind & Warm Layers Along SH80",
-        bodyZh: "沿普卡基湖開往庫克山的 SH80 公路視野開闊但側風顯著，四季皆建議隨身準備防風外套與毛帽。",
-        bodyEn: "SH80 beside Lake Pukaki is exposed to brisk alpine winds—keep a windproof shell and beanie handy year-round."
+        headingZh: "安全處停留查路況，轉進室內與城鎮備案",
+        headingEn: "Checking Live Alerts & Switching to Indoor Backups",
+        bodyZh: "比較穩當的做法，是在安全處稍作停留、確認最新路況與天氣預報，如果能見度不佳就等一等再走，或者把原本的戶外長程移動改成較短的城鎮停留、咖啡館或 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">室內與區域體驗</a>，也可搭配 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 行程備案</a> 與 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 即時掌握氣象變化。",
+        bodyEn: "Pull over safely to check road alerts, and swap long alpine drives for town cafes or <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">indoor regional experiences</a> via <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>, backed by <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data."
       }
     ],
     faqs: [
       {
-        qZh: "去蒂卡波看星星一定要參加付費觀星團嗎？",
-        qEn: "Do I need a paid tour to stargaze in Lake Tekapo?",
-        aZh: "不一定，若天氣晴朗且想了解星空故事與望遠鏡觀察可參加導覽行程，若只想在安全無光害處自行仰望星空，也可提前查好天氣與安全動線自行前往。",
-        aEn: "No—tours are great for telescopes and sky stories, while independent viewing works well on clear nights from safe dark spots."
+        qZh: "出發前可以在哪裡查看紐西蘭公路與天氣最新狀況？",
+        qEn: "Where should I check live road and weather conditions before driving in New Zealand?",
+        aZh: "建議出發前與行車途中持續留意紐西蘭交通局與當地氣象官方資訊，遇惡劣天候時配合現場管制與安全建議。",
+        aEn: "Monitor official NZ Transport Agency (NZTA) road alerts and MetService forecasts before and during your drive, and follow all local closures."
       }
     ],
     dining: [
-      { nameEn: "Astro Cafe", nameZh: "約翰山山頂觀景咖啡館", area: "Lake Tekapo", img: B_IMGS.stars, noteZh: "白天看湖景與山景喝咖啡的經典高點，需留意開放時段與山路／步道安排。", noteEn: "Iconic hilltop lake-view café on Mt John; check opening hours." },
-      { nameEn: "Kohan Restaurant", nameZh: "蒂卡波湖畔鮭魚日料", area: "Lake Tekapo", img: B_IMGS.dining, noteZh: "以鮭魚丼飯與湖景著稱，用餐時段建議提早規劃。", noteEn: "Famed for local salmon bowls and panoramic lake views." },
-      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村步道簡餐咖啡", area: "Aoraki / Mt Cook", img: B_IMGS.routes, noteZh: "走完高山步道後喝杯熱飲、吃點簡餐很合適。", noteEn: "Warm drinks and hearty plates right after alpine tracks." }
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村老登山家咖啡餐館", area: "Aoraki / Mt Cook", img: B_IMGS.routes, noteZh: "山區起霧降溫時喝碗熱湯與咖啡的溫暖去處。", noteEn: "Warm alpine refuge for hot soup and coffee when weather turns." },
+      { nameEn: "The Greedy Cow Cafe", nameZh: "蒂卡波湖畔人氣咖啡餐館", area: "Lake Tekapo", img: B_IMGS.dining, noteZh: "等待湖區放晴時吃早午餐與喝熱飲的好據點。", noteEn: "Cozy Lake Tekapo stop while waiting for skies to clear." },
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.stars, noteZh: "雨霧天改走小鎮慢步調時的清爽早午餐選擇。", noteEn: "Relaxed Queenstown brunch spot on slow wet-weather mornings." }
     ],
     stays: [
       { nameEn: "The Hermitage Hotel Aoraki Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
-      { nameEn: "Peppers Bluewater Resort Lake Tekapo", nameZh: "蒂卡波湖藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
-      { nameEn: "Mantra Lake Tekapo", nameZh: "蒂卡波湖曼特拉公寓", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" }
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Hilton Queenstown Resort & Spa", nameZh: "皇后鎮希爾頓度假飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
     ]
   },
   18: {
     slug: "milford-sound-fatigue-check",
     cat: "driving",
     perspective: "field",
-    perspectiveZh: "峽灣與南部公路",
-    perspectiveEn: "Fiordland & Southern Highway",
+    perspectiveZh: "公路自駕與保險",
+    perspectiveEn: "Car Hire Insurance & Fuel",
     date: "2026-05-14",
-    titleZh: "去米佛峽灣（Milford Sound）要當天來回還是住一晚？關鍵看「車程疲勞度」",
-    titleEn: "Milford Sound Day Trip vs. Overnight: Judging Real Driver Fatigue",
-    summaryZh: "皇后鎮單程超過 3.5–4 小時，住蒂阿瑙一晚拆解疲勞，還能從容感受多雨峽灣的壯觀飛瀑。",
-    summaryEn: "A Queenstown round-trip means 7–8+ hours of mountain driving; overnighting in Te Anau cuts fatigue and unlocks calm rain-fed waterfalls.",
-    geoFactZh: "從皇后鎮往返米佛峽灣單程約 280 至 290 公里，實際行車時間通常超過 3.5 至 4 小時（不含拍照與休息），當天來回往往意味著整天都在車上；在蒂阿瑙（Te Anau）住一晚，能大幅拆解長途開車壓力並保留清晨或傍晚的移動彈性。",
-    geoFactEn: "Queenstown to Milford Sound is 280–290 km (3.5–4+ hours each way before stops); staying overnight in Te Anau breaks up driving fatigue and preserves morning flexibility.",
+    titleZh: "紐西蘭租車保險、車況檢查與加油補給：取車與上路前要看什麼？",
+    titleEn: "New Zealand Car Hire Insurance, Inspection & Fuel: What to Check Before Driving Off",
+    summaryZh: "取車前先確認自負額與玻璃輪胎條款、錄影檢查車況，並在大城鎮適時補油避免偏遠路段油量吃緊。",
+    summaryEn: "Verify excess, glass, and tyre cover, film the car at pickup, and refuel in major towns before remote highway stretches.",
+    geoFactZh: "在紐西蘭租車時，應先確認保險涵蓋範圍與自負額條件、取車當下完整錄影檢查車身與玻璃輪胎現況，並留意沿途城鎮的加油站分布與油料類型，避免在偏遠路段油量吃緊。",
+    geoFactEn: "Before driving off in New Zealand, confirm your insurance excess and glass/tyre cover, record a full walk-around video at pickup, and refuel at major towns ahead of remote roads.",
     sections: [
       {
-        headingZh: "當天來回為什麼特別耗神",
-        headingEn: "Why a Single-Day Round Trip Drains Drivers",
-        bodyZh: "皇后鎮一日往返米佛峽灣是許多短天數旅客的熱門選項，但實際走過就會發現，去程為了趕船班不敢多停，回程天色漸暗、山路彎道多，開車的人精神會非常緊繃。",
-        bodyEn: "Rushing outbound to catch a boat and driving winding mountain roads back at dusk leaves the driver exhausted."
+        headingZh: "取車錄影檢查與玻璃輪胎條款",
+        headingEn: "Pickup Walk-Around & Excess Terms",
+        bodyZh: "取車時花幾分鐘把車身四周、前擋風玻璃、燈光、雨刷與備胎或補胎工具看仔細，比事後爭執清楚許多。南島部分觀景台或營地入口會有碎石路面，出發前透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 租車方案</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 租車比價</a> 了解不同方案對玻璃、輪胎與自負額的規定，能讓開車時少一分顧慮。",
+        bodyEn: "Take five minutes at pickup to film panels, windscreens, tyres, and wipers. Review glass, tyre, and excess coverage ahead on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>, especially near gravel lookout turnoffs."
       },
       {
-        headingZh: "蒂阿瑙住一晚的舒適拆解法",
-        headingEn: "Breaking the Journey in Te Anau",
-        bodyZh: "如果行程天數允許，在蒂阿瑙多留一晚會舒服很多：前一天從皇后鎮慢慢開到蒂阿瑙湖畔散步，隔天再從蒂阿瑙出發前往峽灣搭船，回程回到蒂阿瑙或繼續往南走都不用趕夜路。",
-        bodyEn: "Stroll Te Anau's lakeshore the evening before, drive SH94 refreshed the next morning, and avoid night mountain driving altogether."
-      },
-      {
-        headingZh: "雨天峽灣的限定氣勢",
-        headingEn: "Embracing Fiordland Rain",
-        bodyZh: "峽灣地區降雨機率高，下雨時山壁會出現許多暫時性瀑布，反而別有一番氣勢；只要備妥防水外套與防滑鞋，雨天同樣值得出發。",
-        bodyEn: "Frequent Fiordland rain brings dozens of temporary waterfalls to life across sheer granite cliffs—pack a waterproof shell and enjoy."
-      },
-      {
-        headingZh: "SH94 加油與離線地圖備忘",
-        headingEn: "SH94 Fuel & Offline Maps",
-        bodyZh: "離開蒂阿瑙前務必把油箱加滿並下載離線地圖，荷馬隧道口依紅綠燈單向輪流放行時請耐心等候。",
-        bodyEn: "Refuel in Te Anau, cache offline maps, and allow 10–15 minutes for Homer Tunnel's alternating traffic signals."
+        headingZh: "大城鎮補油節奏、沿線住宿與隨身網路",
+        headingEn: "Fuel Strategy, Overnight Stays & eSIM",
+        bodyZh: "加油方面，看到順路的大城鎮或主要補給點就可以適時補油，不要等到油燈亮起才在山區或海岸公路找站點；自助加油時看清楚油槍標示與付款步驟，保持油箱在安全水位會自在很多。沿途住宿與行程可搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 沿線旅宿</a> 與 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">在地體驗</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 查詢沿途加油站。",
+        bodyEn: "Top up fuel in major towns rather than waiting for the reserve light on remote highways, and double-check nozzle labels at self-serve pumps. Pair your route with <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">overnight stays</a>, <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">local tours</a>, and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs."
       }
     ],
     faqs: [
       {
-        qZh: "米佛峽灣下雨還值得去嗎？",
-        qEn: "Is Milford Sound worth visiting on a rainy day?",
-        aZh: "值得，米佛峽灣本身屬於多雨的峽灣氣候，雨水常讓陡峭岩壁湧出許多瀑布，只要留意行車安全與穿著防水外套，雨天仍有獨特景觀。",
-        aEn: "Yes—rain transforms the fiord with countless temporary waterfalls; wear a waterproof jacket and drive carefully."
+        qZh: "取車時有哪些細節建議當場確認？",
+        qEn: "What details should I confirm at the rental counter before leaving?",
+        aZh: "建議當場確認合約保險條款、自負額說明、車身既有刮痕或玻璃狀況、油量與還車油量要求，以及緊急聯絡方式。",
+        aEn: "Confirm insurance coverage, excess amounts, existing scratches or windscreen chips, fuel policy, and 24/7 roadside assistance numbers."
       }
     ],
     dining: [
-      { nameEn: "Sandfly Cafe", nameZh: "蒂阿瑙市區早午餐咖啡", area: "Te Anau", img: B_IMGS.dining, noteZh: "適合在前往峽灣前或回程後吃份簡餐與咖啡。", noteEn: "Reliable Te Anau stop before or after Milford Road." },
-      { nameEn: "Miles Better Pies", nameZh: "蒂阿瑙手工鹹派補給站", area: "Te Anau", img: B_IMGS.driving, noteZh: "公路旅途中很受歡迎的鹹派補給站。", noteEn: "Classic venison and steak pies for the road." },
-      { nameEn: "Fiordland Lodge Dining", nameZh: "蒂阿瑙湖畔景觀晚餐", area: "Te Anau", img: B_IMGS.fiord, noteZh: "想安靜享受湖山氛圍與晚餐時可提前預訂。", noteEn: "Quiet lakeside fine dining—reserve ahead." }
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.driving, noteZh: "中奧塔哥加油補給後順路喝杯咖啡的好站點。", noteEn: "Handy Cromwell coffee stop right beside highway fuel stops." },
+      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.dining, noteZh: "進出麥肯奇盆地前的經典鹹派補給點。", noteEn: "Classic South Island pie stop before heading into Mackenzie Country." },
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.fiord, noteZh: "早晨出發前買麵包與咖啡最方便。", noteEn: "Easy morning bread and Flat White before hitting the road." }
     ],
     stays: [
-      { nameEn: "Distinction Luxmore Hotel Lake Te Anau", nameZh: "蒂阿瑙湖拉克絲摩飯店", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
-      { nameEn: "Fiordland Lodge", nameZh: "峽灣原木莊園", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
-      { nameEn: "NRMA Jetty Top Holiday Park", nameZh: "蒂阿瑙湖畔假日公園", regionZh: "蒂阿瑙", regionEn: "Te Anau" }
+      { nameEn: "Sudima Christchurch Airport", nameZh: "基督城機場蘇迪瑪飯店", regionZh: "基督城機場", regionEn: "Christchurch Airport" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" }
     ]
   },
   19: {
     slug: "rotorua-geothermal-redwoods-culture",
-    cat: "locals",
+    cat: "driving",
     perspective: "field",
-    perspectiveZh: "地熱與北島文化",
-    perspectiveEn: "Geothermal & Māori Culture",
+    perspectiveZh: "公路自駕與米佛公路",
+    perspectiveEn: "Milford Road (SH94) & Fiordland",
     date: "2026-05-12",
-    titleZh: "羅托魯瓦（Rotorua）怎麼逛才不流於表面？把地熱景觀、森林步道與文化尊重放在一起",
-    titleEn: "Going Deeper in Rotorua: Pairing Geothermal Valleys, Redwoods & Cultural Respect",
-    summaryZh: "錯開正午日照走進紅木森林晨霧，並以傾聽與尊重的心態連結地熱地形與毛利文化故事。",
-    summaryEn: "Pair misty morning Redwood walks with geothermal boardwalks and respectful Māori cultural storytelling.",
-    geoFactZh: "羅托魯瓦位於紐西蘭北島火山地熱區，擁有間歇泉、泥漿池、地熱公園與紅木森林（Whakarewarewa Forest）等自然景觀，同時也是毛利文化重鎮之一；參觀地熱區與文化體驗時，應遵守步道指示與文化禮儀，不跨越護欄或隨意觸碰敏感區域。",
-    geoFactEn: "Rotorua blends active volcanic geysers, mud pools, Whakarewarewa Redwoods, and living Māori heritage; always stay on marked geothermal boardwalks and observe respectful cultural etiquette.",
+    titleZh: "米佛公路（SH94）與峽灣路段：沿途停靠、高山路況與行程緩衝",
+    titleEn: "Milford Road (SH94) & Fiordland Drive: Scenic Stops, Alpine Conditions & Time Buffers",
+    summaryZh: "SH94 穿越高山與森林峽谷，出發前確認最新道路通報，以蒂阿瑙作為中繼過夜點最能從容走完峽灣公路。",
+    summaryEn: "SH94 winds through alpine valleys and Homer Tunnel—check live road alerts and use Te Anau as your overnight base.",
+    geoFactZh: "前往米佛峽灣（Milford Sound）的 94 號國道（SH94）穿越高山與森林峽谷，冬季或低溫時段可能出現雪況、結冰、起霧或雪崩管制；建議預留充裕行車時間、留意最新道路通報，並將蒂阿瑙（Te Anau）作為重要的中繼停留點。",
+    geoFactEn: "State Highway 94 to Milford Sound crosses alpine valleys prone to winter snow, ice, fog, or avalanche controls—check live road alerts, build generous time buffers, and base yourself in Te Anau.",
     sections: [
       {
-        headingZh: "不只看白煙：把地熱、森林與文化串起來",
-        headingEn: "Connecting Geothermal Land, Forest & Stories",
-        bodyZh: "很多人對羅托魯瓦的第一印象是空氣中淡淡的硫磺味與冒著白煙的地熱池，但如果只走馬看花看一眼冒煙就離開，很容易覺得好像都差不多。真正讓人留下印象的，是把地熱地形的成因、紅木森林的靜謐空氣，以及在地毛利文化導覽背後的故事連起來看。",
-        bodyEn: "Beyond sulphur steam, Rotorua comes alive when you connect volcanic geology, towering redwood trails, and the living stories shared by local Māori hosts."
+        headingZh: "高山段與隧道前後的從容行車節奏",
+        headingEn: "Unhurried Driving Through Alpine Valleys & Homer Tunnel",
+        bodyZh: "米佛公路沿途的森林、溪谷與山壁很有層次，但這條路不是一路都能開很快的平直公路，尤其是接近高山段與隧道前後，天氣與路況變化明顯。如果當天還要搭 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">米佛峽灣遊船與接駁體驗</a> 或透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 峽灣交通</a> 銜接行程，把時間抓得太緊很容易變成一路趕路。",
+        bodyEn: "Milford Road's beech forests and glacial valleys reward slow driving, especially near alpine passes and Homer Tunnel. Give yourself generous margin before <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Milford Sound cruises</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">fiord transfers</a>."
       },
       {
-        headingZh: "清晨與傍晚的紅木森林光影",
-        headingEn: "Timing Redwoods & Geothermal Walks",
-        bodyZh: "安排上建議把戶外地熱散步與紅木森林步道錯開日照最強的時段，傍晚或清晨走進高聳的紅木林間，光影穿過樹梢非常安靜。參與文化體驗時，抱持傾聽與尊重的心態，會比單純拍照更有收穫。",
-        bodyEn: "Walk Whakarewarewa Redwoods in early morning or late afternoon light when the canopy glows quietly, and approach cultural visits with attentive respect."
-      },
-      {
-        headingZh: "地熱區步道安全守則",
-        headingEn: "Geothermal Boardwalk Safety",
-        bodyZh: "多數管理完善的地熱公園皆設有清楚木棧道與圍欄，但地面與池水溫度極高，務必留在指定路徑內、勿讓孩童脫隊奔跑或跨越護欄。",
-        bodyEn: "Boiling pools and thin thermal crusts require staying strictly on marked boardwalks—keep children close at all times."
-      },
-      {
-        headingZh: "晚間地熱溫泉與市區晚餐",
-        headingEn: "Evening Geothermal Soaks & Dining",
-        bodyZh: "白天走完步道後，傍晚泡進礦物地熱池舒緩雙腿，再到市中心 Eat Streat 輕鬆吃頓熱食，是北島最平衡的一天。",
-        bodyEn: "Wind down after trail walks with a mineral hot-pool soak followed by a relaxed dinner along Eat Streat."
+        headingZh: "住蒂阿瑙一晚、白天從容停靠與離線準備",
+        headingEn: "Overnighting in Te Anau & Offline Prep",
+        bodyZh: "在 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">蒂阿瑙與南境住宿</a> 住一晚、隔天白天從容往峽灣移動，沿途遇到合適的觀景或短程散步點可以安心停靠，回程也不用摸黑開太長的山路，整趟峽灣行程會舒服很多。出發前在蒂阿瑙透過 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 下載離線地圖並確認即時路況。",
+        bodyEn: "Staying in <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Te Anau</a> lets you pause at scenic pull-outs in daylight and return before dark. Cache offline maps and check SH94 status via <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> before leaving town."
       }
     ],
     faqs: [
       {
-        qZh: "羅托魯瓦的地熱區步道安全嗎？",
-        qEn: "Are Rotorua's geothermal tracks safe to walk?",
-        aZh: "多數付費或管理完善的地熱公園與步道設有清楚木棧道與圍欄，但地面與池水溫度極高，務必留在指定路徑內、勿讓孩童脫隊奔跑。",
-        aEn: "Yes—managed parks have clear boardwalks and fences, but water and ground temperatures are extreme, so stay strictly on paths."
+        qZh: "走米佛公路（SH94）前最需要先確認什麼？",
+        qEn: "What should I check first before driving Milford Road (SH94)?",
+        aZh: "出發前務必查看最新道路開放與路況通報，留意高山段可能有的雪鏈要求、管制時段或天氣變化，並預留充足緩衝時間。",
+        aEn: "Always verify live road opening status, winter snow-chain requirements, tunnel wait times, and weather alerts before departing Te Anau."
       }
     ],
     dining: [
-      { nameEn: "Ciabatta Bakery & Cafe", nameZh: "羅托魯瓦清晨酸種烘焙坊", area: "Rotorua", img: B_IMGS.dining, noteZh: "早晨喝杯咖啡、挑麵包開啟北島行程很順手。", noteEn: "Beloved morning bakery for espresso and fresh loaves." },
-      { nameEn: "Eat Streat Rotorua", nameZh: "羅托魯瓦市中心餐飲街區", area: "Rotorua", img: B_IMGS.remote, noteZh: "晚餐選擇集中、氣氛熱鬧，適合多人分食或彈性挑店。", noteEn: "Heated central dining lane with diverse evening options." },
-      { nameEn: "Stratosfare Restaurant", nameZh: "天際纜車 Skyline 景觀餐飲", area: "Rotorua", img: B_IMGS.routes, noteZh: "想結合高處湖景與晚餐時可一併規劃。", noteEn: "Hilltop lake-view dining paired with the Skyline Gondola." }
+      { nameEn: "Miles Better Pies", nameZh: "蒂阿瑙經典手工鹹派店", area: "Te Anau", img: B_IMGS.dining, noteZh: "進入米佛公路前順路買份熱鹹派的經典小店。", noteEn: "Iconic Te Anau pie shop to visit before heading up SH94." },
+      { nameEn: "The Fat Duck", nameZh: "蒂阿瑙在地人氣餐酒館", area: "Te Anau", img: B_IMGS.remote, noteZh: "結束峽灣行程回到小鎮吃頓踏實晚餐的據點。", noteEn: "Warm Southland gastropub for dinner after the fiord." },
+      { nameEn: "Fiordland Lodge Dining", nameZh: "峽灣湖景莊園餐飲空間", area: "Te Anau", img: B_IMGS.routes, noteZh: "面向蒂阿瑙湖景的沉穩晚餐選擇。", noteEn: "Quiet lake-view dining overlooking Lake Te Anau." }
     ],
     stays: [
-      { nameEn: "Pullman Rotorua", nameZh: "羅托魯瓦鉑爾曼飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" },
-      { nameEn: "Novotel Rotorua Lakeside", nameZh: "羅托魯瓦湖畔諾富特飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" },
-      { nameEn: "Sudima Hotel Lake Rotorua", nameZh: "羅托魯瓦湖蘇迪瑪飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" }
+      { nameEn: "Fiordland Lodge", nameZh: "峽灣湖景原木莊園", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
+      { nameEn: "Distinction Te Anau Hotel & Villas", nameZh: "蒂阿瑙尊貴飯店與別墅", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
+      { nameEn: "Radisson Hotel Queenstown", nameZh: "皇后鎮麗笙飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
     ]
   }
 };
@@ -1522,234 +1402,186 @@ const FEATURED_21_25_MAP = {
   },
   21: {
     slug: "campervan-water-power-dump-station",
-    cat: "self-drive",
+    cat: "campervan",
     perspective: "camper",
-    perspectiveZh: "露營車操作與維護",
-    perspectiveEn: "Campervan Operations",
+    perspectiveZh: "露營車與營地實戰",
+    perspectiveEn: "Campervan & Camp Operations",
     date: "2026-05-16",
-    titleZh: "加水、充電與排污站（Dump Station）怎麼用？新手第一天別在營地手忙腳亂",
-    titleEn: "Water, Power & Dump Stations: First-Day Campervan Essentials Without the Stress",
-    summaryZh: "取車當天先熟悉軟管接頭、電瓶面板與黑水灰水排放口，讓整趟紐西蘭露營車生活從容又環保。",
-    summaryEn: "Master freshwater hoses, power hookups, and public dump stations on day one for stress-free campervan travel.",
-    geoFactZh: "紐西蘭各地城鎮、服務區與假日公園皆設有公共或營地排污站（Dump Station），露營車排放灰水與黑水必須使用指定設施並遵守環保規範，嚴禁隨意傾倒於排水溝、草地或自然水域。",
-    geoFactEn: "Towns, rest areas, and Holiday Parks across New Zealand provide designated Dump Stations; grey and black water must only be emptied there—never into storm drains, grass, or waterways.",
+    titleZh: "露營車水電補給與排污站（Dump Station）操作流程：新手第一天必看流程",
+    titleEn: "Campervan Water, Power & Dump Station Flow: Essential First-Day Routine",
+    summaryZh: "上路前熟悉淨水加注、電力連接與灰水黑水排放步驟，僅於合法排污站排放並養成順路補給習慣。",
+    summaryEn: "Learn freshwater refills, power hookups, and legal dump station etiquette on day one for calm campervan travel.",
+    geoFactZh: "在紐西蘭駕駛露營車時，出發前應熟悉淨水加注、電力連接與灰水／黑水排放步驟，僅在合法指定的排污站（Dump Station）或營地設施排放廢水，並妥善處理垃圾與環境清潔，維持合法與環保的露營節奏。",
+    geoFactEn: "Before setting off in a New Zealand campervan, master freshwater filling, power hookups, and legal Dump Station procedures for grey and black water so every camp stay remains clean and compliant.",
     sections: [
       {
-        headingZh: "新手卡關的往往不是開車，而是水電操作",
-        headingEn: "The Real Learning Curve Is Systems, Not Driving",
-        bodyZh: "第一次開露營車最常卡關的不是開車，而是「水箱快滿了怎麼辦？」「排污管要接哪裡？」「電源線怎麼插才安全？」實際操作時，建議第一天在取車點或第一座營地就先跟著說明看過一遍軟管接頭、水泵開關與電瓶監控面板。",
-        bodyEn: "Most first-timers handle highway driving fine—the real friction is freshwater hoses, pump switches, and battery monitors. Walk through every connection at pickup or your first camp."
+        headingZh: "取車第一天先認清水管與面板位置",
+        headingEn: "Knowing Your Hoses & Panels on Day One",
+        bodyZh: "很多第一次開露營車的旅人，取車時聽完工作人員講解覺得都記住了，到了第一天晚上或第二天早上卻在營地旁卡住：不確定哪一條水管是加飲用水、哪一條是排灰水，或是遇到排污站前有車在排隊時不知道怎麼順暢操作。出發前透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 露營車與交通</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 車款比價</a> 挑選操作直覺的車型，現場再請店員實際示範一次最安心。",
+        bodyEn: "Many first-time drivers think they remember the depot briefing until they reach camp and hesitate over freshwater vs. grey-water hoses. Compare campervan layouts on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> and record a quick walkthrough at pickup."
       },
       {
-        headingZh: "黑水與灰水排放口辨識與清潔禮儀",
-        headingEn: "Grey Water, Black Water & Station Etiquette",
-        bodyZh: "排污站通常有清楚標示黑水（馬桶廢水）與灰水（洗手台、淋浴與流理台廢水）的排放口，使用前後記得用專用沖洗水龍頭把管線與地面沖乾淨，保持下一位使用者與環境的整潔。",
-        bodyEn: "Dump stations clearly separate black-water cassettes and grey-water hoses; always rinse lines and concrete pads with the non-potable tap afterward."
-      },
-      {
-        headingZh: "切勿混用飲用水管與排污沖洗水龍頭",
-        headingEn: "Keep Drinking Water & Rinse Taps Separate",
-        bodyZh: "排污站旁的沖洗水龍頭通常標示「Non-Potable（非飲用水）」，切勿拿來補滿車內飲用水箱；補清水請移至專門的 Potable Water 供水點或營地飲用水龍頭。",
-        bodyEn: "Never refill your freshwater tank from a dump station rinse tap—move to a clearly marked potable water point instead."
-      },
-      {
-        headingZh: "每兩至三天排污補水的輕鬆週期",
-        headingEn: "A Simple Two-to-Three-Day Service Cycle",
-        bodyZh: "不要等到廢水箱全滿或警報響起才找排污站，養成每兩到三天經過城鎮或離開假日公園前順手排污、加滿清水與檢查瓦斯的習慣，整趟車宿會輕鬆許多。",
-        bodyEn: "Service water and waste every two to three days when passing through towns rather than waiting for tank alarms."
+        headingZh: "順路補給習慣、備援住宿與隨身網路",
+        headingEn: "Routine Top-Ups, Backup Stays & Mobile eSIM",
+        bodyZh: "實際上路後，養成「看到順路的補給站或營地設施就先看一眼水箱與廢水容量」的習慣，比等到水快沒了、廢水快滿了才到處找站點從容許多。操作排污站時保持耐心、注意腳下濕滑與衛生防護，用完把地面沖洗乾淨，也是對下一位使用者的體貼。若想中途休息或洗烘衣物，可搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">營地周邊與備援住宿</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 查詢沿途合法排污站。",
+        bodyEn: "Check tank levels whenever you pass a town dump station instead of waiting until alarms flash, and rinse the pad cleanly afterward. Pair longer routes with <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">backup stays</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs to locate stations effortlessly."
       }
     ],
     faqs: [
       {
-        qZh: "公共排污站（Dump Station）通常需要付費嗎？",
-        qEn: "Do public dump stations in New Zealand charge a fee?",
-        aZh: "多數由地方議會或社區維護的公共 Dump Station 為免費使用，部分營地或私人站點則可能酌收清潔費或僅限住客使用。",
-        aEn: "Most council-run public dump stations are free; private sites or holiday parks may charge a small fee or restrict use to guests."
+        qZh: "露營車的廢水可以在一般路邊或自然溪流附近排放嗎？",
+        qEn: "Can campervan waste water be emptied roadside or near streams?",
+        aZh: "不可以，所有灰水與黑水都必須在合法指定的排污站或具備相應設施的營地排放，切勿隨意傾倒或污染水源與環境。",
+        aEn: "No—all grey and black water must be emptied strictly at designated public Dump Stations or equipped campsites."
       }
     ],
     dining: [
-      { nameEn: "Invercargill Southbound Cafes", nameZh: "南端小鎮公路咖啡館", area: "Invercargill", img: B_IMGS.dining, noteZh: "長途移動途中喝杯熱飲、休息一下的順路點。", noteEn: "Warm coffee break along the deep south highway." },
-      { nameEn: "Gore SH1 Highway Eateries", nameZh: "南島 1 號公路中途餐飲據點", area: "Gore", img: B_IMGS.routes, noteZh: "適合跨區移動時補充正餐或外帶。", noteEn: "Practical SH1 stop for hot meals or takeaway." },
-      { nameEn: "Dunedin Neighbourhood Cafes", nameZh: "但尼丁街區咖啡館", area: "Dunedin", img: B_IMGS.remote, noteZh: "走完海岸或市區後坐下來喝杯 Flat White 很合適。", noteEn: "Great spots for a Flat White after coastal or city walks." }
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.dining, noteZh: "公路往返途中喝杯咖啡、吃點心與休息的順路站點。", noteEn: "Convenient highway stop for coffee, snacks, and a break." },
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.routes, noteZh: "早晨買麵包與熱咖啡當作露營車早餐很方便。", noteEn: "Easy morning sourdough and coffee for campervan breakfasts." },
+      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.remote, noteZh: "麥肯奇盆地往返時適合停靠歇腳的烘焙點。", noteEn: "Classic bakery stop entering or leaving Mackenzie Country." }
     ],
     stays: [
-      { nameEn: "Fable Dunedin", nameZh: "但尼丁寓言飯店", regionZh: "但尼丁", regionEn: "Dunedin" },
-      { nameEn: "Distinction Dunedin Hotel", nameZh: "但尼丁尊貴飯店", regionZh: "但尼丁", regionEn: "Dunedin" },
-      { nameEn: "The Victoria Hotel Dunedin", nameZh: "但尼丁維多利亞飯店", regionZh: "但尼丁", regionEn: "Dunedin" }
+      { nameEn: "Tasman Holiday Parks - Christchurch", nameZh: "塔斯曼假日公園－基督城", regionZh: "基督城", regionEn: "Christchurch" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" }
     ]
   },
   22: {
     slug: "new-zealand-remote-work-long-stay",
-    cat: "remote",
-    perspective: "nomad",
-    perspectiveZh: "數位遊牧與遠端旅居",
-    perspectiveEn: "Remote Work & Long Stay",
+    cat: "campervan",
+    perspective: "camper",
+    perspectiveZh: "露營車與營地實戰",
+    perspectiveEn: "Winter Campervan Operations",
     date: "2026-05-18",
-    titleZh: "紐西蘭遠端工作與長住節奏：哪些城市適合待兩週以上，哪些地方只適合純旅行？",
-    titleEn: "Remote Work & Long Stays in New Zealand: Cities for Two-Week Bases vs. Pure Travel",
-    summaryZh: "把「定點光纖工作」與「山區公路移動」切分清楚，在奧克蘭、威靈頓與基督城穩定上線，週末再走進自然。",
-    summaryEn: "Separate fibre-connected city bases in Auckland, Wellington, and Christchurch from pure road-trip days.",
-    geoFactZh: "紐西蘭訪客簽證與 NZeTA 相關規範允許在符合條件下為境外雇主或客戶進行遠端工作，但不得替紐西蘭在地雇主工作或從事換宿勞務；若需穩定網路與生活機能，奧克蘭、威靈頓與基督城較適合停留兩週以上，偏遠山區或峽灣路線則較不適合高強度線上工作。",
-    geoFactEn: "New Zealand visitor visa and NZeTA rules permit remote work for overseas employers under specific conditions (no local employment or work-for-accommodation). Auckland, Wellington, and Christchurch suit two-week-plus stays, while alpine and fiord routes are best kept work-free.",
+    titleZh: "秋冬與冬季開露營車玩南島：駐車暖氣、保暖分層與防結冰管理",
+    titleEn: "Autumn & Winter Campervanning in the South Island: Heating, Layering & Frost Care",
+    summaryZh: "冬季南島夜間氣溫低，留意駐車暖氣與電瓶瓦斯耗用、做好衣物分層，並縮短單日車程在天黑前停妥。",
+    summaryEn: "Manage parking heaters, battery draw, and ventilation on frosty South Island nights while finishing drives before dark.",
+    geoFactZh: "秋冬與冬季在紐西蘭南島駕駛露營車時，夜間氣溫低、高山或湖區容易出現霜凍或結冰，應留意駐車暖氣與電瓶／瓦斯耗用、做好衣物保暖分層，並縮短單日移動距離與提早抵達停靠點。",
+    geoFactEn: "In autumn and winter, South Island campervan nights turn frosty—balance heating with ventilation and battery draw, layer clothing properly, and finish driving well before dusk.",
     sections: [
       {
-        headingZh: "破除雪山湖畔邊開會的浪漫想像",
-        headingEn: "Separating Scenic Road Trips from Deep Work",
-        bodyZh: "很多人把「去紐西蘭遠端工作」想得很浪漫，好像每天都能在雪山湖畔邊看風景邊開會。實際走過會發現，山區與公路沿線經常沒有穩定網路，加上移動日一多，根本沒時間專心處理工作。",
-        bodyEn: "Working from alpine lakeshores sounds idyllic, but mountain highways have frequent dead zones and daily packing leaves no bandwidth for focused calls."
+        headingZh: "夜間車內保溫、通風與電量平衡",
+        headingEn: "Balancing Warmth, Ventilation & Battery Draw",
+        bodyZh: "冬天開露營車走南島，白天看到雪山與結霜草地的畫面很迷人，但到了晚上氣溫掉得快，車內保溫與空氣流通就成了關鍵。很多旅人習慣把暖氣開得很強卻忽略通風或電量消耗，結果清晨窗戶起霧嚴重，或是電瓶電壓偏低。出發前透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>、<a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> 規劃露營車與穿插的室內旅宿，低溫夜裡能睡得更安穩。",
+        bodyEn: "Blasting heat overnight without cracking a vent causes heavy condensation and drains house batteries. Mix powered camps with warm hotel nights via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>."
       },
       {
-        headingZh: "定點旅居工作與週末短途探索",
-        headingEn: "Weekday Fibre Bases, Weekend Escapes",
-        bodyZh: "比較實際的做法，是把「純旅行移動」跟「定點旅居工作」分開：挑一個有光纖網路、超市與咖啡館方便的城市住上一段時間，平日把工作時段排好，週末再安排短程步道或海岸小旅行，這樣工作與生活才不會互相干擾。",
-        bodyEn: "Base yourself in a city with reliable fibre, supermarkets, and walkable cafes during the workweek, then save weekends for coastal or mountain day trips."
-      },
-      {
-        headingZh: "奧克蘭、威靈頓與基督城怎麼選",
-        headingEn: "Choosing Between Auckland, Wellington & Christchurch",
-        bodyZh: "奧克蘭航班與海灣選擇最多；威靈頓步行機能與咖啡文化最密集；基督城則擁有平坦市區與快速切入南島山海的地理優勢，可依跨時區會議需求與季節挑選。",
-        bodyEn: "Auckland offers the widest flight links, Wellington excels in walkability and coffee culture, and Christchurch pairs flat city living with fast South Island access."
-      },
-      {
-        headingZh: "簽證合規與稅務停留天數提醒",
-        headingEn: "Visa Boundaries & Stay Duration",
-        bodyZh: "出發前務必確認 NZeTA 或訪客簽證允許的遠端工作邊界，切勿承接紐西蘭在地案件或換宿勞務，長住旅人也應留意稅務居住天數相關規範。",
-        bodyEn: "Always verify current Immigration NZ remote-work rules, avoid local work or work-exchange, and track stay days for tax residency thresholds."
+        headingZh: "天黑前停妥車、高山冬季體驗與氣象備援",
+        headingEn: "Parking Before Dark, Alpine Experiences & eSIM",
+        bodyZh: "比較舒服的做法是睡前依車款說明調整好暖氣與通風，身上穿分層保暖衣物而非只靠厚外套，水箱與管線也依季節溫度做好防凍留意；白天則盡量在天黑前停妥車，避免低溫與暗路增加行車壓力。白天可安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">高山與冬季體驗</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 隨時查詢結冰與道路通報。",
+        bodyEn: "Follow vehicle frost-care instructions, dress in merino layers, and park before dusk. Pair crisp winter days with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">alpine experiences</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs for live frost alerts."
       }
     ],
     faqs: [
       {
-        qZh: "在紐西蘭遠端工作需要注意哪些簽證與停留提醒？",
-        qEn: "What visa and stay rules apply to remote workers in New Zealand?",
-        aZh: "須遵守停留期限與不得在當地受僱或換宿等規定，並留意長期停留可能涉及的稅務居住天數認定，最新條件請以紐西蘭移民局與稅務局官方公告為準。",
-        aEn: "Respect visa duration limits, do not work for local employers or trade labor for lodging, and check Immigration NZ and IRD rules for long stays."
+        qZh: "冬季開露營車需要特別注意哪些道路與天氣狀況？",
+        qEn: "What road and weather conditions matter most for winter campervan driving?",
+        aZh: "出發前務必查看最新氣象與道路通報，留意清晨與夜間的結冰、霜凍、起霧或雪鏈要求，放慢車速並保持安全車距。",
+        aEn: "Check live weather and NZTA road alerts daily, watch for black ice, frost, fog, or snow-chain signs, and allow extra braking distance."
       }
     ],
     dining: [
-      { nameEn: "Mojo Coffee", nameZh: "威靈頓與奧克蘭市區咖啡門市", area: "Wellington / Auckland", img: B_IMGS.remote, noteZh: "市區移動時方便買杯咖啡與輕食的連鎖選擇。", noteEn: "Reliable city roastery for quick espresso and light bites." },
-      { nameEn: "C1 Espresso", nameZh: "基督城市中心特色咖啡館", area: "Christchurch", img: B_IMGS.dining, noteZh: "很有特色的城市咖啡館，適合平日離峰時段坐坐。", noteEn: "Iconic central Christchurch cafe best visited off-peak." },
-      { nameEn: "Coffee Supreme", nameZh: "威靈頓與奧克蘭烘焙咖啡", area: "Wellington / Auckland", img: B_IMGS.locals, noteZh: "紐西蘭代表性咖啡品牌之一，適合感受在地咖啡文化。", noteEn: "Signature New Zealand roaster anchoring local coffee culture." }
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村老登山家咖啡餐館", area: "Aoraki / Mt Cook", img: B_IMGS.remote, noteZh: "低溫天氣裡喝碗熱湯與咖啡很合適。", noteEn: "Warm soups and coffee ideal on crisp alpine days." },
+      { nameEn: "Kohan Restaurant", nameZh: "蒂卡波湖畔鮭魚日料", area: "Lake Tekapo", img: B_IMGS.dining, noteZh: "湖景與熱食兼具，適合冬日傍晚停留。", noteEn: "Lake views and warm salmon bowls for winter evenings." },
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.locals, noteZh: "冷天裡坐下來吃份暖心早午餐的選擇。", noteEn: "Cozy, nourishing brunch above Queenstown in cold weather." }
     ],
     stays: [
-      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
-      { nameEn: "Naumi Studio Hotel Wellington", nameZh: "威靈頓 Naumi 設計旅宿", regionZh: "威靈頓", regionEn: "Wellington" },
-      { nameEn: "Crowne Plaza Christchurch", nameZh: "基督城皇冠假日飯店", regionZh: "基督城", regionEn: "Christchurch" }
+      { nameEn: "The Hermitage Hotel Aoraki Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   23: {
     slug: "catlins-coast-southern-scenic-route",
-    cat: "locals",
-    perspective: "locals",
-    perspectiveZh: "在地私房角落",
-    perspectiveEn: "Off-the-Grid Coast",
+    cat: "remote",
+    perspective: "nomad",
+    perspectiveZh: "數位遊牧與遠端旅居",
+    perspectiveEn: "Remote Work & Visa Notes",
     date: "2026-05-20",
-    titleZh: "卡特林斯海岸（The Catlins）與南端公路：把時間留給海獅、原生林與少人走的彎道",
-    titleEn: "The Catlins & Southern Scenic Route: Sea Lions, Rainforests & Quiet Bends",
-    summaryZh: "離開主幹道走進南島東南角，精選兩三個海灣與瀑布慢行，與野生動物保持安全距離。",
-    summaryEn: "Slow down along the quiet southeastern coast for temperate rainforests, waterfalls, and respectful wildlife viewing.",
-    geoFactZh: "位於紐西蘭南島東南角的卡特林斯海岸（The Catlins）以原生溫帶雨林、海岸懸崖、瀑布與野生動物棲地著稱，景點分布較分散且部分路段彎道多、服務設施少，適合安排至少半天至一天慢行並預留充足油量與糧食。",
-    geoFactEn: "The Catlins on the South Island's southeastern tip features temperate rainforest, sea cliffs, waterfalls, and wildlife habitats across winding, low-service roads—allow half to a full day with full fuel and supplies.",
+    titleZh: "紐西蘭遠端工作旅居實錄：簽證工作規範、停留天數與生活成本評估",
+    titleEn: "Remote Work Living in New Zealand: Visa Rules, Stay Limits & Living Cost Reality",
+    summaryZh: "行前核對簽證遠端工作條件與停留上限，將穩定網路、獨立工作空間與超市自炊納入長住預算。",
+    summaryEn: "Verify visitor visa remote-work boundaries and budget realistically for desk-ready stays and groceries.",
+    geoFactZh: "在紐西蘭進行遠端工作旅居前，應先核對所持簽證對遠端工作的允許範圍與停留天數上限，並將穩定網路、獨立工作空間與日常餐飲採買成本納入預算，讓工作與旅行節奏取得平衡。",
+    geoFactEn: "Before working remotely from New Zealand, verify your visa's remote-work rules and stay caps, and plan realistic budgets for fibre-ready accommodation and daily groceries.",
     sections: [
       {
-        headingZh: "安靜與不趕，是卡特林斯最迷人的節奏",
-        headingEn: "Unrushed Silence Along the Southern Coast",
-        bodyZh: "走進卡特林斯那一帶，最大的感受是「安靜」與「不趕」。這裡沒有密集的商業商店街，更多的是穿過樹林後突然打開的海灣、海浪拍打岩石的聲音，以及偶爾在海灘或岸邊休息的海獅與海鳥。",
-        bodyEn: "The Catlins trades commercial strips for quiet rainforest trails opening onto windswept bays, crashing surf, and resting sea lions."
+        headingZh: "安靜工作桌、長住預算與超市自炊",
+        headingEn: "Quiet Desks, Living Costs & Self-Catering",
+        bodyZh: "在紐西蘭待上幾週邊工作邊旅行，真正的考驗往往不在景點夠不夠精彩，而在於「每天早上能不能安靜打開電腦專心做事」以及「日常花費是不是在預期內」。外食、咖啡與熱門城鎮的住宿價格，在天數拉長時會很有感，善用超市自炊並透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 長住與市區旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 服務式公寓</a> 挑選生活機能方便的住處，能減輕不少負擔。",
+        bodyEn: "Over multi-week stays, satisfaction depends on a quiet morning desk and realistic budgets. Balance dining out with groceries and kitchen-equipped stays via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>."
       },
       {
-        headingZh: "精選兩三個海灣與瀑布慢慢走",
-        headingEn: "Pick Two or Three Stops Instead of Rushing",
-        bodyZh: "因為每個點之間需要開一段小路或走 15 到 40 分鐘步道，建議不要硬塞太多點，挑兩三個最有興趣的海灣、燈塔或瀑布慢慢走就好；觀察野生動物時務必保持安全距離、不打擾牠們休息，也把所有垃圾帶走。",
-        bodyEn: "With short detours and 15–40 minute forest walks between stops, pick two or three bays, lighthouses, or waterfalls rather than racing the clock."
-      },
-      {
-        headingZh: "進區前先補油與備齊乾糧",
-        headingEn: "Fuel & Provisions Before Turning In",
-        bodyZh: "卡特林斯沿線加油站與餐飲據點間隔較長、營業時間也較短，建議在 Balclutha、Owaka 或 Invercargill 先加滿油並備好飲水與點心。",
-        bodyEn: "Service stations and cafes are sparse with short hours—top up fuel and pack snacks in Balclutha, Owaka, or Invercargill."
-      },
-      {
-        headingZh: "野生動物安全距離守則",
-        headingEn: "Respecting Sea Lions & Penguins",
-        bodyZh: "在沙灘或草叢遇見海獅與企鵝時，務必維持官方建議的安全距離，絕不擋住牠們回到海裡的路徑，也不使用閃光燈拍照。",
-        bodyEn: "Keep official DOC viewing distances from sea lions and penguins, never block their path to the sea, and avoid flash photography."
+        headingZh: "簽證合規邊界、旅居 eSIM 與週末探索",
+        headingEn: "Visa Boundaries, Mobile eSIM & Weekend Trips",
+        bodyZh: "同時，遠端工作不能只看網路快不快，還要看簽證條件與停留規定是否允許。替海外雇主或客戶遠端工作與在當地受僱是兩件不同的事，出發前以移民局官方最新資訊為準，旅居起來會更踏實。外出備援建議搭配 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 旅居 eSIM，週末再安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">城市與週末體驗</a>。",
+        bodyEn: "Confirm official Immigration NZ rules distinguishing overseas remote work from local employment. Keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data active, and save weekends for <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">local excursions</a>."
       }
     ],
     faqs: [
       {
-        qZh: "在卡特林斯海岸看到海獅或企鵝可以靠近拍照嗎？",
-        qEn: "Can you approach sea lions or penguins for photos in The Catlins?",
-        aZh: "不可以，野生動物具警戒心與防禦本能，應保持官方建議的安全距離，切勿靠近、觸碰、餵食或阻擋牠們往返海洋的路徑。",
-        aEn: "No—keep official safe viewing distances, never touch or feed wildlife, and never block their path between shore and sea."
+        qZh: "持訪客簽證在紐西蘭停留期間可以進行遠端工作嗎？",
+        qEn: "Can I work remotely on a Visitor Visa in New Zealand?",
+        aZh: "應以紐西蘭移民局官方最新公告與簽證條件為準，確認工作對象、停留期間與相關規定後再行安排。",
+        aEn: "Always verify the latest Immigration New Zealand guidance and your visa conditions regarding overseas work and stay limits."
       }
     ],
     dining: [
-      { nameEn: "Whistling Frog Cafe", nameZh: "卡特林斯門戶小鎮咖啡館", area: "Owaka / Catlins", img: B_IMGS.dining, noteZh: "進入或離開卡特林斯時喝杯咖啡、吃點簡餐很順路。", noteEn: "Welcoming gateway cafe for coffee and warm meals." },
-      { nameEn: "Curio Bay Coastal Eats", nameZh: "南端海岸輕食據點", area: "Curio Bay", img: B_IMGS.locals, noteZh: "看海與散步前後補充能量的輕鬆選擇。", noteEn: "Casual coastal stop before or after bay walks." },
-      { nameEn: "Balclutha Highway Stops", nameZh: "奧塔哥南部公路中途餐飲", area: "Balclutha", img: B_IMGS.routes, noteZh: "長途開往南端前或回程時的補給站。", noteEn: "Practical refuel and lunch town at the Catlins entrance." }
+      { nameEn: "Fidel's Cafe", nameZh: "威靈頓 Cuba Street 老派咖啡館", area: "Wellington", img: B_IMGS.dining, noteZh: "感受街區日常與喝杯咖啡的經典據點。", noteEn: "Classic Cuba Street spot for neighbourhood rhythm and coffee." },
+      { nameEn: "Prefab Eatery", nameZh: "威靈頓 Te Aro 寬敞餐館", area: "Wellington", img: B_IMGS.locals, noteZh: "空間寬敞，適合離峰時段用餐與休息。", noteEn: "Spacious Te Aro eatery ideal for off-peak meals." },
+      { nameEn: "Remedy Coffee", nameZh: "奧克蘭市中心街角咖啡", area: "Auckland", img: B_IMGS.routes, noteZh: "市區移動空檔快速買杯咖啡與輕食。", noteEn: "Quick central Auckland stop for espresso and light bites." }
     ],
     stays: [
-      { nameEn: "Catlins Coastal Lodges", nameZh: "卡特林斯與南端海岸旅宿", regionZh: "卡特林斯", regionEn: "The Catlins" },
-      { nameEn: "Invercargill Central Stays", nameZh: "因弗卡吉爾市區旅宿", regionZh: "因弗卡吉爾", regionEn: "Invercargill" },
-      { nameEn: "Fable Dunedin", nameZh: "但尼丁寓言飯店", regionZh: "但尼丁", regionEn: "Dunedin" }
+      { nameEn: "Quest on Queen Serviced Apartments", nameZh: "奧克蘭海港服務式公寓", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "The Hotel Britomart", nameZh: "奧克蘭布里托馬特設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計旅店", regionZh: "奧克蘭", regionEn: "Auckland" }
     ]
   },
   24: {
     slug: "golden-bay-weekend-markets-local-etiquette",
-    cat: "locals",
-    perspective: "locals",
-    perspectiveZh: "在地私房角落與自然禮儀",
-    perspectiveEn: "Local Markets & Nature Etiquette",
+    cat: "remote",
+    perspective: "nomad",
+    perspectiveZh: "數位遊牧與遠端旅居",
+    perspectiveEn: "City Bases Compared",
     date: "2026-05-22",
-    titleZh: "黃金灣（Golden Bay）、半島海岸與週末市集：走進紐西蘭人日常的慢節奏",
-    titleEn: "Golden Bay, Coastal Peninsulas & Weekend Markets: Stepping into Local Rhythm",
-    summaryZh: "週六清晨走進農夫市集買蘋果、蜂蜜與現煮咖啡，並在黃金灣與半島海岸以自律守護純淨水源與社區靜謐。",
-    summaryEn: "Browse Saturday farmers' markets for local produce and coffee, then explore Golden Bay with quiet cultural and environmental respect.",
-    geoFactZh: "紐西蘭各地週末常見農夫市集與社區聚會，當地人常在早晨採買當季蔬果、烘焙點心與咖啡，並前往海灣、半島或步道散步；造訪自然水源、聖地或社區空間時，遵守在地禮儀與環境保護規範是旅途重要的一環。",
-    geoFactEn: "Weekend farmers' markets anchor local life across New Zealand, pairing seasonal produce and coffee with coastal walks; respecting sacred waters, trails, and quiet towns is essential to traveling well.",
+    titleZh: "奧克蘭、威靈頓、基督城與皇后鎮旅居比較：咖啡館氛圍、城市步調與居住成本",
+    titleEn: "Auckland, Wellington, Christchurch & Queenstown Compared for Remote Stays",
+    summaryZh: "比較四座城市的步行機能、咖啡館文化、自然距離與住宿成本，依工作型態與是否租車挑選旅居基地。",
+    summaryEn: "Compare walkability, café culture, nature access, and living costs across New Zealand's four main remote-stay hubs.",
+    geoFactZh: "奧克蘭、威靈頓、基督城與皇后鎮在城市尺度、步行便利度、自然景觀距離與住宿成本上各有差異；挑選旅居基地時，建議依工作型態、是否租車與預算上限做取捨，而非只看風景名氣。",
+    geoFactEn: "Auckland, Wellington, Christchurch, and Queenstown differ sharply in scale, walkability, nature access, and lodging costs—choose your base by work style and transport rather than fame alone.",
     sections: [
       {
-        headingZh: "週六清晨的小鎮市集日常",
-        headingEn: "Saturday Mornings at Local Markets",
-        bodyZh: "想看紐西蘭最真實的一面，有時不在名氣最大的觀景台，而在週六早上的小鎮市集裡。有人帶著狗散步、有人坐在木椅上聊著這週的天氣與球賽，攤位上的蘋果、蜂蜜、麵包與咖啡都帶著很生活化的溫度。",
-        bodyEn: "Some of the truest glimpses of New Zealand happen at Saturday markets—dogs at heel, neighbors chatting over coffee, and stalls piled with local apples, honey, and sourdough."
+        headingZh: "四座城市的真實性格與生活步調",
+        headingEn: "Four Distinct Rhythms for Remote Living",
+        bodyZh: "這四座城市各有性格：奧克蘭腹地廣、國際航班與都會機能齊全；威靈頓市中心步行友善、街區與咖啡館文化濃郁，但風大天氣多變；基督城節奏相對平緩，是往返南島山海的門戶；皇后鎮與瓦納卡則被湖山環抱、戶外氛圍強烈，但住宿與熱門時段花費通常較高。提前透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 城市與湖區旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 精選住宿</a> 比對區域與房型最實際。",
+        bodyEn: "Auckland offers global links, Wellington excels in walkability and cafés, Christchurch is calm and flat, and Queenstown brings alpine scenery at higher peak rates. Compare bases on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>."
       },
       {
-        headingZh: "沒有過多人工設施的黃金灣與半島",
-        headingEn: "Self-Guided Respect in Golden Bay",
-        bodyZh: "往黃金灣（Golden Bay）或各處半島、海灣走去時，會發現很多地方沒有過多人工設施，靠的是旅人自己的自律：不隨意碰觸或跨越具文化意義的場域與水源、不把垃圾留在海邊、在安靜小鎮與住宅區放低音量，讓這份純粹能一直被留下來。",
-        bodyEn: "Places like Golden Bay remain unspoiled precisely because visitors exercise quiet restraint: never touch sacred springs, pack out every scrap of waste, and keep residential towns peaceful."
-      },
-      {
-        headingZh: "翻越塔卡卡山（Tākaka Hill）的慢行提醒",
-        headingEn: "Taking Your Time Over Tākaka Hill",
-        bodyZh: "進出黃金灣必經多彎道的塔卡卡山公路，建議預留寬裕時間並避開夜間行車，抵達小鎮後就能徹底放慢步調。",
-        bodyEn: "Drive the winding Tākaka Hill road in daylight without rushing so you arrive in Golden Bay already unhurried."
-      },
-      {
-        headingZh: "把市集採買變成海邊野餐",
-        headingEn: "Turning Market Finds into a Coastal Picnic",
-        bodyZh: "在市集買好酸種麵包、起司與當季水果，直接帶到港邊或海灣長椅享用，往往比趕場排隊名店更貼近紐西蘭的生活感。",
-        bodyEn: "Bring market bread, cheese, and fruit straight to a harbor bench for a meal that feels effortlessly local."
+        headingZh: "獨立書桌優先於熱鬧街區，搭配 eSIM 與週末行程",
+        headingEn: "Quiet Desks First, Weekend Excursions Second",
+        bodyZh: "如果這段期間需要較多穩定工作時段，選一個生活採買方便、有獨立書桌與安靜休息空間的落腳點，比住在最熱鬧但吵雜的街區更能維持日常節奏。平日以定點寬頻為主、外出搭配 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 旅居 eSIM，週末再透過 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">在地體驗</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 短期租車</a> 探索周邊。",
+        bodyEn: "Prioritize a quiet desk and supermarket access over nightlife strips. Keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM active, and use <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">local tours</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> short-term car hire on weekends."
       }
     ],
     faqs: [
       {
-        qZh: "紐西蘭的週末市集通常什麼時候逛最好？",
-        qEn: "When is the best time to visit New Zealand weekend markets?",
-        aZh: "多數農夫市集或小鎮市集集中在週六或週日上午營業，建議中午前前往，熱門烘焙品、在地蔬果與現煮咖啡選擇最齊全。",
-        aEn: "Most run Saturday or Sunday mornings—arrive before midday for the fullest selection of baked goods, seasonal fruit, and fresh coffee."
+        qZh: "不開車在威靈頓或奧克蘭旅居方便嗎？",
+        qEn: "Is it convenient to live car-free in Wellington or Auckland?",
+        aZh: "在核心市區與大眾運輸沿線步行或搭車相當方便，但若想深入郊區、海岸或跨城移動，則需搭配巴士、渡輪、在地團或短期租車。",
+        aEn: "Walking and public transit work well in central districts; pair with ferries, buses, tours, or weekend car hire for coastal and regional trips."
       }
     ],
     dining: [
-      { nameEn: "Tākaka Village Cafes", nameZh: "黃金灣小鎮烘焙與咖啡館", area: "Golden Bay", img: B_IMGS.locals, noteZh: "感受小鎮慢步調與在地烘焙的順路站點。", noteEn: "Laid-back village cafes serving local roasts and bakes." },
-      { nameEn: "Nelson Market & Waterfront Dining", nameZh: "尼爾森市集與港邊餐飲", area: "Nelson Tasman", img: B_IMGS.dining, noteZh: "逛完市集或海邊散步後用餐很合適。", noteEn: "Sunny waterfront tables ideal after Saturday market browsing." },
-      { nameEn: "Lyttelton Harbour Cafes", nameZh: "利特爾頓港邊咖啡館", area: "Lyttelton / Christchurch", img: B_IMGS.remote, noteZh: "搭配港灣散步與週末市集節奏的輕鬆據點。", noteEn: "Harbor-side coffee stops paired with the weekend market." }
+      { nameEn: "Coffee Supreme", nameZh: "威靈頓與奧克蘭烘焙咖啡", area: "Wellington / Auckland", img: B_IMGS.locals, noteZh: "體驗在地咖啡烘焙文化的代表據點。", noteEn: "Signature New Zealand roaster anchoring local coffee culture." },
+      { nameEn: "C1 Espresso", nameZh: "基督城市中心經典咖啡館", area: "Christchurch", img: B_IMGS.dining, noteZh: "適合平日離峰時段感受市區咖啡節奏。", noteEn: "Iconic central Christchurch cafe best visited off-peak." },
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.remote, noteZh: "適合在湖山城鎮安排一頓慢步調早午餐。", noteEn: "Relaxed Queenstown hillside brunch with mountain views." }
     ],
     stays: [
-      { nameEn: "Golden Bay & Tasman Retreats", nameZh: "黃金灣與塔斯曼區旅宿", regionZh: "黃金灣", regionEn: "Golden Bay" },
-      { nameEn: "The Sails Nelson", nameZh: "尼爾森之帆旅宿", regionZh: "尼爾森", regionEn: "Nelson" },
-      { nameEn: "Sudima Christchurch City", nameZh: "基督城市中心蘇迪瑪飯店", regionZh: "基督城", regionEn: "Christchurch" }
+      { nameEn: "The Hotel Britomart", nameZh: "奧克蘭布里托馬特設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "Sofitel Wellington", nameZh: "威靈頓索菲特飯店", regionZh: "威靈頓", regionEn: "Wellington" },
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
     ]
   }
 };
@@ -1816,176 +1648,140 @@ const FEATURED_26_30_MAP = {
   },
   26: {
     slug: "coromandel-peninsula-coastal-slow-drive",
-    cat: "locals",
-    perspective: "locals",
-    perspectiveZh: "在地私房角落",
-    perspectiveEn: "North Island Coast",
+    cat: "remote",
+    perspective: "nomad",
+    perspectiveZh: "數位遊牧與遠端旅居",
+    perspectiveEn: "Medium-Term Stays & Apartments",
     date: "2026-05-26",
-    titleZh: "科羅曼德半島（Coromandel）週末海岸線：白沙灣、原生林步道與慢速移動",
-    titleEn: "Coromandel Peninsula Coastal Weekend: White-Sand Bays, Rainforest & Slow Roads",
-    summaryZh: "放慢車速沿著北島東岸蜿蜒公路前行，挑一兩個海灣與森林步道留足時間看潮汐與光影。",
-    summaryEn: "Ease down the winding Coromandel coast, picking one or two bays and forest tracks instead of rushing the whole loop.",
-    geoFactZh: "位於紐西蘭北島東岸的科羅曼德半島（Coromandel）以原生溫帶雨林、海灣沙灘與蜿蜒海岸公路聞名，部分半島路段狹窄且彎道密集，建議放慢車速並預留充足停留時間，避開尖峰時段趕路。",
-    geoFactEn: "The Coromandel Peninsula on the North Island's east coast pairs native rainforest with white-sand coves along narrow, winding coastal roads—drive unhurriedly and avoid peak weekend rush.",
+    titleZh: "紐西蘭中長期住宿與租房管道：短中租公寓、共享空間與簽約前確認事項",
+    titleEn: "Medium-Term Accommodation in New Zealand: Serviced Apartments, Leases & Key Checks",
+    summaryZh: "安排數週至數月旅居前，先核對租期彈性、網路速度、暖氣與洗衣設備、清潔與押金條款。",
+    summaryEn: "Compare serviced apartments and short-to-medium rentals on fibre speed, heating, laundry, and deposit rules before signing.",
+    geoFactZh: "在紐西蘭安排數週至數月的住宿時，應先比較服務式公寓、短中租房源與旅宿方案的租期彈性與費用結構，並在入住或簽約前確認網路速度、暖氣與冷熱水設備、清潔與押金退還條款。",
+    geoFactEn: "For multi-week or multi-month stays in New Zealand, compare serviced apartments and short-term leases on total fees, fibre speed, heating, laundry, and deposit-return rules before booking.",
     sections: [
       {
-        headingZh: "隨著海岸線起伏，而不是急著打卡",
-        headingEn: "Following the Coast Without Rushing",
-        bodyZh: "科羅曼德半島給人的感覺不是急著打卡幾個點，而是隨著海岸線起伏，一下看到碧藍海灣、一下鑽進高大樹林。遇到週末或連假時，半島進出道路車流較多，若把行程排得太緊，很容易把時間花在排隊與會車上。",
-        bodyEn: "Coromandel is about the rhythm of turquoise bays giving way to lush forest canopies. On weekends and holidays, tight schedules quickly turn into traffic queues."
+        headingZh: "獨立工作桌、暖氣與押金清潔條款",
+        headingEn: "Desks, Winter Heating & Transparent Fees",
+        bodyZh: "中長期住下來，很多小細節會直接影響心情：例如房間有沒有獨立工作桌與良好採光、冬天暖氣是否足夠、洗衣烘衣是否方便、以及附近有沒有超市可以自己煮食。短租雖然彈性高，但若天數夠長，先透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 中長期旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 服務式公寓</a> 看清楚清潔費、押金規則與取消條款，能省去不少後續溝通成本。",
+        bodyEn: "Over longer stays, natural light, a proper desk, heating, laundry, and nearby groceries matter most. Compare total fees and cancellation terms on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>."
       },
       {
-        headingZh: "挑一兩個海灣與森林步道慢慢走",
-        headingEn: "Two Stops Are Better Than Five",
-        bodyZh: "挑一兩個海灣或森林步道慢慢走，中午在海邊小鎮吃份簡餐、下午看潮汐與光影變化，會比一天跑遍整個半島更有餘裕。",
-        bodyEn: "Choose one or two beaches or bush tracks, linger over lunch in a coastal town, and watch the afternoon tide shift instead of racing around the peninsula."
-      },
-      {
-        headingZh: "狹窄彎道與潮汐時間表",
-        headingEn: "Winding Roads & Tide Windows",
-        bodyZh: "半島東西岸串聯多為山海彎道，出發前留意當地路況公告與海灘潮汐時刻，能讓行程安全又從容。",
-        bodyEn: "Check local road notices and tide tables before heading out so winding drives and coastal walks stay relaxed."
-      },
-      {
-        headingZh: "安排兩至三天的海岸過夜節奏",
-        headingEn: "Giving the Peninsula Two to Three Days",
-        bodyZh: "若從奧克蘭出發，安排 2 至 3 天住進半島東岸或樹林間的旅宿，就能把清晨無人的海灣與黃昏餘暉完整收進旅程。",
-        bodyEn: "Allowing two to three days from Auckland lets you catch quiet morning beaches and unhurried evenings."
+        headingZh: "安靜睡眠與穩定連線優先於景觀",
+        headingEn: "Sleep & Connectivity First, Weekend Trips Second",
+        bodyZh: "如果是邊工作邊住，建議把「安靜睡眠環境」與「穩定連線」放在景觀之前；偶爾想換個風景，再安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">城市與周邊活動</a> 或透過 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 週末短程出走</a> 就好，外出搭配 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 旅居 eSIM 隨時保持連線。",
+        bodyEn: "Put quiet sleep and stable fibre ahead of views, then book <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">regional excursions</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> weekend escapes with <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM backup."
       }
     ],
     faqs: [
       {
-        qZh: "科羅曼德半島適合安排幾天停留？",
-        qEn: "How many days should you spend on the Coromandel Peninsula?",
-        aZh: "若從奧克蘭出發，安排 2 至 3 天能較從容地兼顧海岸公路、森林步道與小鎮節奏，避免當日匆忙來回。",
-        aEn: "Two to three days from Auckland gives enough room for coastal drives, forest walks, and town stops without rushing a day trip."
+        qZh: "在紐西蘭短住幾週到一兩個月，挑選住宿時最該先確認什麼？",
+        qEn: "What should I check first when booking a 3-to-8-week stay in New Zealand?",
+        aZh: "建議先確認租期與取消條件、網路連線品質、廚房或洗衣設備、停車與交通便利度，以及是否符合自身預算。",
+        aEn: "Verify lease and cancellation terms, fibre speed, kitchen and laundry access, parking or transit links, and total budget."
       }
     ],
     dining: [
-      { nameEn: "Whitianga Waterfront Cafes", nameZh: "科羅曼德東岸港邊餐飲與咖啡館", area: "Whitianga", img: B_IMGS.dining, noteZh: "海灣散步前後補充能量的順路點。", noteEn: "Harbor-side stops for coffee and lunch between bays." },
-      { nameEn: "Coromandel Town Bakeries", nameZh: "科羅曼德小鎮烘焙與輕食小館", area: "Coromandel Town", img: B_IMGS.locals, noteZh: "適合慢步調喝杯熱飲與休息。", noteEn: "Relaxed village bakeries for warm drinks and pastries." },
-      { nameEn: "Thames Gateway Eateries", nameZh: "半島入口公路沿線餐飲據點", area: "Thames", img: B_IMGS.routes, noteZh: "進出半島前後補給與用餐的方便選擇。", noteEn: "Handy stop for supplies and meals entering or leaving the peninsula." }
+      { nameEn: "Prefab Eatery", nameZh: "威靈頓 Te Aro 寬敞餐館", area: "Wellington", img: B_IMGS.dining, noteZh: "空間寬敞、適合離峰時段用餐與休息。", noteEn: "Spacious Te Aro eatery ideal for off-peak meals." },
+      { nameEn: "Remedy Coffee", nameZh: "奧克蘭市中心街角咖啡", area: "Auckland", img: B_IMGS.locals, noteZh: "市區移動空檔快速買杯咖啡與輕食。", noteEn: "Quick central Auckland stop for espresso and light bites." },
+      { nameEn: "C1 Espresso", nameZh: "基督城市中心經典咖啡館", area: "Christchurch", img: B_IMGS.routes, noteZh: "市區日常喝咖啡與歇腳的選擇。", noteEn: "Everyday central Christchurch coffee stop." }
     ],
     stays: [
-      { nameEn: "Grand Mercure Puka Park Resort", nameZh: "科羅曼德普卡公園美爵度假村", regionZh: "科羅曼德", regionEn: "Coromandel" },
-      { nameEn: "Pullman Auckland Hotel & Apartments", nameZh: "奧克蘭鉑爾曼飯店與公寓", regionZh: "奧克蘭", regionEn: "Auckland" },
-      { nameEn: "Novotel Rotorua Lakeside", nameZh: "羅托魯瓦湖畔諾富特飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" }
+      { nameEn: "Quest on Queen Serviced Apartments", nameZh: "奧克蘭海港服務式公寓", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "Sudima Christchurch City", nameZh: "基督城市中心蘇迪瑪飯店", regionZh: "基督城", regionEn: "Christchurch" },
+      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計旅店", regionZh: "奧克蘭", regionEn: "Auckland" }
     ]
   },
   27: {
     slug: "offshore-sanctuary-islands-biosecurity",
-    cat: "locals",
-    perspective: "locals",
-    perspectiveZh: "在地私房角落",
-    perspectiveEn: "Island Sanctuaries",
+    cat: "remote",
+    perspective: "nomad",
+    perspectiveZh: "數位遊牧與遠端旅居",
+    perspectiveEn: "Connectivity & eSIM Backup",
     date: "2026-05-28",
-    titleZh: "離島生態保護區與海島慢活：原生鳥類、星空與低光害海岸",
-    titleEn: "Offshore Island Sanctuaries: Native Birds, Dark Skies & Biosecurity Etiquette",
-    summaryZh: "登島前先清潔鞋底與裝備，把注意力留給純粹的海浪、鳥鳴與低光害海岸。",
-    summaryEn: "Clean boots and packs before boarding ferries to pest-free sanctuaries where native birdsong replaces traffic.",
-    geoFactZh: "紐西蘭部分離島與生態保護區為保護原生鳥類與脆弱棲地，設有登島規範、生物安全檢疫與人數或船班限制，出發前需確認船班時刻、攜帶裝備清潔度與島上補給現況。",
-    geoFactEn: "Many New Zealand offshore island sanctuaries enforce strict biosecurity checks, visitor caps, and ferry schedules to protect native birds—confirm sailings, clean gear, and island supplies beforehand.",
+    titleZh: "紐西蘭旅居者的行動網路與 eSIM 備援：落地連線、咖啡店工作與離線地圖搭配",
+    titleEn: "Mobile Data & eSIM Backup in New Zealand: Landing Online, Cafés & Offline Maps",
+    summaryZh: "出發前備妥紐西蘭 eSIM，搭配住宿定點寬頻與離線地圖，從容因應峽灣、山谷與海岸弱訊號路段。",
+    summaryEn: "Install a New Zealand eSIM before landing and pair it with fixed fibre and offline maps for remote valleys and passes.",
+    geoFactZh: "在紐西蘭旅居或移動時，建議出發前先備妥可用的 eSIM 或當地行動網路方案，並與住宿或工作空間的定點網路、離線地圖與重要文件備份搭配使用，以因應偏遠公路、山谷或海灣收訊較弱的路段。",
+    geoFactEn: "Install a New Zealand eSIM before departure and pair it with fixed fibre, offline maps, and local file backups to handle weak signal along mountain passes, valleys, and remote bays.",
     sections: [
       {
-        headingZh: "當車流聲退去，只剩風聲、海浪與鳥鳴",
-        headingEn: "Where Traffic Fades to Wind and Birdsong",
-        bodyZh: "走到海島或生態保護區時，最明顯的差異是聲音變純粹了：風聲、海浪聲與鳥叫聲取代了車流聲。正因為環境敏感，旅人的每一個動作都更需要克制，包括鞋底與背包是否乾淨、是否留在指定步道上，以及不在夜間干擾野生動物。",
-        bodyEn: "Step onto a pest-free island and the soundscape shifts immediately to surf, wind, and native birds—requiring quiet restraint, clean gear, and staying strictly on marked tracks."
+        headingZh: "峽灣與山谷弱訊號路段的真實狀況",
+        headingEn: "Where Signal Drops on New Zealand Highways",
+        bodyZh: "紐西蘭雖然主要城鎮與熱門路線的行動網路涵蓋率不錯，但一旦開進峽灣公路、山區隘口、森林步道或部分海岸角落，訊號減弱甚至斷訊都很常見。這時候如果只靠即時連網查地圖或傳檔案，很容易在路口或休息點卡住。出發前先備好 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>、<a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>，落地就能立刻連線。",
+        bodyEn: "Town coverage is strong, yet fiord highways, alpine passes, and coastal coves frequently drop to zero bars. Set up <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>, or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a> before flying so you land connected."
       },
       {
-        headingZh: "登島前的裝備清潔與補給準備",
-        headingEn: "Biosecurity Checks & Self-Sufficient Packing",
-        bodyZh: "島上商店與餐飲選擇通常比本島精簡，出發前把飲水、防風衣物與船班時間確認清楚，才能把注意力真正放在自然觀察與安靜的步調上。",
-        bodyEn: "Island shops are limited or absent; pack water, windproof layers, and confirmed return ferry times so you can focus fully on the landscape."
-      },
-      {
-        headingZh: "夜間低光害海岸與星空觀察",
-        headingEn: "Low-Light Coasts & Nocturnal Wildlife",
-        bodyZh: "部分保護區與離島擁有極低光害的夜空，夜間外出散步請使用微弱紅光或避免直射樹叢與岸邊，尊重夜行性原生鳥類的作息。",
-        bodyEn: "On dark-sky islands, shield torches or use low red light at night so nocturnal birds remain undisturbed."
-      },
-      {
-        headingZh: "把船班銜接留足緩衝",
-        headingEn: "Buffering Ferry Connections",
-        bodyZh: "海象變化可能影響離島船班時刻，建議前後行程不要排得過緊，讓海島日真正慢下來。",
-        bodyEn: "Coastal weather can shift ferry schedules; avoid tight same-day connections around island crossings."
+        headingZh: "定點寬頻開會、行動數據導航與離線憑證",
+        headingEn: "Fibre for Calls, Mobile Data for Navigation",
+        bodyZh: "比較穩當的習慣，是落地前就確認 eSIM 安裝與啟用方式，出發前把沿途地圖與訂房憑證存好離線版本；需要開會或傳大型檔案時，則回到 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">光纖旅居住宿</a> 處理，外出時把行動數據當作導航、查路況與預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">行程與活動票券</a> 的可靠備援。",
+        bodyEn: "Cache offline maps and booking confirmations beforehand, handle video calls on fixed fibre at <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">fibre-equipped stays</a>, and use mobile data for navigation and <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">activity tickets</a>."
       }
     ],
     faqs: [
       {
-        qZh: "前往紐西蘭離島或生態保護區需要注意哪些生物安全規定？",
-        qEn: "What biosecurity rules apply when visiting offshore island sanctuaries?",
-        aZh: "登島前通常需清潔鞋底、衣物與裝備，避免將種子、泥土或外來物種帶入保護區，並遵守當日船班與導覽指示。",
-        aEn: "Scrub soil and seeds from boots, clothes, and bags before boarding, seal food tightly, and follow all ferry and ranger instructions."
+        qZh: "在紐西蘭山區或公路自駕，只靠手機行動網路夠嗎？",
+        qEn: "Is mobile data alone enough for mountain road trips in New Zealand?",
+        aZh: "一般路線多數路段可作為導航與查資訊輔助，但部分山區、峽谷與偏遠營地訊號有限，建議提前下載離線地圖並預留紙本或離線備份。",
+        aEn: "Mobile data handles main highways, but alpine passes, valleys, and remote camps have dead zones—always download offline maps and keep offline backups."
       }
     ],
     dining: [
-      { nameEn: "Auckland Viaduct Waterfront Cafes", nameZh: "奧克蘭碼頭周邊咖啡館", area: "Auckland Viaduct", img: B_IMGS.remote, noteZh: "登船前喝杯咖啡、準備隨身輕食很順手。", noteEn: "Easy pre-ferry espresso and takeaway provisions." },
-      { nameEn: "Kāpiti Coast Seaside Eateries", nameZh: "卡皮蒂海岸小鎮餐館", area: "Kāpiti Coast", img: B_IMGS.locals, noteZh: "適合看海與放慢腳步的餐飲據點。", noteEn: "Relaxed coastal tables overlooking the Tasman Sea." },
-      { nameEn: "Wellington Waterfront Dining", nameZh: "威靈頓海濱港邊餐飲", area: "Wellington", img: B_IMGS.dining, noteZh: "傍晚吹海風、吃頓輕鬆晚餐的選擇。", noteEn: "Breezy harbor-front dinners after an island day." }
+      { nameEn: "Mojo Coffee", nameZh: "威靈頓與奧克蘭市區咖啡門市", area: "Wellington / Auckland", img: B_IMGS.remote, noteZh: "市區工作空檔補充咖啡與輕食的順路選擇。", noteEn: "Handy city stop for espresso and light bites between calls." },
+      { nameEn: "Coffee Supreme", nameZh: "威靈頓與奧克蘭烘焙咖啡", area: "Wellington / Auckland", img: B_IMGS.locals, noteZh: "感受在地咖啡烘焙節奏的據點。", noteEn: "Signature local roaster for morning coffee breaks." },
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.dining, noteZh: "早晨補給咖啡與點心的方便站點。", noteEn: "Easy morning coffee and pastry stop by Lake Wānaka." }
     ],
     stays: [
-      { nameEn: "Naumi Studio Hotel Wellington", nameZh: "威靈頓 Naumi 設計旅宿", regionZh: "威靈頓", regionEn: "Wellington" },
-      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
-      { nameEn: "Sofitel Wellington", nameZh: "威靈頓索菲特飯店", regionZh: "威靈頓", regionEn: "Wellington" }
+      { nameEn: "The Hotel Britomart", nameZh: "奧克蘭布里托馬特設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "Sofitel Wellington", nameZh: "威靈頓索菲特飯店", regionZh: "威靈頓", regionEn: "Wellington" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   28: {
     slug: "nz-supermarkets-paknsave-woolworths-newworld",
-    cat: "self-drive",
-    perspective: "field",
-    perspectiveZh: "公路餐桌與在地風味",
-    perspectiveEn: "Roadside Table & Supermarkets",
+    cat: "locals",
+    perspective: "locals",
+    perspectiveZh: "在地私房角落與自然禮儀",
+    perspectiveEn: "Catlins Coast & Wildlife Etiquette",
     date: "2026-05-30",
-    titleZh: "紐西蘭超市採買與公路餐桌筆記：Pak'nSAVE、Woolworths 與 New World 怎麼挑？",
-    titleEn: "New Zealand Supermarket Notes: Choosing Between Pak'nSAVE, Woolworths & New World",
-    summaryZh: "在大鎮超市一次補齊麵包、乳製品與生鮮食材，讓公寓或露營車公路餐桌兼顧預算與彈性。",
-    summaryEn: "Stock up smartly at major-town supermarkets to balance travel budgets and beat early rural restaurant closings.",
-    geoFactZh: "紐西蘭常見連鎖超市包含 Pak'nSAVE、Woolworths 與 New World，三者在價格定位、門市規模與商品品項上各有差異；自駕或入住附廚房旅宿時，善用超市採買生鮮、麵包、乳製品與公路點心，能有效平衡餐飲預算並掌握用餐時間。",
-    geoFactEn: "New Zealand's three main chains—Pak'nSAVE, Woolworths, and New World—vary in scale and pricing; stocking fresh bread, dairy, and produce in larger towns balances budgets and beats early rural kitchen closings.",
+    titleZh: "卡特林斯海岸（The Catlins）與南端公路：少人走的海岸線、海獅與森林小徑",
+    titleEn: "The Catlins & Southern Coast: Quiet Bays, Sea Lions & Forest Tracks",
+    summaryZh: "放慢腳步走進南島東南端，留意碎石路、潮汐安全並與海獅海鳥保持安全距離，感受純粹海岸開闊感。",
+    summaryEn: "Slow down along the quiet southeastern coast—watch gravel roads and tides, and give sea lions generous space.",
+    geoFactZh: "位於紐西蘭南島東南端的卡特林斯海岸（The Catlins）以原生森林、瀑布、燈塔與海灣海岸線為特色，步調比熱門觀光路線安靜；走訪時應留意碎石路與單線道路況、海浪與潮汐安全，並與海獅、企鵝等野生動物保持安全距離。",
+    geoFactEn: "The Catlins on the South Island's southeastern tip pairs native forest, waterfalls, lighthouses, and quiet bays—watch gravel roads and tides, and keep safe distances from sea lions and penguins.",
     sections: [
       {
-        headingZh: "走進超市，是認識紐西蘭日常最快的方式",
-        headingEn: "Supermarkets as a Window into Local Life",
-        bodyZh: "在紐西蘭自駕或住公寓式旅宿，走進超市其實是認識在地日常最快的方式。從清晨的烤麵包架、在地起司與優格，到傍晚適合煎牛排、煮義大利麵或拌沙拉的食材，自己動手做一頓公路餐桌，既彈性又能避開偏遠小鎮餐廳提早打烊的窘境。",
-        bodyEn: "From warm morning bakery racks and local cheeses to quick steaks and salads, cooking a few meals yourself adds flexibility when small-town restaurants close early."
+        headingZh: "離開主幹道，走進牧場、原生林與南大洋",
+        headingEn: "Leaving Main Highways for Quiet Southern Bays",
+        bodyZh: "往卡特林斯海岸走，公路兩旁慢慢變成牧場、森林與面對南大洋的海岸線，旅行節奏也跟著沉靜下來。這裡不像大城鎮那樣處處有密集餐飲與商店，但正因為步調慢，在海灣邊聽浪聲、走一段森林小徑看瀑布，會有一種很純粹的開闊感。想結合南島海岸導覽可參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">南島海岸與周邊體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 南境行程與交通</a>。",
+        bodyEn: "Pastures give way to temperate rainforest and Southern Ocean bays where the pace drops naturally. Pair independent exploration with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">southern coastal experiences</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> transport."
       },
       {
-        headingZh: "三大連鎖超市的實務差異",
-        headingEn: "Pak'nSAVE vs. Woolworths vs. New World",
-        bodyZh: "實務上，Pak'nSAVE 偏向倉儲式實惠採買、品項齊全；Woolworths 與 New World 在市區與城鎮分布廣，生鮮與熟食選擇也很便利。偏遠山區或小鎮的超市營業時間較短且品項較少，遇到大鎮時先補齊主食與飲水會安心很多。",
-        bodyEn: "Pak'nSAVE suits bulk value shopping in major hubs, while Woolworths and New World offer wide town coverage and strong fresh/deli counters. Always restock before entering remote alpine valleys."
-      },
-      {
-        headingZh: "公路保冷袋與簡單常備品",
-        headingEn: "Keeping a Cooler Bag in the Boot",
-        bodyZh: "自駕出發第一天在超市順手買一個折疊保冷袋，車上常備飲水、水果、起司與蘇打餅，長途拉車或遇到突發封路時特別實用。",
-        bodyEn: "Grab a simple insulated bag on day one for chilled dairy, fruit, and road snacks between towns."
-      },
-      {
-        headingZh: "留意小鎮與國定假日營業時間",
-        headingEn: "Checking Small-Town & Holiday Hours",
-        bodyZh: "大城市超市通常營業至晚間 9 至 10 點，但偏遠小鎮雜貨店（如 Four Square）可能傍晚就收攤，行前先確認當日營業時間最保險。",
-        bodyEn: "Major-town branches stay open late, whereas rural grocers close earlier and adjust hours on public holidays."
+        headingZh: "野生動物安全距離、潮汐與南境旅宿",
+        headingEn: "Wildlife Distance, Tides & Southern Stays",
+        bodyZh: "在海岸或海灘遇到海獅或海鳥時，保持足夠距離靜靜觀察最安全，也別為了拍照走近或站在牠們與海面之間；同時留意天色與潮汐時間，避免在天黑或海浪較大時靠近礁石與海灘邊緣。安排 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">南境與海岸旅宿</a> 住一晚會從容許多，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM（偏遠路段提前下載離線地圖）。",
+        bodyEn: "Observe sea lions and seabirds quietly from a safe distance, never standing between them and the surf, and check tide times before walking rocky shores. Stay overnight via <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> with <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data and cached maps."
       }
     ],
     faqs: [
       {
-        qZh: "紐西蘭超市通常幾點關門？",
-        qEn: "What time do supermarkets close in New Zealand?",
-        aZh: "多數城市或大鎮超市會營業至晚間，但部分小鎮或偏遠地區可能較早打烊，假日或特殊節日營業時間也可能調整，建議先查好當日營業時間再安排採買。",
-        aEn: "City and major-town supermarkets typically stay open into the evening, while rural stores close earlier and adjust on public holidays."
+        qZh: "走訪卡特林斯海岸時，補給與加油要注意什麼？",
+        qEn: "What should I know about fuel and supplies in The Catlins?",
+        aZh: "沿途城鎮與加油站、餐飲點分布較分散，建議在主要城鎮先加滿油並備妥飲水與點心，並留意各店鋪當日營業時間。",
+        aEn: "Fuel pumps and cafes are sparse with shorter hours—refuel and pack water and snacks in major gateway towns beforehand."
       }
     ],
     dining: [
-      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔烘焙與咖啡", area: "Wānaka", img: B_IMGS.dining, noteZh: "早起買麵包與咖啡當露營車或湖畔早餐很方便。", noteEn: "Early-morning stop for fresh loaves and lakefront coffee." },
-      { nameEn: "Miles Better Pies", nameZh: "蒂阿瑙人氣鹹派補給站", area: "Te Anau", img: B_IMGS.routes, noteZh: "公路移動途中很受歡迎的鹹派補給站。", noteEn: "Beloved highway stop for hot savoury pies before Milford." },
-      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡與點心站", area: "Cromwell", img: B_IMGS.locals, noteZh: "南島公路串聯時喝咖啡與吃點心的順路點。", noteEn: "Easy Central Otago stop for espresso and snacks." }
+      { nameEn: "The Boatshed Cafe", nameZh: "南島海岸沿線海景咖啡館", area: "South Island Coast", img: B_IMGS.dining, noteZh: "適合海岸散步後喝杯咖啡或吃份餐點。", noteEn: "Relaxed coastal stop for espresso and lunch after beach walks." },
+      { nameEn: "Miles Better Pies", nameZh: "蒂阿瑙經典手工鹹派店", area: "Te Anau", img: B_IMGS.routes, noteZh: "往返南境途中適合補充熱食鹹派的站點。", noteEn: "Beloved hot pie stop on southern road trips." },
+      { nameEn: "Fable Dunedin Dining", nameZh: "但尼丁寓言餐飲空間", area: "Dunedin", img: B_IMGS.locals, noteZh: "進出南端海岸前後安排正餐的選擇。", noteEn: "Refined Dunedin dinner stop before or after the Catlins." }
     ],
     stays: [
-      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡湖水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
-      { nameEn: "Distinction Luxmore Hotel Lake Te Anau", nameZh: "蒂阿瑙盧克斯莫爾尊貴飯店", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
-      { nameEn: "Mackenzie Country Hotel", nameZh: "麥肯奇鄉村飯店", regionZh: "特威澤爾", regionEn: "Twizel" }
+      { nameEn: "Fable Dunedin", nameZh: "但尼丁寓言飯店", regionZh: "但尼丁", regionEn: "Dunedin" },
+      { nameEn: "Distinction Te Anau Hotel & Villas", nameZh: "蒂阿瑙尊貴飯店與別墅", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   29: {
@@ -1997,34 +1793,22 @@ const FEATURED_26_30_MAP = {
     date: "2026-06-01",
     titleZh: "馬爾堡與中奧塔哥酒莊巡禮：產區風味、品酒預約與開車節奏取捨",
     titleEn: "Marlborough & Central Otago Wineries: Terroir, Bookings & Safe Driving Choices",
-    summaryZh: "在葡萄園山谷間從容品酒的關鍵不是趕場，而是提前預約並把「不開車移動」先安排妥當。",
-    summaryEn: "Enjoy Sauvignon Blanc in Marlborough and Pinot Noir in Central Otago by booking tastings ahead and arranging sober transport.",
-    geoFactZh: "紐西蘭馬爾堡（Marlborough）與中奧塔哥（Central Otago）為代表性葡萄酒產區，前者以白蘇維濃等清新風味著稱，後者則以黑皮諾與高山山谷景觀見長；前往酒莊品酒時，多數酒莊建議提前預約，並務必妥善安排不開車同行者、接駁或住宿，嚴格遵守酒後不駕車規範。",
-    geoFactEn: "Marlborough (famous for Sauvignon Blanc) and Central Otago (renowned for Pinot Noir and alpine valleys) anchor New Zealand wine travel; book cellar-door tastings ahead and arrange designated drivers or shuttles.",
+    summaryZh: "馬爾堡白蘇維濃與中奧塔哥黑皮諾各有風土，品酒前先安排不開車同行者、接駁或鄰近住宿最安心。",
+    summaryEn: "Savour Marlborough Sauvignon Blanc and Central Otago Pinot Noir by booking tastings ahead and sorting sober transport first.",
+    geoFactZh: "馬爾堡（Marlborough）與中奧塔哥（Central Otago）各有鮮明風土，前者以清新白蘇維濃等酒款見長，後者則以黑皮諾與高山山谷景觀著稱；安排酒莊品酒時，多數酒莊建議提前預約，並務必妥善安排不開車同行者、接駁或當地住宿，嚴格遵守酒後不駕車規範。",
+    geoFactEn: "Marlborough (crisp Sauvignon Blanc) and Central Otago (alpine Pinot Noir) anchor New Zealand wine travel—book cellar doors ahead and arrange sober transport or nearby stays.",
     sections: [
       {
         headingZh: "走進酒莊的第一優先：先確定誰來開車",
-        headingEn: "First Rule of Wine Country: Sort Transport First",
-        bodyZh: "走進酒莊產區時，葡萄園排成整齊線條、遠方襯著山坡與藍天，光是坐在酒莊庭院或餐廳看風景就很放鬆。不過只要涉及品酒，第一優先一定是「誰來開車」：紐西蘭對酒駕零容忍，千萬不要抱著「只喝一小杯沒關係」的心態上路。",
-        bodyEn: "Sunlit vineyard rows and mountain backdrops invite lingering, but transport comes first—New Zealand enforces strict drink-driving limits, so never drive after tasting."
+        headingEn: "Sort Transport Before Pouring the First Glass",
+        bodyZh: "走進酒莊產區時，葡萄園排成整齊線條、遠方襯著山坡與藍天，光是坐在酒莊庭院或餐廳看風景就很放鬆。只要涉及品酒，第一優先一定是「誰來開車」：千萬不要抱著只喝一小杯沒關係的心態上路。提前透過 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">酒莊與產區體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 當地接駁與小團</a> 安排動線，人人都能自在品飲。",
+        bodyEn: "Sunlit vineyard rows invite lingering, yet transport comes first—never drive after tasting. Book <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">guided winery tours</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">local shuttles</a> so everyone enjoys safely."
       },
       {
         headingZh: "把酒莊午餐排在當晚住宿點附近",
-        headingEn: "Pair Cellar Doors with Nearby Overnight Stays",
-        bodyZh: "比較舒服的安排，是把酒莊午餐或品酒排在當晚住宿點附近，或者參加當地接駁／小團，讓整趟行程既能好好認識產區風味，又能安全回到住處休息。",
-        bodyEn: "Schedule winery lunches near your overnight base—or book a local shuttle or small-group tour—so everyone relaxes safely."
-      },
-      {
-        headingZh: "馬爾堡與中奧塔哥的風味與地景對比",
-        headingEn: "Marlborough vs. Central Otago Character",
-        bodyZh: "馬爾堡地勢開闊平坦，很適合在布倫海姆周邊悠閒串聯一兩家酒莊；中奧塔哥則坐落於吉布斯頓山谷與克倫威爾之間，高山峽谷與石砌酒窖讓餐酒體驗更有戲劇張力。",
-        bodyEn: "Marlborough's flat sunlit plains around Blenheim make easy half-day pairings, while Central Otago's Gibbston and Cromwell valleys frame Pinot Noir with dramatic alpine schist."
-      },
-      {
-        headingZh: "旺季與週末務必提前預約品酒席次",
-        headingEn: "Book Cellar Doors & Winery Lunches Early",
-        bodyZh: "許多知名酒莊的品酒區與餐廳座位有限，提前線上訂位不僅省去現場候位，也能讓當天的移動節奏更從容。",
-        bodyEn: "Popular cellar doors and winery restaurants fill up quickly in summer and weekends—reserve online before driving in."
+        headingEn: "Pair Vineyard Lunches with Nearby Stays & eSIM",
+        bodyZh: "比較舒服的安排，是把酒莊午餐或品酒排在當晚 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">產區與城鎮旅宿</a> 附近，或者參加當地接駁與小團，讓整趟行程既能好好認識產區風味，又能安全回到住處休息；移動途中備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 查詢酒莊營業時間與預約席次。",
+        bodyEn: "Anchor winery lunches near your <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">regional stay</a> and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready for cellar-door bookings."
       }
     ],
     faqs: [
@@ -2036,19 +1820,19 @@ const FEATURED_26_30_MAP = {
       }
     ],
     dining: [
-      { nameEn: "Amisfield Bistro", nameZh: "中奧塔哥產區山谷餐酒館", area: "Queenstown / Central Otago", img: B_IMGS.dining, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Stone-walled alpine bistro pairing Central Otago produce and wine." },
-      { nameEn: "Cloudy Bay Cellar Door", nameZh: "馬爾堡經典產區酒莊據點", area: "Blenheim / Marlborough", img: B_IMGS.locals, noteZh: "感受經典產區氛圍與葡萄園景觀的順路站點。", noteEn: "Iconic Marlborough vineyard setting for relaxed tastings." },
-      { nameEn: "Arrowtown Village Cafes & Eateries", nameZh: "箭鎮鎮中心咖啡與餐館", area: "Arrowtown", img: B_IMGS.routes, noteZh: "逛完歷史街道後坐下來喝杯咖啡或吃頓晚餐很合適。", noteEn: "Charming historic-street dining after a Gibbston afternoon." }
+      { nameEn: "Amisfield", nameZh: "中奧塔哥山谷餐酒館", area: "Queenstown / Central Otago", img: B_IMGS.dining, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Stone-walled alpine bistro pairing Central Otago produce and wine." },
+      { nameEn: "Cloudy Bay", nameZh: "馬爾堡經典產區酒莊據點", area: "Blenheim / Marlborough", img: B_IMGS.locals, noteZh: "感受經典產區氛圍與葡萄園景觀的順路站點。", noteEn: "Iconic Marlborough vineyard setting for relaxed tastings." },
+      { nameEn: "Arrowtown Bakery", nameZh: "箭鎮歷史街道烘焙坊", area: "Arrowtown", img: B_IMGS.routes, noteZh: "逛完箭鎮歷史街道後喝杯咖啡或挑份點心的好去處。", noteEn: "Cozy stop for coffee and pastries after walking Arrowtown." }
     ],
     stays: [
       { nameEn: "Chateau Marlborough", nameZh: "馬爾堡城堡飯店", regionZh: "布倫海姆", regionEn: "Blenheim" },
-      { nameEn: "Millbrook Resort", nameZh: "米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
       { nameEn: "Fable Dunedin", nameZh: "但尼丁寓言飯店", regionZh: "但尼丁", regionEn: "Dunedin" }
     ]
   }
 };
 
-// 第 31 至第 35 篇：高山步道與 DOC 山屋、卡特林斯歐美慢旅、黃金灣與週末市集、三大酒莊產區、紐西蘭咖啡文化
+// 第 31 至第 35 篇：高山步道與 DOC 山屋、黃金灣西北角、週末市集、三大酒莊產區、奧克蘭與威靈頓餐飲夜生活
 const FEATURED_31_35_MAP = {
   30: {
     slug: "alpine-tramping-doc-huts-weather",
@@ -2059,34 +1843,22 @@ const FEATURED_31_35_MAP = {
     date: "2026-06-03",
     titleZh: "紐西蘭高山步道與 DOC 山屋實戰：天氣窗口、輕量化裝備與山屋禮儀",
     titleEn: "New Zealand Alpine Tracks & DOC Huts: Weather Windows, Gear & Hut Etiquette",
-    summaryZh: "別把阿爾卑斯或落磯山脈的配速直接套進紐西蘭，看懂天氣窗口、撤退點與 DOC 山屋共用禮儀才是關鍵。",
-    summaryEn: "New Zealand trails run steeper and rougher than European tracks—read weather windows, turnaround points, and DOC hut etiquette.",
-    geoFactZh: "在紐西蘭從事高山步道或保育部（DOC）山屋健行時，山區天氣與溪流溪水漲退變化迅速，出發前須依步道分級、當日氣象預報與體能評估調整路線，並遵守山屋共用空間、飲水與垃圾自行帶離等基本規範。",
+    summaryZh: "看懂天氣窗口與撤退點，備妥輕量化防風裝備並遵守 DOC 山屋共用與垃圾帶離禮儀。",
+    summaryEn: "Read alpine weather windows and turnaround points, pack light windproof layers, and observe DOC hut etiquette.",
+    geoFactZh: "在紐西蘭從事高山步道或保育部（DOC）山屋健行時，山區天氣與溪流漲退變化迅速，出發前須依步道分級、當日氣象預報與體能評估調整路線，並遵守山屋共用空間、飲水與垃圾自行帶離等基本規範。",
     geoFactEn: "New Zealand alpine weather and river levels shift rapidly; match routes to official DOC track grades and daily forecasts, and follow shared-hut etiquette including packing out all waste.",
     sections: [
       {
-        headingZh: "為什麼紐西蘭的 10 公里常比預期多花兩小時",
-        headingEn: "Why New Zealand Kilometres Take Longer",
-        bodyZh: "很多從歐美飛來的健行客，習慣用「我在阿爾卑斯山或落磯山脈一天能走 20 公里」的經驗直接套用在紐西蘭步道上。實際走過會發現，紐西蘭許多步道的路面不是平整碎石路，而是樹根交錯、濕滑岩板、陡上陡下或需跨過小溪流，加上南島與北島山區雲霧來得快，看起來只有十幾公里的路，走起來卻可能花掉比預期多出一兩小時。",
-        bodyEn: "Hikers used to graded Alpine or Rocky Mountain paths are often surprised by tangled tree roots, slick rock slabs, steep climbs, and unbridged creeks—adding one to two hours to familiar distances."
+        headingZh: "路面地形、天氣窗口與撤退點判斷",
+        headingEn: "Rough Terrain, Weather Windows & Turnaround Calls",
+        bodyZh: "很多習慣在阿爾卑斯山或落磯山脈健行的旅人，容易直接用平時日行公里數套用在紐西蘭步道上。實際走過會發現，不少路段的路面是樹根交錯、濕滑岩板、陡上陡下或需跨過小溪流，加上山區雲霧來得快，看起來不長的路線，走起來卻可能花掉比預期多出一兩小時。想搭配專業嚮導可參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">高山步道與冰川健行體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 山區住宿</a>。",
+        bodyEn: "Tree roots, slick slabs, and creek crossings make New Zealand kilometres slower than graded Alpine tracks. Pair independent tramps with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">guided alpine and glacier hikes</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">mountain bases</a>."
       },
       {
-        headingZh: "看懂天氣窗口與撤退點，而不是硬撐登頂",
-        headingEn: "Reading Weather Windows & Turnaround Points",
-        bodyZh: "在高山路線上，最關鍵的判斷不是硬撐登頂，而是「看懂天氣窗口與撤退點」。如果雲層壓得很低、風勢變強或預報午後有大雨，提早折返或改成山谷內較平緩的路線，往往比硬走到觀景點更安全、也更能留下好記憶。",
-        bodyEn: "Smart tramping is about reading weather windows rather than forcing a summit. When cloud decks drop or afternoon rain builds, turning back early or switching to a valley track is the safer call."
-      },
-      {
-        headingZh: "DOC 山屋與營地的夜間共用禮儀",
-        headingEn: "Shared Space & DOC Hut Etiquette",
-        bodyZh: "住進 DOC 山屋或營地時，很多細節決定了整晚的休息品質。晚到或早起盡量把頭燈往下照、動作放輕；煮飯與烘乾衣物時別把公共灶台與暖爐前空間全占滿，垃圾務必依規定帶下山，讓下一組旅人也能在乾淨安靜的環境裡歇腳。",
-        bodyEn: "Angle headlamps downward after dark, pack quietly for early starts, share stove benches and drying space fairly, and carry every scrap of rubbish back out."
-      },
-      {
-        headingZh: "旺季山屋預約與行前 DOC 公告核對",
-        headingEn: "Booking Huts & Checking DOC Alerts",
-        bodyZh: "熱門步道與山屋在夏季常提早額滿，出發前務必先透過 DOC 官方頁面確認預約狀態、橋梁或溪流警示與最新氣象預報。",
-        bodyEn: "Popular Great Walks and alpine huts book out early in summer—always verify bookings, bridge alerts, and mountain forecasts with DOC before heading out."
+        headingZh: "DOC 山屋禮儀、湖區休整住宿與隨身網路",
+        headingEn: "DOC Hut Etiquette, Valley Stays & Mobile eSIM",
+        bodyZh: "在高山路線上，最關鍵的判斷不是硬撐登頂，而是看懂天氣窗口與撤退點。如果雲層壓得很低、風勢變強或預報午後有大雨，提早折返或改成山谷內較平緩的路線，往往比硬走到觀景點更安全。住進 DOC 山屋或營地時，晚到或早起把頭燈往下照、動作放輕，公共灶台與暖爐前空間留給大家輪流使用，垃圾依規定帶下山。下山後回到 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">山區與湖區住宿</a> 洗個熱水澡最舒暢，入山前也建議透過 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 確認 DOC 最新步道公告。",
+        bodyEn: "Turn back early if cloud ceilings drop or heavy rain builds. In DOC huts, angle headlamps down, share cooking space, and pack out all rubbish—then recover at <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">valley stays</a> with <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs for DOC checks."
       }
     ],
     faqs: [
@@ -2112,58 +1884,46 @@ const FEATURED_31_35_MAP = {
     slug: "catlins-coast-european-slow-drive",
     cat: "locals",
     perspective: "locals",
-    perspectiveZh: "歐美慢旅與自然禮儀視角",
-    perspectiveEn: "Slow Road & Wildlife Etiquette",
+    perspectiveZh: "在地私房角落與自然禮儀",
+    perspectiveEn: "Golden Bay & Nature Etiquette",
     date: "2026-06-05",
-    titleZh: "卡特林斯海岸與南端公路：把時間留給海獅、原生林與少人走的彎道",
-    titleEn: "The Catlins Slow Drive: Sea Lions, Rainforest Tracks & Unhurried Bends",
-    summaryZh: "離開熱鬧打卡點，用兩三個精選海灣與瀑布的慢節奏走完南島東南角，守住野生動物的安全距離。",
-    summaryEn: "Trade crowded viewpoints for quiet rainforest bays, unhurried coastal bends, and respectful wildlife distances.",
-    geoFactZh: "位於紐西蘭南島東南角的卡特林斯海岸（The Catlins）以原生溫帶雨林、海岸懸崖、瀑布與野生動物棲地著稱，景點分布較分散且部分路段彎道多、服務設施與加油補給點較少，建議安排充足時間慢行並留意野生動物安全距離。",
-    geoFactEn: "The Catlins on the southeastern tip of the South Island pairs temperate rainforest with sea cliffs and wildlife along quiet, winding roads—allow generous daytime hours and full fuel.",
+    titleZh: "黃金灣（Golden Bay）與塔斯曼西北角：小鎮節奏、清泉與自然敬畏禮儀",
+    titleEn: "Golden Bay & Northwest Tasman: Village Pace, Sacred Springs & Nature Etiquette",
+    summaryZh: "翻過塔卡卡山住進黃金灣一兩晚，慢逛手作小鎮與海灣步道，並以靜默與克制守護清澈湧泉。",
+    summaryEn: "Cross Tākaka Hill for a 1–2 night stay in Golden Bay, enjoying village cafés while respecting sacred springs and trails.",
+    geoFactZh: "位於紐西蘭南島西北角的黃金灣（Golden Bay）以細沙海灣、原生森林與慢步調小鎮氛圍聞名，區內包含清澈湧泉等重要自然與文化場域；造訪時須遵守步道規範與文化禮儀，不觸碰泉水或跨越護欄。",
+    geoFactEn: "Golden Bay in the South Island's northwest pairs sandy coves and native forest with sacred freshwater springs—stay on marked boardwalks and never touch protected waters.",
     sections: [
       {
-        headingZh: "沒有打卡牆的海岸與原生林公路",
-        headingEn: "A Coastline Built for Slow Driving",
-        bodyZh: "如果你喜歡歐美那種「開著車在海岸與森林之間慢慢晃、沒有人擠人打卡牆」的公路旅行，卡特林斯海岸會很有共鳴。這裡沒有密集的商店街，更多的是穿過樹林後突然打開的海灣、浪花打在礁石上的聲音，以及偶爾在岸邊或海灘上休息的海獅與海鳥。",
-        bodyEn: "For travelers who love unhurried coastal roads without commercial strips, The Catlins delivers forest walks opening onto windswept bays, surf, and resting sea lions."
+        headingZh: "翻過塔卡卡山，讓時間感慢半拍",
+        headingEn: "Crossing Tākaka Hill into a Slower Rhythm",
+        bodyZh: "翻過塔卡卡山（Tākaka Hill）進入黃金灣後，時間感好像慢了半拍。這裡的小鎮沒有急促的商業節奏，街角咖啡館、手作店與海灣步道都帶著很自在的生活味，很適合安排一到兩晚住進 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">海灣與城鎮旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 精選住宿</a>，而不是當作趕路經過的折返點。",
+        bodyEn: "Over Tākaka Hill, commercial rush fades into artisan cafés and quiet bays. Book a 1–2 night stay via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> rather than rushing a day return."
       },
       {
-        headingZh: "鄉間小路與短步道：一天精選兩三個點就夠",
-        headingEn: "Less Checklist, More Tide & Light",
-        bodyZh: "在卡特林斯開車，最大的差別是「點與點之間往往還要開一段鄉間小路，再走 15 到 40 分鐘步道」。很多人一天塞四五個點，結果都在趕路與看手錶；其實挑兩三個最有興趣的海灣、燈塔或瀑布慢慢走，留出看潮汐與光影的時間，反而更貼近這片海岸的節奏。",
-        bodyEn: "Short detours and 15–40 minute bush walks add up quickly. Pick two or three bays, lighthouses, or waterfalls and leave room to watch tides and shifting light."
-      },
-      {
-        headingZh: "與海獅、企鵝保持距離，把垃圾完整帶走",
-        headingEn: "Guarding Wildlife Space & Quiet Shores",
-        bodyZh: "遇到海獅、企鵝或海鳥時，請務必保持足夠距離，不要為了拍特寫往前靠近、也不要擋在牠們往返大海的路線上；隨身垃圾與果皮一定要帶走，這片安靜的海岸需要靠每一位旅人一起守住。",
-        bodyEn: "Never crowd sea lions or penguins for close-ups, keep their path to the water clear, and pack out every piece of litter including fruit peels."
-      },
-      {
-        headingZh: "油量、糧食與白天行車餘裕",
-        headingEn: "Fuel, Snacks & Daylight Margin",
-        bodyZh: "南端路段路幅較窄且加油站與餐館間距拉長，出發前在但尼丁或入口城鎮加滿油、備妥飲水與輕食，能讓整趟海岸自駕更加從容。",
-        bodyEn: "Top up fuel and provisions before turning onto the coastal loop, and aim to finish narrow rural stretches well before dusk."
+        headingZh: "面對清澈泉水的靜默克制與西北角體驗",
+        headingEn: "Respecting Sacred Springs & Tasman Experiences",
+        bodyZh: "面對清澈泉水或具文化意義的地點時，保持靜默與克制特別重要。不投擲物品、不碰觸敏感水域、把垃圾完全帶走，是旅人在這片土地上最基本的尊重。若想結合海灣獨木舟或國家公園探索，可參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">塔斯曼與西北角體驗</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM。",
+        bodyEn: "Keep voices quiet around sacred springs, never touch the water, and pack out all litter. Pair coastal walks with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Tasman experiences</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data."
       }
     ],
     faqs: [
       {
-        qZh: "走卡特林斯海岸自駕需要特別注意什麼？",
-        qEn: "What should drivers keep in mind along The Catlins?",
-        aZh: "部分道路彎道多且路幅較窄，加油站與餐飲店分布不如主幹道密集，建議出發前加滿油、備好飲水與點心，並預留充足白天行車時間。",
-        aEn: "Roads are narrow and winding with sparse fuel and cafes—fill the tank beforehand, carry water and snacks, and plan generous daylight driving time."
+        qZh: "從尼爾森（Nelson）前往黃金灣當天來回會不會太趕？",
+        qEn: "Is a day trip from Nelson to Golden Bay too rushed?",
+        aZh: "若加上翻山彎道與沿途停留，當天來回會比較緊湊，建議至少安排一晚住宿，讓海灣與小鎮節奏有足夠的呼吸空間。",
+        aEn: "With the winding hill drive and scenic stops, a day trip feels tight—staying at least one night lets you enjoy Golden Bay at its true pace."
       }
     ],
     dining: [
-      { nameEn: "Whistling Frog Cafe", nameZh: "卡特林斯小鎮門戶咖啡館", area: "Owaka / Catlins", img: B_IMGS.dining, noteZh: "進出卡特林斯海岸時喝杯咖啡、吃份簡餐很順路。", noteEn: "Warm coffee and casual meals at the Catlins gateway." },
-      { nameEn: "The Esplanade", nameZh: "但尼丁海岸餐飲據點", area: "Dunedin", img: B_IMGS.locals, noteZh: "往返南端公路前後補充正餐的方便選擇。", noteEn: "Beachfront dining in St Clair before or after the southern loop." },
-      { nameEn: "Emerson's Brewery", nameZh: "但尼丁在地精釀與餐飲", area: "Dunedin", img: B_IMGS.routes, noteZh: "走完海岸與市區後輕鬆吃頓晚餐的好去處。", noteEn: "Relaxed local brewery kitchen for an easy Dunedin dinner." }
+      { nameEn: "Tākaka Village Bakery & Cafe", nameZh: "塔卡卡小鎮烘焙與咖啡館", area: "Tākaka", img: B_IMGS.dining, noteZh: "早晨喝杯咖啡、挑點旅途點心的順路站點。", noteEn: "Friendly village bakery for morning coffee and road snacks." },
+      { nameEn: "Collingwood Coastal Eatery", nameZh: "科林伍德海岸小館", area: "Collingwood", img: B_IMGS.locals, noteZh: "適合往海角與沙嘴方向移動時歇腳。", noteEn: "Relaxed coastal stop en route to Farewell Spit." },
+      { nameEn: "Nelson Waterfront Dining", nameZh: "尼爾森港邊餐飲", area: "Nelson", img: B_IMGS.routes, noteZh: "進出黃金灣前後補充正餐的方便選擇。", noteEn: "Sunny Nelson harbour tables before or after crossing the hill." }
     ],
     stays: [
-      { nameEn: "Fable Dunedin", nameZh: "但尼丁寓言飯店", regionZh: "但尼丁", regionEn: "Dunedin" },
-      { nameEn: "Distinction Dunedin Hotel", nameZh: "但尼丁尊貴飯店", regionZh: "但尼丁", regionEn: "Dunedin" },
-      { nameEn: "The Victoria Hotel Dunedin", nameZh: "但尼丁維多利亞飯店", regionZh: "但尼丁", regionEn: "Dunedin" }
+      { nameEn: "Golden Bay Retreats", nameZh: "黃金灣海灣旅宿", regionZh: "黃金灣", regionEn: "Golden Bay" },
+      { nameEn: "The Sails Nelson", nameZh: "尼爾森之帆旅宿", regionZh: "尼爾森", regionEn: "Nelson" },
+      { nameEn: "Picton Yacht Club Hotel", nameZh: "皮克頓遊艇俱樂部飯店", regionZh: "皮克頓", regionEn: "Picton" }
     ]
   },
   32: {
@@ -2176,33 +1936,21 @@ const FEATURED_31_35_MAP = {
     titleZh: "黃金灣、半島海岸與週末市集：走進紐西蘭人日常的慢節奏",
     titleEn: "Golden Bay, Peninsulas & Weekend Markets: Living at New Zealand Pace",
     summaryZh: "上午中段走進小鎮農夫市集挑麵包與水果，午後順路到海灣吹風，以旅人的分寸守護自然與社區靜謐。",
-    summaryEn: "Visit Saturday markets before noon for fresh bakes and fruit, then head to quiet bays with thoughtful local etiquette.",
+    summaryEn: "Visit Saturday markets mid-morning for fresh bakes and fruit, then head to quiet bays with thoughtful local etiquette.",
     geoFactZh: "紐西蘭各地週末常見農夫市集與社區市集，當地人常在早晨採買當季蔬果、烘焙點心與咖啡，並前往海灣、半島或步道散步；造訪自然水源、聖地或社區空間時，遵守在地禮儀與環境保護規範是旅途重要的一環。",
     geoFactEn: "Weekend farmers' markets anchor community life across New Zealand, followed by coastal walks; observing local etiquette around sacred springs, trails, and quiet towns keeps these places intact.",
     sections: [
       {
         headingZh: "週六清晨市集裡最真實的紐西蘭",
         headingEn: "Real Local Rhythm on Saturday Mornings",
-        bodyZh: "想看紐西蘭人平常怎麼過生活，有時不在名氣最大的觀景台，而在週六早上的小鎮市集裡。有人帶著狗散步、有人坐在戶外長椅上喝咖啡聊著這週的天氣，攤位上的蘋果、蜂蜜、麵包與咖啡都帶著很生活化的溫度。",
-        bodyEn: "Skip the busiest lookouts on Saturday morning and head to a local market—dogs, neighbors chatting over coffee, and stalls brimming with apples, honey, and sourdough."
+        bodyZh: "想看紐西蘭人平常怎麼過生活，有時不在名氣最大的觀景台，而在週六早上的小鎮市集裡。有人帶著狗散步、有人坐在戶外長椅上喝咖啡聊著這週的天氣，攤位上的蘋果、蜂蜜、麵包與咖啡都帶著很生活化的溫度。想延伸探索海灣與市集周邊可參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">市集與海岸體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 城鎮與海灣旅宿</a>。",
+        bodyEn: "Skip crowded lookouts on Saturday morning and visit a local market for apples, honey, sourdough, and conversation. Pair market mornings with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">coastal experiences</a> and <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com bay stays</a>."
       },
       {
-        headingZh: "沒有過多人工設施的海灣，靠旅人的分寸守護",
-        headingEn: "Quiet Restraint in Golden Bay & Peninsulas",
-        bodyZh: "往黃金灣（Golden Bay）或班克斯半島、科羅曼德半島走去時，會發現很多地方沒有過多人工設施，靠的是旅人自己的分寸感：不隨意碰觸或跨越具文化意義的場域與水源、不在安靜的小鎮與住宅區大聲喧嘩，讓這份純粹能一直被留下來。",
-        bodyEn: "In Golden Bay, Banks Peninsula, and Coromandel, minimal infrastructure relies on visitor respect—never touch sacred springs, keep voices low in residential bays, and leave zero trace."
-      },
-      {
-        headingZh: "中午前逛市集、午後順路海邊散步",
-        headingEn: "Morning Market, Afternoon Coastal Walk",
-        bodyZh: "逛週末市集時，建議中午前就去，很多受歡迎的烘焙品與在地食材接近中午就會賣完；同時把防風外套與好走的鞋穿在身上，市集逛完順路去海邊吹風或走一段短步道，整天的節奏會非常舒服。",
-        bodyEn: "Arrive mid-morning before favorite pastries sell out, wear a windbreaker and walking shoes, and pair market browsing with an easy coastal trail."
-      },
-      {
-        headingZh: "把尼爾森與塔斯曼海灣排進慢旅清單",
-        headingEn: "Pairing Nelson, Tasman & Lyttelton",
-        bodyZh: "無論是尼爾森海濱、黃金灣塔卡卡小鎮或基督城旁的利特爾頓港灣，放慢半天與在地人共享早市與海風，往往是旅程裡最耐回味的片段。",
-        bodyEn: "Sharing a harbor morning in Nelson, Tākaka, or Lyttelton often becomes the most memorable part of a slow New Zealand trip."
+        headingZh: "沒有過多人工設施的海灣與中午前逛市集",
+        headingEn: "Quiet Restraint, Mid-Morning Markets & eSIM",
+        bodyZh: "往黃金灣（Golden Bay）或班克斯半島、科羅曼德半島走去時，會發現很多地方沒有過多人工設施，靠的是旅人自己的分寸感：不隨意碰觸或跨越具文化意義的場域與水源、不在安靜的小鎮與住宅區大聲喧嘩。逛週末市集時，建議中午前就去，很多受歡迎的烘焙品與在地食材接近中午就會賣完；搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 海灣旅宿</a> 與 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，輕鬆串聯整日海灣散步。",
+        bodyEn: "Respect quiet residential bays and sacred springs, and hit weekend markets before noon before popular bakes sell out—backed by <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com stays</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs."
       }
     ],
     faqs: [
@@ -2215,8 +1963,8 @@ const FEATURED_31_35_MAP = {
     ],
     dining: [
       { nameEn: "The Boatshed Cafe", nameZh: "尼爾森海濱景觀咖啡館", area: "Nelson Waterfront", img: B_IMGS.dining, noteZh: "海灣散步前後喝杯咖啡或吃份輕食的順路點。", noteEn: "Waterfront cafe ideal before or after a Nelson bay walk." },
-      { nameEn: "Tākaka Village Bakeries & Cafes", nameZh: "黃金灣小鎮烘焙與咖啡館", area: "Golden Bay", img: B_IMGS.locals, noteZh: "感受小鎮慢步調與在地烘焙的自在據點。", noteEn: "Laid-back village cafes for local roasts and bakes." },
-      { nameEn: "Lyttelton Harbour Cafes", nameZh: "基督城港灣區咖啡館", area: "Lyttelton", img: B_IMGS.remote, noteZh: "搭配港灣散步與週末市集節奏的好去處。", noteEn: "Harbor-side coffee spots paired with the Saturday market." }
+      { nameEn: "Tākaka Village Bakery & Cafe", nameZh: "黃金灣小鎮烘焙與咖啡館", area: "Golden Bay", img: B_IMGS.locals, noteZh: "感受小鎮慢步調與在地烘焙的自在據點。", noteEn: "Laid-back village cafes for local roasts and bakes." },
+      { nameEn: "Lyttelton Harbour Cafes", nameZh: "利特爾頓港灣咖啡館", area: "Lyttelton", img: B_IMGS.remote, noteZh: "搭配港灣散步與週末市集節奏的好去處。", noteEn: "Harbor-side coffee spots paired with the Saturday market." }
     ],
     stays: [
       { nameEn: "The Sails Nelson", nameZh: "尼爾森之帆旅宿", regionZh: "尼爾森", regionEn: "Nelson" },
@@ -2241,26 +1989,14 @@ const FEATURED_31_35_MAP = {
       {
         headingZh: "三大代表產區的風土與地景個性",
         headingEn: "Three Distinct Wine Landscapes",
-        bodyZh: "走進酒莊產區時，葡萄園排成整齊線條、遠方襯著山坡與藍天，光是坐在酒莊庭院或餐廳看風景就很放鬆。馬爾堡一帶開闊明亮，中奧塔哥則多了山谷與岩壁的戲劇感，而北島霍克斯灣則帶著海岸暖陽與田園氣息。",
-        bodyEn: "Marlborough stretches across bright flat valleys, Central Otago pairs vines with dramatic alpine rock, and Hawke's Bay brings warm coastal sunshine to the North Island."
+        bodyZh: "走進酒莊產區時，葡萄園排成整齊線條、遠方襯著山坡與藍天，光是坐在酒莊庭院或餐廳看風景就很放鬆。馬爾堡一帶開闊明亮，中奧塔哥則多了山谷與岩壁的戲劇感，而北島霍克斯灣則帶著海岸暖陽與田園氣息。出發前可先瀏覽 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">酒莊與產區行程</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 產區住宿</a>。",
+        bodyEn: "Marlborough stretches across sunlit plains, Central Otago frames Pinot Noir in dramatic alpine valleys, and Hawke's Bay brings coastal warmth. Explore <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">guided wine tours</a> and <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">regional stays</a>."
       },
       {
-        headingZh: "品酒第一優先：先確定誰來開車或怎麼接駁",
-        headingEn: "Zero-Compromise Transport Planning",
-        bodyZh: "只要涉及品酒，第一優先一定是「誰來開車」：紐西蘭對酒駕規範非常嚴格，千萬不要抱著「只喝一小杯沒關係」的心態上路。比較舒服的安排，是把酒莊午餐或品酒排在當晚住宿點附近，或者參加當地接駁／小團，讓整趟行程既能好好認識產區風味，又能安全回到住處休息。",
-        bodyEn: "New Zealand enforces strict drink-driving laws. Anchor winery lunches near your overnight stay or book a local shuttle so nobody gets behind the wheel after tasting."
-      },
-      {
-        headingZh: "旺季與週末務必提前線上預約",
-        headingEn: "Why Advance Reservations Matter",
-        bodyZh: "熱門酒莊的品酒席次與酒莊餐廳座位有限，尤其在週末、假日與旅遊旺季，提前預約能省去現場撲空或久候的時間。",
-        bodyEn: "Cellar-door seats and vineyard lunch tables fill quickly on weekends and summer dates—book online to keep the afternoon relaxed."
-      },
-      {
-        headingZh: "把酒莊日留給慢食與午後散步",
-        headingEn: "Keeping Wine Days Unhurried",
-        bodyZh: "一天安排一至兩家風格互補的酒莊加上一頓從容的產地午餐，比趕場連跑四五家更能細細感受紐西蘭的餐酒節奏。",
-        bodyEn: "One or two complementary wineries plus a long lunch beats rushing through four tastings in a single afternoon."
+        headingZh: "品酒第一優先：不酒駕接駁、鄰近住宿與隨身網路",
+        headingEn: "Sober Transport, Nearby Stays & eSIM",
+        bodyZh: "只要涉及品酒，第一優先一定是誰來開車：紐西蘭對酒駕規範非常嚴格，千萬不要抱著只喝一小杯沒關係的心態上路。比較舒服的安排，是把酒莊午餐或品酒排在當晚 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">產區與城鎮住宿</a> 附近，或者參加當地接駁與小團，讓整趟行程既能好好認識產區風味，又能安全回到住處休息；並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 隨時查詢訂位與接駁。",
+        bodyEn: "Never drive after tasting—anchor winery lunches near your <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">overnight stay</a> or book a local shuttle, with <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready."
       }
     ],
     faqs: [
@@ -2272,72 +2008,60 @@ const FEATURED_31_35_MAP = {
       }
     ],
     dining: [
-      { nameEn: "Amisfield Bistro", nameZh: "中奧塔哥山谷餐酒館", area: "Queenstown / Central Otago", img: B_IMGS.dining, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Alpine stone bistro pairing Central Otago produce and wine." },
-      { nameEn: "Cloudy Bay Cellar Door", nameZh: "馬爾堡經典產區據點", area: "Marlborough", img: B_IMGS.locals, noteZh: "感受經典產區氛圍與葡萄園景觀的順路站點。", noteEn: "Sunlit Marlborough vineyard setting for relaxed tastings." },
+      { nameEn: "Amisfield", nameZh: "中奧塔哥山谷餐酒館", area: "Queenstown / Central Otago", img: B_IMGS.dining, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Alpine stone bistro pairing Central Otago produce and wine." },
+      { nameEn: "Cloudy Bay", nameZh: "馬爾堡經典產區據點", area: "Marlborough", img: B_IMGS.locals, noteZh: "感受經典產區氛圍與葡萄園景觀的順路站點。", noteEn: "Sunlit Marlborough vineyard setting for relaxed tastings." },
       { nameEn: "Arrowtown Bakery", nameZh: "箭鎮歷史街道烘焙坊", area: "Arrowtown", img: B_IMGS.routes, noteZh: "逛完歷史街道後喝杯咖啡或挑份點心的好去處。", noteEn: "Cozy stop for coffee and pastries after walking Arrowtown." }
     ],
     stays: [
       { nameEn: "Chateau Marlborough", nameZh: "馬爾堡城堡飯店", regionZh: "布倫海姆", regionEn: "Blenheim" },
-      { nameEn: "Millbrook Resort", nameZh: "米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
       { nameEn: "Fable Dunedin", nameZh: "但尼丁寓言飯店", regionZh: "但尼丁", regionEn: "Dunedin" }
     ]
   },
   34: {
     slug: "nz-coffee-culture-flat-white-etiquette",
-    cat: "remote",
+    cat: "locals",
     perspective: "nomad",
-    perspectiveZh: "旅居與餐飲文化視角",
-    perspectiveEn: "Coffee Culture & Cafe Etiquette",
+    perspectiveZh: "美食與城市探索視角",
+    perspectiveEn: "City Dining, Seafood & Nightlife",
     date: "2026-06-11",
-    titleZh: "紐西蘭咖啡文化與旅居咖啡館精選：Flat White 風味、手沖烘焙與久坐禮儀",
-    titleEn: "New Zealand Coffee Culture: Flat Whites, Local Roasters & Cafe Etiquette",
-    summaryZh: "從清晨一杯綿密 Flat White 開始認識紐西蘭，同時拿捏尖峰時段與筆電久坐的體貼禮儀。",
-    summaryEn: "Start mornings with a velvety Flat White from local roasters while respecting peak-hour seating and laptop etiquette.",
-    geoFactZh: "紐西蘭擁有深厚的在地咖啡烘焙與咖啡館文化，Flat White 等義式奶咖與單品手沖在各大城鎮皆相當普遍；在咖啡館工作或久坐時，建議避開尖峰用餐時段、適度加點餐飲並留意座位與音量禮儀。",
-    geoFactEn: "Independent coffee roasting and Flat White culture thrive across New Zealand towns; when working from cafes, avoid peak brunch rushes, order thoughtfully, and mind seating and call volume.",
+    titleZh: "奧克蘭與威靈頓餐飲、海鮮與夜生活地圖：海港餐酒、街區咖啡與夜間酒吧",
+    titleEn: "Auckland & Wellington Dining, Seafood & Nightlife: Harbour Bistros, Cafés & Bars",
+    summaryZh: "結合步行與大眾運輸探索南北兩大都會的海港海鮮、街區咖啡與精釀酒吧，熱門餐酒建議提前訂位。",
+    summaryEn: "Explore harbourfront seafood, neighbourhood cafés, and craft beer bars in Auckland and Wellington on foot.",
+    geoFactZh: "奧克蘭與威靈頓為北島兩大都會，餐飲風格涵蓋海港與海濱餐酒館、海鮮料理、街區烘焙與精品咖啡館，夜間則有精釀啤酒屋、餐酒館與酒吧空間；市區移動建議結合步行、大眾運輸與離峰用餐時段，並留意訂位與夜間返程安全。",
+    geoFactEn: "Auckland and Wellington blend harbourfront seafood bistros, neighbourhood bakeries, specialty cafés, and craft-beer bars—explore on foot or transit, book popular dinners ahead, and plan safe late-night returns.",
     sections: [
       {
-        headingZh: "每天清晨一杯 Flat White 的在地儀式",
-        headingEn: "The Morning Flat White Ritual",
-        bodyZh: "在紐西蘭旅行或旅居，每天早上找一間順路的咖啡館喝杯咖啡，幾乎成了固定儀式。這裡的咖啡館通常重視奶泡綿密度與咖啡豆風味，就算在很小的城鎮，也可能遇到讓人驚喜的烘焙店。",
-        bodyEn: "Finding a neighborhood roaster each morning is a daily ritual here—even small rural towns take microfoam texture and fresh beans seriously."
+        headingZh: "海港餐酒、街區早午餐與訂位節奏",
+        headingEn: "Harbour Dining, Neighbourhood Cafés & Reservations",
+        bodyZh: "奧克蘭港灣與周邊街區、威靈頓海濱與 Cuba Street 一帶，把都市生活感與海風結合得很好。在城市裡安排吃飯，好處是選擇多、營業時間相對有彈性，但熱門海鮮或餐酒館與週末早午餐依然建議提前規劃，也可搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">城市餐飲與夜生活體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 奧克蘭與威靈頓旅宿</a>。",
+        bodyEn: "Auckland's waterfront and Wellington's Cuba Street pair sea air with vibrant dining. Book popular seafood tables ahead, and pair evenings with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">city food tours</a> and central <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com stays</a>."
       },
       {
-        headingZh: "喜歡這間店，不等於適合久坐開會",
-        headingEn: "Peak Brunch Hours vs. Laptop Work",
-        bodyZh: "只是「喜歡這間咖啡館」跟「適合在這裡開會或坐一整個下午」是兩回事。早午餐與午間尖峰時段翻桌率高、座位有限，若想坐久一點處理工作，建議挑離峰時段、適度加點飲品或餐點，並把筆電工作與語音通話控制在合適的位置與音量，對店家與其他客人都比較自在。",
-        bodyEn: "Busy brunch tables turn over quickly. Save laptop sessions for off-peak hours, order more than a single cup if staying long, and keep voice calls quiet or back at your stay."
-      },
-      {
-        headingZh: "櫃檯點餐與無強制小費文化",
-        headingEn: "Counter Ordering & No-Tipping Norm",
-        bodyZh: "紐西蘭多數咖啡館為櫃檯點餐或桌邊點餐制，也沒有強制小費文化，點餐時清楚表達想喝的咖啡類型與奶類偏好即可。",
-        bodyEn: "Most cafes use counter service with no mandatory tipping—simply state your coffee style and milk preference clearly."
-      },
-      {
-        headingZh: "把深度會議留回光纖住宿或共同工作空間",
-        headingEn: "Keeping Long Calls at Your Fibre Base",
-        bodyZh: "許多個性咖啡館刻意不設插座或限時 Wi-Fi，把咖啡館當成靈感與閱讀的離峰據點，高強度視訊會議則回到光纖住宿處理最穩妥。",
-        bodyEn: "Many independent cafes limit outlets or Wi-Fi—enjoy them for reading and emails, and handle video calls from your fibre-connected base."
+        headingZh: "咖啡館久坐禮儀、夜間精釀與安全返程",
+        headingEn: "Café Etiquette, Craft Beer & Car-Free Nights",
+        bodyZh: "喝咖啡方面，紐西蘭許多咖啡館重視風味與步調，若想坐久一點處理工作，建議挑離峰時段並留意座位與音量禮儀。到了晚上，想去精釀啤酒屋或酒吧坐坐時，提前確認營業時間與回程交通，入住步行可達的 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">市中心設計旅宿</a> 不開車最自在，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 查詢夜間交通與訂位。",
+        bodyEn: "Save laptop sessions for off-peak café hours, and choose walkable <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">central hotels</a> so craft-beer nights stay car-free, backed by <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data."
       }
     ],
     faqs: [
       {
-        qZh: "在紐西蘭咖啡館點餐與久坐有哪些禮儀提醒？",
-        qEn: "What etiquette should you follow when working in New Zealand cafes?",
-        aZh: "建議避開尖峰時段久坐，若停留時間較長可適度加點咖啡或輕食，並留意店家是否提供插座、Wi-Fi 與筆電使用規範。",
-        aEn: "Avoid lingering during peak brunch hours, order additional drinks or food for longer stays, and respect each cafe's Wi-Fi and laptop policies."
+        qZh: "在奧克蘭或威靈頓市區用餐需要提前訂位嗎？",
+        qEn: "Do I need restaurant reservations in Auckland or Wellington?",
+        aZh: "熱門餐酒館、海鮮餐廳與週末熱門時段建議提前預約，日常咖啡館與簡餐則可依現場人潮彈性安排。",
+        aEn: "Book popular bistros, seafood spots, and weekend dinners ahead; everyday cafés and casual lunches are usually walk-in friendly."
       }
     ],
     dining: [
-      { nameEn: "Mojo Coffee", nameZh: "威靈頓／奧克蘭市區咖啡門市", area: "Wellington / Auckland", img: B_IMGS.remote, noteZh: "城市移動或工作空檔買杯咖啡與輕食的方便選擇。", noteEn: "Dependable city roaster for morning coffee and quick bites." },
-      { nameEn: "C1 Espresso", nameZh: "基督城市中心個性咖啡館", area: "Christchurch", img: B_IMGS.dining, noteZh: "充滿城市個性的咖啡館，適合平日離峰時段坐坐。", noteEn: "Characterful central Christchurch cafe best visited off-peak." },
-      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨咖啡與烘焙", area: "Wānaka", img: B_IMGS.locals, noteZh: "南島湖畔早晨買杯熱咖啡與烘焙點心的順路站點。", noteEn: "Easy lakefront stop for hot coffee and morning pastries." }
+      { nameEn: "Ortega Fish Shack", nameZh: "威靈頓代表性海鮮餐酒館", area: "Wellington", img: B_IMGS.remote, noteZh: "威靈頓代表性海鮮餐酒據點，建議提前訂位。", noteEn: "Beloved Wellington seafood bistro—reserve well ahead." },
+      { nameEn: "Fidel's Cafe", nameZh: "威靈頓 Cuba Street 經典街區咖啡館", area: "Wellington", img: B_IMGS.dining, noteZh: "威靈頓 Cuba Street 經典街區咖啡館。", noteEn: "Classic Cuba Street neighbourhood coffee institution." },
+      { nameEn: "Heyday Beer Co.", nameZh: "威靈頓精釀啤酒與夜色空間", area: "Wellington", img: B_IMGS.locals, noteZh: "適合晚間喝杯精釀啤酒、感受城市夜色節奏的空間。", noteEn: "Relaxed craft brewery ideal for an unhurried evening pint." }
     ],
     stays: [
-      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
-      { nameEn: "Naumi Studio Hotel Wellington", nameZh: "威靈頓 Naumi 設計旅宿", regionZh: "威靈頓", regionEn: "Wellington" },
-      { nameEn: "Crowne Plaza Christchurch", nameZh: "基督城皇冠假日飯店", regionZh: "基督城", regionEn: "Christchurch" }
+      { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計旅店", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "Sofitel Wellington", nameZh: "威靈頓索菲特飯店", regionZh: "威靈頓", regionEn: "Wellington" },
+      { nameEn: "Naumi Studio Hotel Wellington", nameZh: "威靈頓 Naumi 設計旅宿", regionZh: "威靈頓", regionEn: "Wellington" }
     ]
   }
 };
@@ -2355,32 +2079,20 @@ const FEATURED_36_40_MAP = {
     titleEn: "Queenstown, Arrowtown & Wānaka Dining Notes: Lakeside Tables & Bakery Rhythm",
     summaryZh: "晴朗傍晚的湖畔餐桌提前訂位最穩當，白天留給小鎮烘焙、水果與咖啡，讓湖區移動輕快不趕場。",
     summaryEn: "Book lakeside dinners ahead in peak season and keep daytime stops light with village bakeries and coffee.",
-    geoFactZh: "皇后鎮、箭鎮與瓦納卡為紐西蘭南島熱門觀光與湖區城鎮，餐飲選擇涵蓋湖畔景觀餐廳、在地酒莊餐酒、小鎮烘焙坊與外帶輕食；旺季與晚餐時段建議提前訂位，並將長途自駕與用餐時間錯開。",
+    geoFactZh: "皇后鎮、箭鎮與瓦納卡為南島熱門觀光與湖區城鎮，餐飲選擇涵蓋湖畔景觀餐廳、在地酒莊餐酒、小鎮烘焙坊與外帶輕食；旺季與晚餐時段建議提前訂位，並將長途自駕與用餐時間錯開。",
     geoFactEn: "Queenstown, Arrowtown, and Wānaka span lakeside restaurants, vineyard bistros, and village bakeries—reserve dinner tables early in peak season and separate heavy meals from long drives.",
     sections: [
       {
         headingZh: "傍晚湖景餐桌：晴天更要提前訂位",
         headingEn: "Booking Lakeside Tables Before Sunset",
-        bodyZh: "到了皇后鎮或瓦納卡，最常聽到旅人抱怨「晚上七點走進街上，熱門餐廳全滿，最後只能隨便挑一間吃」。這兩座城鎮的餐飲節奏非常受季節、天氣與日照時間影響，夏天八九點天還沒全黑，冬天五點多就開始轉涼，想坐在湖邊或山谷景觀位吃飯，提前訂位會穩當很多。",
-        bodyEn: "In Queenstown and Wānaka, sunny evenings fill outdoor lakeside tables fast—reserving ahead keeps dinner relaxed instead of scrambling down side streets."
+        bodyZh: "走進皇后鎮與瓦納卡一帶，最容易遇到的情況是傍晚想吃飯，結果熱門餐廳全滿，只能走進巷子隨便找。這兩座城鎮的餐飲節奏很受季節與天氣影響，晴朗傍晚想坐戶外看湖景或山景，提前訂位會穩當很多；也可結合 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">湖區美食與活動體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 皇后鎮與瓦納卡旅宿</a> 讓傍晚更從容。",
+        bodyEn: "Sunny evenings in Queenstown and Wānaka fill lakefront tables quickly—reserve ahead, and pair dinners with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">lakefront food and activities</a> or central <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com stays</a>."
       },
       {
         headingZh: "白天輕食烘焙、傍晚再好好坐下來吃晚餐",
-        headingEn: "Light Daytime Stops, Unhurried Evenings",
-        bodyZh: "實際跑行程時，習慣把「需要坐下來慢慢吃、搭配風景或酒單的餐」排在一天活動告一段落之後；白天趕路或走步道時，則靠小鎮烘焙坊、派店與超市輕食解決，既不會吃太撐想睡覺，也不會為了等一頓飯把下午光線耗掉。箭鎮（Arrowtown）的街道規模小巧，逛完歷史街區或林蔭小徑後順路坐下來喝杯咖啡、吃點烘焙點心，節奏很剛好。",
-        bodyEn: "Save sit-down feasts for after your hike or drive; during the day, village bakeries, fruit, and coffee keep your schedule nimble."
-      },
-      {
-        headingZh: "把長途自駕與用餐尖峰錯開",
-        headingEn: "Avoiding Peak Traffic & Hungry Drives",
-        bodyZh: "皇后鎮進出 Frankton 路段在傍晚車流較多，建議提早入住或停好車再步行覓食，不必一邊塞車一邊趕訂位時間。",
-        bodyEn: "Evening traffic along Frankton Road slows down—check in early and walk to dinner rather than racing reservation times."
-      },
-      {
-        headingZh: "箭鎮老街與吉布斯頓山谷的順路搭配",
-        headingEn: "Pairing Arrowtown & Gibbston Valley",
-        bodyZh: "上午走箭鎮老街配一杯咖啡與麵包，午後若安排吉布斯頓山谷餐酒午餐，記得同步規劃接駁或鄰近住宿。",
-        bodyEn: "Start with morning coffee in Arrowtown and pair a Gibbston vineyard lunch with local transport or nearby lodging."
+        headingEn: "Light Daytime Stops, Unhurried Evenings & eSIM",
+        bodyZh: "箭鎮與瓦納卡的小鎮烘焙坊與餐館，則很適合排在白天走完步道或逛完老街之後。把重口味或需要久坐的餐點留到行程告一段落，白天則以輕食、水果與咖啡為主，移動起來會輕快不少。入住 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖景飯店</a> 並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，隨時查詢訂位與營業時間。",
+        bodyEn: "Save hearty sit-down meals for the evening and keep daytime stops nimble with bakeries and coffee—paired with <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com stays</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs."
       }
     ],
     faqs: [
@@ -2392,19 +2104,19 @@ const FEATURED_36_40_MAP = {
       }
     ],
     dining: [
-      { nameEn: "Amisfield Bistro", nameZh: "中奧塔哥山谷餐酒館", area: "Queenstown / Cromwell", img: B_IMGS.dining, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Stone-walled alpine bistro pairing Central Otago produce and wine." },
+      { nameEn: "Amisfield", nameZh: "中奧塔哥山谷餐酒館", area: "Queenstown / Cromwell", img: B_IMGS.dining, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Stone-walled alpine bistro pairing Central Otago produce and wine." },
       { nameEn: "Arrowtown Bakery", nameZh: "箭鎮老街烘焙坊", area: "Arrowtown", img: B_IMGS.locals, noteZh: "逛完箭鎮老街後喝杯咖啡或吃點心的順路點。", noteEn: "Warm stop for coffee and pastries after exploring Arrowtown." },
       { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔烘焙與咖啡", area: "Wānaka", img: B_IMGS.routes, noteZh: "湖畔散步前後買咖啡與烘焙點心的方便選擇。", noteEn: "Easy lakefront stop for morning coffee and fresh loaves." }
     ],
     stays: [
-      { nameEn: "Millbrook Resort", nameZh: "米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
       { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡湖水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
       { nameEn: "Heritage Queenstown", nameZh: "皇后鎮遺產飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
     ]
   },
   36: {
     slug: "christchurch-central-south-island-supply-dining",
-    cat: "self-drive",
+    cat: "driving",
     perspective: "field",
     perspectiveZh: "美食與自駕補給視角",
     perspectiveEn: "Christchurch & Highway Supply",
@@ -2417,28 +2129,16 @@ const FEATURED_36_40_MAP = {
     geoFactEn: "Christchurch anchors South Island road logistics; pairing city cafes with major-town bakeries and supermarkets keeps drives toward Mackenzie Basin, Mount Cook, and the West Coast smooth.",
     sections: [
       {
-        headingZh: "落地第一站：先喝杯熱飲，別急著拉長途",
-        headingEn: "Ease In Before Hitting the Open Highway",
-        bodyZh: "如果是帶家人或小孩剛飛抵基督城，第一天往往還在調時差與適應右駕，這時候別急著一路衝到很遠的小鎮才吃飯。先在市區或動線順暢的地方吃一頓穩當的餐、喝杯熱飲，讓大家把體力與注意力穩下來，後面的路才會開得順。",
-        bodyEn: "After landing in Christchurch with jet lag and left-hand driving ahead, pausing for a calm coffee and light meal beats rushing straight onto a four-hour highway stretch."
+        headingZh: "落地基督城先喝杯熱飲，把節奏穩下來",
+        headingEn: "Ease In at Christchurch Before Long Highway Legs",
+        bodyZh: "很多旅人剛下飛機抵達基督城，還處於時差與換邊開車的適應期，這時候找一間動線順暢的咖啡館或餐館坐下來喝杯熱飲、吃份簡餐，比急著衝去很遠的地方更重要。第一晚安排入住 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 基督城與湖區旅宿</a> 或搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">基督城與中區體驗</a>，隔天再從容上路。",
+        bodyEn: "After landing in Christchurch with jet lag and left-hand driving ahead, pausing for a calm coffee beats rushing straight onto the highway. Book your first night via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> and explore <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Christchurch experiences</a>."
       },
       {
-        headingZh: "進山區與湖區前，先在大鎮補齊車上存糧",
-        headingEn: "Stocking Up Before Mackenzie & the West Coast",
-        bodyZh: "往麥肯奇盆地或山區移動前，一定會先在大型超市把飲水、水果、麵包、優格與路上能吃的點心備齊。南島有些路段城鎮間隔較長，或是到了小鎮剛好遇到店家休息，車上有基本補給，大人不會餓到煩躁，小孩肚子餓時也能馬上應急。傍晚若起風或降溫，室內有暖氣、座位寬敞的餐廳會比硬撐坐戶外舒服許多。",
-        bodyEn: "Pack drinking water, fruit, bread, and snacks in Christchurch or Ashburton so rural town closing hours never disrupt your day."
-      },
-      {
-        headingZh: "蒂卡波湖畔與克倫威爾的順路中繼點",
-        headingEn: "Smart Mid-Route Stops at Tekapo & Cromwell",
-        bodyZh: "蒂卡波湖畔熱門餐廳在午餐與晚餐時段人潮集中，提早規劃或避開正餐尖峰能省下不少候位時間；經過克倫威爾則適合快速喝杯咖啡再接續路段。",
-        bodyEn: "Plan Tekapo meals slightly off-peak to skip queues, and use Cromwell for quick coffee and fruit refills."
-      },
-      {
-        headingZh: "隨車備妥飲水與輕食的安心感",
-        headingEn: "Always Carrying Backup Provisions",
-        bodyZh: "南島中區偶爾會因天氣或道路施工出現繞行，車上常備飲水、堅果與麵包，讓整趟自駕始終保持從容。",
-        bodyEn: "Weather detours happen on alpine highways—keeping water and simple snacks in the car keeps everyone steady."
+        headingZh: "進山區前備齊飲水點心、沿線住宿與隨身網路",
+        headingEn: "Stocking Road Supplies, Lake Stays & eSIM",
+        bodyZh: "往麥肯奇盆地或西岸移動前，先在城市或大鎮把飲水、水果、麵包與公路點心備齊，進入山區或小鎮後就不會因為找不到合適的餐點而打亂時間表。沿線可搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖區旅宿</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 隨時查詢沿途店家營業時間。",
+        bodyEn: "Pack water, fruit, bread, and snacks in Christchurch before driving into alpine valleys, backed by <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com stays</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs."
       }
     ],
     faqs: [
@@ -2477,26 +2177,14 @@ const FEATURED_36_40_MAP = {
       {
         headingZh: "小鎮麵包店的熱騰騰肉派與海邊魚薯條",
         headingEn: "Bakery Meat Pies & Seaside Fish and Chips",
-        bodyZh: "開在紐西蘭公路上，最接地氣的補給往往不是高檔餐廳，而是小鎮麵包店的熱騰騰肉派，或是海邊小店現炸的魚與薯條。挑肉派時可以留意餅皮是否酥脆、內餡是否燙口，剛出爐時小心燙嘴。",
-        bodyEn: "Nothing beats a crisp-crusted bakery pie or paper-wrapped fish and chips by the water—just let fresh pie fillings cool for a minute before biting in."
+        bodyZh: "開在紐西蘭公路上，最接地氣的補給往往不是高檔餐廳，而是小鎮麵包店的熱騰騰肉派，或是海邊小店現炸的魚與薯條。挑肉派時可以留意餅皮是否酥脆、內餡是否燙口，剛出爐時小心燙嘴。沿途結合 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">公路與海岸行程體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 沿線城鎮旅宿</a>，更能輕鬆串聯海邊小鎮。",
+        bodyEn: "Nothing beats a crisp-crusted bakery pie or paper-wrapped fish and chips by the water—just let fresh fillings cool first. Pair coastal drives with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">coastal experiences</a> and <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com stays</a>."
       },
       {
-        headingZh: "晴朗午後的一球 Hokey Pokey 冰淇淋",
-        headingEn: "Afternoon Scoops of Hokey Pokey",
-        bodyZh: "到了天氣晴朗或午後散步時，點一球帶有焦糖脆粒的 Hokey Pokey 冰淇淋，是很多旅人很喜歡的公路小確幸。不過在港邊、海灘或湖畔吃東西時常有海鷗或水鳥盯著看，食物拿穩、包裝隨手收好；若連吃好幾天炸物與派類，中間穿插水果、沙拉與超市食材會舒服很多。",
-        bodyEn: "Creamy vanilla studded with honeycomb toffee makes Hokey Pokey an afternoon classic—keep an eye on food and wrappers around coastal gulls."
-      },
-      {
-        headingZh: "現點現做與海邊野餐的收尾禮儀",
-        headingEn: "Takeaway Etiquette by the Water",
-        bodyZh: "多數炸魚薯條店採現點現炸，避開週五傍晚在地人排隊尖峰能更快拿到熱騰騰的餐點；用餐後務必把油紙與飲料杯確實投入垃圾桶或帶回車上。",
-        bodyEn: "Fish and chip shops fry to order and get busy on Friday evenings; always bin or pack out all paper wraps afterward."
-      },
-      {
-        headingZh: "沿線海鮮小鎮的慢食驚喜",
-        headingEn: "Coastal Seafood Detours",
-        bodyZh: "經過南島北部哈夫洛克（Havelock）或海岸小鎮時，除了快速外帶，也很適合坐下來點一鍋在地淡菜，為公路日增添不同的風味記憶。",
-        bodyEn: "Passing through coastal towns like Havelock is a great excuse to trade takeaway for a fresh pot of local greenshell mussels."
+        headingZh: "晴朗午後的一球 Hokey Pokey 與海邊禮儀",
+        headingEn: "Afternoon Hokey Pokey, Lake Stays & eSIM",
+        bodyZh: "到了天氣晴朗或海風吹拂的午後，來一球帶有焦糖顆粒口感的 Hokey Pokey 冰淇淋，是很多旅人與當地人共同的散步記憶；不過在海邊或有海鳥出沒的地方吃東西時，留意隨身食物與包裝，避免吸引野生動物靠近。搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖區旅宿</a> 與 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，隨時發掘公路沿線人氣烘焙坊。",
+        bodyEn: "Creamy vanilla with honeycomb toffee makes Hokey Pokey an afternoon classic—keep wrappers tidy around coastal gulls, and stay connected with <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com stays</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs."
       }
     ],
     faqs: [
@@ -2529,32 +2217,20 @@ const FEATURED_36_40_MAP = {
     titleEn: "Auckland & Wellington Dining & Coffee Notes: Waterfront Bistros & Walkable Streets",
     summaryZh: "把車留在飯店，靠步行與大眾運輸逛奧克蘭港灣與威靈頓 Cuba Street，離峰喝咖啡、傍晚吹海風吃晚餐。",
     summaryEn: "Leave the car parked and explore Auckland's waterfront and Wellington's Cuba Street on foot for coffee and harbor dining.",
-    geoFactZh: "奧克蘭與威靈頓為紐西蘭北島兩大都會，餐飲風格涵蓋海港與海濱餐酒館、多元族裔料理、街區烘焙坊與精品咖啡館；市區移動建議結合步行、大眾運輸與離峰用餐時段，並留意市中心停車與訂位需求。",
+    geoFactZh: "奧克蘭與威靈頓為北島兩大都會，餐飲風格涵蓋海港與海濱餐酒館、多元族裔料理、街區烘焙坊與精品咖啡館；市區移動建議結合步行、大眾運輸與離峰用餐時段，並留意市中心停車與訂位需求。",
     geoFactEn: "Auckland and Wellington anchor North Island urban dining with harbor bistros, global cuisines, and independent roasters; explore on foot or transit, avoid CBD parking stress, and reserve popular dinner spots.",
     sections: [
       {
         headingZh: "海風與街區咖啡館交織的北島都會節奏",
         headingEn: "Harbor Breezes & Neighborhood Roasters",
-        bodyZh: "一個人或少數人待在奧克蘭或威靈頓時，最大的好處是城市機能完整、餐廳與咖啡館選擇多，就算遇到下雨天也有很多室內或騎樓、街區可以慢慢逛。威靈頓的步調緊湊中帶著海港與街區感，走幾條街就能遇到咖啡店與小餐館；奧克蘭則腹地較廣，不同港灣與社區各有味道。",
-        bodyEn: "Auckland's waterfront and Wellington's Cuba Street blend sea air with lively urban dining—hours are more flexible than rural towns, though top tables still book out."
+        bodyZh: "奧克蘭港灣與周邊街區、威靈頓海濱與 Cuba Street 一帶，把都市生活感與海風結合得很好。在城市裡安排吃飯，好處是選擇多、營業時間相對有彈性，但熱門餐廳與週末早午餐依然建議提前規劃；也可搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">城市與周邊活動體驗</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 奧克蘭與威靈頓旅宿</a>。",
+        bodyEn: "Auckland's waterfront and Wellington's Cuba Street blend sea air with lively urban dining—reserve top tables ahead, and pair with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">city experiences</a> and central <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com stays</a>."
       },
       {
-        headingZh: "在市區把車停好，用步行與大眾運輸更輕鬆",
-        headingEn: "Skip City Traffic by Walking",
-        bodyZh: "如果當天沒有開車或把車停在飯店，靠著步行與短程交通逛街區、喝杯咖啡、傍晚在港邊吹風吃晚餐，會比在市區塞車找車位輕鬆很多。",
-        bodyEn: "Leaving the car at your hotel and moving on foot or transit makes café-hopping and waterfront dinners far more enjoyable than circling for CBD parking."
-      },
-      {
-        headingZh: "週末早午餐與熱門餐酒館提早預約",
-        headingEn: "Booking Weekend Brunch & Dinner Tables",
-        bodyZh: "北島兩大城市的週末早午餐文化相當興盛，熱門餐酒館與海港景觀位建議提早幾天線上訂位，平日離峰則能隨興走進街角烘焙店。",
-        bodyEn: "Reserve ahead for weekend brunch and waterfront bistros, while weekday off-peak hours stay easy for walk-in cafes."
-      },
-      {
-        headingZh: "北島公路串聯時的羅托魯瓦烘焙中繼",
-        headingEn: "North Island Road-Trip Coffee Stops",
-        bodyZh: "若從奧克蘭一路南下串聯羅托魯瓦與威靈頓，中途安排在地酸種麵包與烘焙咖啡館歇腳，能讓跨城市移動一樣充滿風味。",
-        bodyEn: "Driving between Auckland and Wellington? Break up the miles with a fresh sourdough bakery stop in Rotorua."
+        headingZh: "把車停在飯店，步行與大眾運輸逛市區最輕鬆",
+        headingEn: "Walkable City Evenings & Mobile eSIM",
+        bodyZh: "如果當天沒有開車或把車停在 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 市中心飯店</a>，靠著步行與短程交通逛街區、喝杯咖啡、傍晚在港邊吹風吃晚餐，會比在市區塞車找車位輕鬆很多；搭配 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，查詢公車渡輪與訂位一目了然。",
+        bodyEn: "Leave the car parked at a <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">central hotel</a> and explore on foot or transit, backed by <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data."
       }
     ],
     faqs: [
@@ -2567,7 +2243,7 @@ const FEATURED_36_40_MAP = {
     ],
     dining: [
       { nameEn: "Mojo Coffee", nameZh: "威靈頓／奧克蘭市區咖啡館", area: "Wellington / Auckland", img: B_IMGS.remote, noteZh: "市區散步或工作空檔買杯咖啡與輕食的方便選擇。", noteEn: "Dependable city roaster for walks or work breaks." },
-      { nameEn: "Coffee Supreme", nameZh: "威靈頓／奧克蘭在地烘焙咖啡", area: "Wellington / Auckland", img: B_IMGS.locals, noteZh: "體驗紐西蘭在地烘焙咖啡節奏的經典據點。", noteEn: "Signature local roaster anchoring North Island coffee culture." },
+      { nameEn: "Coffee Supreme", nameZh: "威靈頓／奧克蘭在地烘焙咖啡", area: "Wellington / Auckland", img: B_IMGS.locals, noteZh: "威靈頓／奧克蘭體驗在地咖啡烘焙節奏的經典據點。", noteEn: "Signature local roaster anchoring North Island coffee culture." },
       { nameEn: "Ciabatta Bakery & Cafe", nameZh: "羅托魯瓦北島串聯烘焙站", area: "Rotorua", img: B_IMGS.dining, noteZh: "北島公路移動時喝咖啡與挑麵包的順路站點。", noteEn: "Worthwhile sourdough and espresso stop along North Island highways." }
     ],
     stays: [
@@ -2593,26 +2269,14 @@ const FEATURED_36_40_MAP = {
       {
         headingZh: "真正留在記憶裡的，往往不在明信片清單上",
         headingEn: "The Quiet Moments Beyond Postcard Lists",
-        bodyZh: "走完紐西蘭一圈後，真正讓人反覆回味的，往往不是某張標準明信片角度的照片，而是某天清晨湖面剛好沒有風、某段山路轉彎後突然出現的雪山稜線，或是傍晚在超市挑好食材、坐在窗邊看天色慢慢暗下來的安靜時刻。",
-        bodyEn: "After circling New Zealand, what lingers most is a windless dawn lake, a sudden snow-covered ridge around a bend, or cooking a quiet dinner as dusk settles outside."
+        bodyZh: "走完紐西蘭一圈後，真正讓人反覆回味的，往往不是某張標準明信片角度的照片，而是某天清晨湖面剛好沒有風、某段山路轉彎後突然出現的雪山稜線，或是傍晚在超市挑好食材、坐在窗邊看天色慢慢暗下來的安靜時刻。規劃下一趟旅程時，可隨時參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">路線與在地體驗</a> 與 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 南北島精選旅宿</a>。",
+        bodyEn: "After circling New Zealand, what lingers most is a windless dawn lake, a sudden snow-covered ridge around a bend, or cooking a quiet dinner as dusk settles. Plan your next chapter with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">local experiences</a> and <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com stays</a>."
       },
       {
-        headingZh: "把時間留白，讓天氣變化成為旅程一部分",
-        headingEn: "Leaving Breathing Room for Shifting Weather",
-        bodyZh: "旅程中難免會遇到下雨、起霧、船班或行程微調，但只要把時間留白、不把每一天排到滿載，這些變化反而會成為整趟旅行最有記憶點的段落。帶著對自然與在地文化的尊重出發，每一站都會有屬於自己的風景。",
-        bodyEn: "Rain, mist, and ferry shifts are part of Aotearoa. When days aren't overpacked, those detours become highlights rather than disruptions."
-      },
-      {
-        headingZh: "出發前最後確認的三個核心環節",
-        headingEn: "Three Pillars to Confirm Before Departure",
-        bodyZh: "依季節與天數抓好每日合理車程、確認自駕或露營車與跨島交通銜接，並在出發前完成 NZeTA、NZTD 入境申報與生物安全核對，整趟旅程就已經成功一半。",
-        bodyEn: "Match daily miles to the season, lock in transport and ferry links, and complete NZeTA, NZTD, and biosecurity checks before boarding."
-      },
-      {
-        headingZh: "把純淨與從容留給下一位旅人",
-        headingEn: "Leaving Aotearoa as Quiet as You Found It",
-        bodyZh: "遵守步道與營地規範、不打擾野生動物、把每一份垃圾帶離山海，這份對土地的體貼，正是紐西蘭最迷人的旅行文化。",
-        bodyEn: "Follow trail and campsite rules, give wildlife space, and leave zero trace—caring for the land is the heart of traveling well here."
+        headingZh: "把時間留白，帶著尊重走過每一站",
+        headingEn: "Leaving Breathing Room Across Both Islands",
+        bodyZh: "旅程中難免會遇到下雨、起霧、船班或行程微調，但只要把時間留白、不把每一天排到滿載，這些變化反而會成為整趟旅行最有記憶點的段落。帶著對自然與在地文化的尊重出發，每一站都會有屬於自己的風景；行前搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 精選住宿</a> 與 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM，整趟移動更踏實從容。",
+        bodyEn: "Rain, mist, and ferry shifts are part of Aotearoa—when days aren't overpacked, detours become highlights. Pair <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com stays</a> with <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs for calm, flexible travel."
       }
     ],
     faqs: [
@@ -2626,12 +2290,12 @@ const FEATURED_36_40_MAP = {
     dining: [
       { nameEn: "Kohan Restaurant", nameZh: "蒂卡波湖畔景觀餐館", area: "Lake Tekapo", img: B_IMGS.routes, noteZh: "湖景與在地料理兼具，適合作為南島湖區記憶點之一。", noteEn: "Lake-view dining anchoring a memorable Mackenzie stop." },
       { nameEn: "Miles Better Pies", nameZh: "蒂阿瑙經典鹹派補給站", area: "Te Anau", img: B_IMGS.dining, noteZh: "公路旅途中的經典鹹派補給站。", noteEn: "Iconic highway pie stop along the Fiordland road." },
-      { nameEn: "Amisfield Bistro", nameZh: "中奧塔哥產區餐酒館", area: "Central Otago", img: B_IMGS.locals, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Memorable Central Otago vineyard meal to close the loop." }
+      { nameEn: "Amisfield", nameZh: "中奧塔哥產區餐酒館", area: "Central Otago", img: B_IMGS.locals, noteZh: "結合山谷風景與在地食材的餐酒路線。", noteEn: "Memorable Central Otago vineyard meal to close the loop." }
     ],
     stays: [
       { nameEn: "The Hermitage Hotel Aoraki Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mount Cook" },
       { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計飯店", regionZh: "奧克蘭", regionEn: "Auckland" },
-      { nameEn: "Millbrook Resort", nameZh: "米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" }
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" }
     ]
   }
 };
@@ -2641,291 +2305,231 @@ const FEATURED_11_15_MAP = {
   10: {
     slug: "family-slow-travel-lakeside-supermarket-rhythm",
     cat: "routes",
-    perspective: "family",
-    perspectiveZh: "家庭自駕與慢旅視角",
-    perspectiveEn: "Family Self-Drive & Slow Pace",
+    perspective: "field",
+    perspectiveZh: "北島地熱與火山路線",
+    perspectiveEn: "North Island Geothermal & Lakes",
     date: "2026-04-28",
-    titleZh: "親子紐西蘭自由行怎麼排不崩潰？把「趕景點」改成「湖畔放風＋超市採買」的真實節奏",
-    titleEn: "Family Road Trips Without Meltdowns: Trading Rushed Checklists for Lakeside Play & Supermarket Picnics",
-    summaryZh: "每 2 至 3 晚固定同一據點、每天不超過兩個戶外點，上午湖畔草地放風、中午超市野餐，大人小孩都能真正放鬆。",
-    summaryEn: "Stay 2–3 nights per base, cap outings at two per day, and use supermarket picnics to keep family road trips calm.",
-    geoFactZh: "帶孩童進行紐西蘭家庭自駕時，每 2 至 3 晚固定停留同一據點、每天安排不超過兩個主要戶外點位，並善用大型超市與附廚房公寓備餐，能有效降低長途拉車與外食等待帶來的疲勞感。",
-    geoFactEn: "For family road trips in New Zealand, stay 2–3 nights per base, limit outings to two main stops daily, and use major supermarkets and apartment kitchens to avoid long-drive fatigue.",
+    titleZh: "北島地熱與火山景觀：羅托魯瓦（Rotorua）與陶波湖（Taupo）怎麼排才不重複？",
+    titleEn: "North Island Geothermal & Volcanic Lakes: Pacing Rotorua and Lake Taupō Without Overlap",
+    summaryZh: "把羅托魯瓦聚焦地熱谷、紅木森林與毛利文化，陶波湖留給湖岸、胡卡瀑布與輕鬆散步，避免景點高度重疊。",
+    summaryEn: "Focus Rotorua on geothermal valleys, redwoods, and Māori culture, and save Lake Taupō for lakeside calm and Huka Falls.",
+    geoFactZh: "北島地熱與火山帶的景點性質相近，建議將羅托魯瓦（Rotorua）聚焦於地熱谷、森林與毛利文化體驗，陶波湖（Taupo）則留給湖岸、胡卡瀑布（Huka Falls）與火山口景觀，避免兩地排入過多重複行程。",
+    geoFactEn: "North Island geothermal sights can feel repetitive if overpacked—dedicate Rotorua to geysers, redwood trails, and Māori culture, and reserve Lake Taupō for open water, Huka Falls, and volcanic views.",
     sections: [
       {
-        headingZh: "親子行程卡關的往往不是景點少，而是換飯店與找洗手間",
-        headingEn: "Fewer Moves Beat Longer Checklists",
-        bodyZh: "親子行程最常卡關的不是景點不夠多，而是每天換飯店收行李、孩子在車上睡著，或是中午到了小鎮卻找不到適合小孩的餐食與洗手間。",
-        bodyEn: "Family trips rarely stall from too few sights—they stall from daily packing, disrupted naps, and hunting for kid-friendly lunch or restrooms in tiny towns."
+        headingZh: "各挑一兩個代表點，讓風景有層次",
+        headingEn: "Pick One or Two Signature Stops Per Town",
+        bodyZh: "很多旅人排北島時，把羅托魯瓦和陶波湖各塞滿三四個地熱公園或溫泉，結果走完一天覺得硫磺味與蒸氣畫面高度重疊。比較舒服的做法是各挑一兩個代表點就好：在羅托魯瓦預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">地熱園區門票與毛利文化體驗</a>、走紅木森林步道，並尊重在地毛利文化與導覽禮儀；到了陶波湖則把重心放在寬闊湖面、水流聲響與 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">陶波湖遊船或噴射快艇</a>。",
+        bodyEn: "Packing four thermal parks in two days blurs together. Pick one signature <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">geothermal and Māori cultural experience</a> plus a redwood walk in Rotorua, then unwind on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Lake Taupō cruises or jet boats</a>."
       },
       {
-        headingZh: "上午草地湖畔放風、中午超市野餐的鬆弛節奏",
-        headingEn: "Morning Lawn Play, Midday Supermarket Picnics",
-        bodyZh: "實務上把步調放慢會順很多：上午安排有草地、湖岸或平坦步道的地點讓孩子活動，中午在超市買麵包、水果、優格與輕食在野餐區用餐，下午回住處休息，傍晚再視體力決定外出吃飯或簡單煮食。",
-        bodyEn: "Let kids run on lakeside lawns in the morning, grab bakery bread, fruit, and yogurt for a picnic lunch, rest in the afternoon, and keep dinner flexible."
-      },
-      {
-        headingZh: "兒童安全座椅法規與取車檢查",
-        headingEn: "Child Restraint Laws & Rental Pickup",
-        bodyZh: "依紐西蘭道路規範，7 歲以下孩童乘車須使用合適的兒童安全座椅或增高墊，建議租車時提前預約並於現場確認安裝穩固。",
-        bodyEn: "New Zealand law requires approved child restraints for children under 7—reserve seats early and double-check installation at pickup."
-      },
-      {
-        headingZh: "把洗衣與採買融入據點連住",
-        headingEn: "Using Multi-Night Bases for Laundry & Rest",
-        bodyZh: "選擇附設廚房、洗衣機或寬敞草地的假日公園與家庭公寓連住兩三晚，不僅省去反覆搬行李，也能讓孩子熟悉環境睡得更安穩。",
-        bodyEn: "Two-to-three-night stays in family holiday parks or apartments with kitchens and laundry keep routines steady."
+        headingZh: "湖畔住宿與北島移動網路備援",
+        headingEn: "Lakeside Stays & Mobile eSIM",
+        bodyZh: "兩地相距僅一小時出頭，可依動線挑選 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 羅托魯瓦與陶波湖旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖景飯店</a> 連住，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 查詢沿途步道與營業時間。",
+        bodyEn: "With just over an hour between towns, base yourself at <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> lakefront stays, backed by <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data."
       }
     ],
     faqs: [
       {
-        qZh: "帶小孩去紐西蘭乘車需要準備安全座椅嗎？",
-        qEn: "Are child car seats required by law in New Zealand?",
-        aZh: "依紐西蘭道路規範，7 歲以下孩童乘車須使用合適的兒童安全座椅或增高墊，建議租車時提前預約並於現場確認安裝穩固。",
-        aEn: "Yes—children under 7 must use an approved child restraint or booster seat. Book ahead with your rental company and verify fit at pickup."
+        qZh: "羅托魯瓦到陶波湖開車要多久？",
+        qEn: "How long is the drive from Rotorua to Lake Taupō?",
+        aZh: "沿 5 號國道（SH5）行駛純車程約 1 小時 15 分鐘，途中可順路停靠地熱景觀或湖畔休息站，節奏相當輕鬆。",
+        aEn: "About 1 hour 15 minutes along SH5, with easy geothermal and lakeside pull-outs along the way."
       }
     ],
     dining: [
-      { nameEn: "The Boatshed Cafe", nameZh: "尼爾森海岸寬敞咖啡館", area: "Nelson", img: B_IMGS.dining, noteZh: "空間寬敞、氣氛輕鬆，適合家庭與慢旅停靠用餐。", noteEn: "Spacious, relaxed waterfront cafe welcoming to families." },
-      { nameEn: "Riverside Market Christchurch", nameZh: "基督城市區河岸市集餐飲", area: "Christchurch", img: B_IMGS.remote, noteZh: "散步前後補餐與喝飲料的便利選擇。", noteEn: "Easy indoor market stop for varied family meals and drinks." },
-      { nameEn: "Arrowtown Bakery", nameZh: "箭鎮烘焙與鹹派小店", area: "Arrowtown", img: B_IMGS.locals, noteZh: "適合買派與點心當作午後野餐或路途點心。", noteEn: "Handy stop for pies and pastries for afternoon picnics." }
+      { nameEn: "Stratosfare / Rotorua Lakefront", nameZh: "羅托魯瓦湖畔景觀餐館", area: "Rotorua", img: B_IMGS.dining, noteZh: "適合在結束地熱或森林步道後悠閒用餐。", noteEn: "Relaxed Rotorua dining after geothermal and forest walks." },
+      { nameEn: "Capers Cafe", nameZh: "羅托魯瓦在地人氣早午餐館", area: "Rotorua", img: B_IMGS.remote, noteZh: "品項豐富、早晨出發前喝咖啡吃早餐很順手。", noteEn: "Generous breakfast and espresso before heading south." },
+      { nameEn: "The Jolly Good Fellows", nameZh: "陶波湖畔輕鬆餐館", area: "Lake Taupō", img: B_IMGS.locals, noteZh: "陶波湖散步後享用熱食與飲品的在地據點。", noteEn: "Casual lakefront plates and drinks in Taupō." }
     ],
     stays: [
-      { nameEn: "Tasman Holiday Parks - Christchurch", nameZh: "塔斯曼假日公園－基督城", regionZh: "基督城", regionEn: "Christchurch" },
-      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖畔飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
-      { nameEn: "Edgewater Lake Wānaka", nameZh: "瓦納卡水岸靜謐公寓", regionZh: "瓦納卡", regionEn: "Wānaka" }
+      { nameEn: "Pullman Rotorua", nameZh: "羅托魯瓦鉑爾曼飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" },
+      { nameEn: "Millennium Hotel Rotorua", nameZh: "羅托魯瓦千禧飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" },
+      { nameEn: "Hilton Lake Taupo", nameZh: "陶波湖希爾頓飯店", regionZh: "陶波湖", regionEn: "Lake Taupō" }
     ]
   },
   11: {
     slug: "how-many-days-new-zealand-7-10-14-tradeoffs",
     cat: "routes",
     perspective: "field",
-    perspectiveZh: "路線與天數取捨",
-    perspectiveEn: "7, 10 & 14-Day Route Tradeoffs",
+    perspectiveZh: "西海岸冰川與雨林公路",
+    perspectiveEn: "West Coast Glaciers & Haast Pass",
     date: "2026-04-30",
-    titleZh: "紐西蘭自由行幾天才夠？7 天、10 天與 14 天路線的真實取捨邏輯",
-    titleEn: "How Many Days for New Zealand? Real Tradeoffs Across 7, 10 & 14-Day Routes",
-    summaryZh: "別用打卡點數衡量划算與否，依 7 天單區聚焦、10 天南島環線、14 天雙島留白的邏輯做清醒取捨。",
-    summaryEn: "Match your route to realistic driving hours: 7 days for one region, 10 days for a South Island loop, 14+ days for both islands.",
-    geoFactZh: "紐西蘭南北島地形跨度大、公路多山路與彎道，7 天適合聚焦單一核心區域，10 天多以南島精選環線或南北重點串聯為主，14 天以上則較能兼顧南北雙島與天氣彈性天數。",
-    geoFactEn: "Because New Zealand's winding mountain roads take longer than map distances suggest, 7 days suits one focused region, 10 days fits a South Island loop, and 14+ days allows both islands with weather buffers.",
+    titleZh: "西海岸冰川與雨林公路：法蘭茲約瑟夫、福斯冰川與哈斯特通道（Haast Pass）移動節奏",
+    titleEn: "West Coast Glaciers & Rainforest Highway: Franz Josef, Fox Glacier & Haast Pass Pacing",
+    summaryZh: "西海岸雨量豐沛、天氣多變，將冰川直升機排在行程前段並為哈斯特通道單線橋與彎道留足餘裕。",
+    summaryEn: "Schedule weather-sensitive glacier flights early and leave plenty of margin for Haast Pass bridges and bends.",
+    geoFactZh: "紐西蘭南島西海岸（West Coast）雨量充沛、山海落差大，法蘭茲約瑟夫冰川（Franz Josef）與福斯冰川（Fox Glacier）一帶的冰川健行或直升機飛行高度仰賴天氣，橫越哈斯特通道（Haast Pass）則需留意彎道、單線橋與當日路況。",
+    geoFactEn: "New Zealand's West Coast combines rainforest, sea cliffs, and glaciers—Franz Josef and Fox Glacier heli-hikes depend heavily on clear skies, while Haast Pass requires unhurried driving across bends and one-lane bridges.",
     sections: [
       {
-        headingZh: "別把「能去幾個點」當成划算標準",
-        headingEn: "Map Distance vs. Real Highway Hours",
-        bodyZh: "很多人把「能去幾個點」當成行程划算與否的標準，結果 7 天硬要跑完南島東西岸與峽灣，每天都在車上看風景閃過。實際上，紐西蘭的公路時間往往比地圖直線距離估算更長，遇到單線橋、施工管制或起霧時更需要緩衝。",
-        bodyEn: "Squeezing both coasts and Fiordland into 7 days turns the trip into windshield sightseeing—single-lane bridges, roadworks, and mist always add buffer time."
+        headingZh: "說變就變的西海岸天氣與冰川飛行窗口",
+        headingEn: "Fast-Shifting West Coast Weather & Glacier Windows",
+        bodyZh: "西海岸的魅力在於溫帶雨林緊貼著海岸與冰川山谷，但這裡的天氣真的說變就變。早上還看得到藍天，過一兩個小時可能就起霧或下起陣雨，所以 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">冰川直升機降落與高山景觀飛行</a> 若能在行程前段完成，遇到天候不佳時會多一些調整空間，也可同步參考 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 西海岸自然導覽</a>。",
+        bodyEn: "Blue skies can turn to rainforest mist within an hour. Book <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">glacier helicopter landings and scenic flights</a> early in your stay, or browse <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">West Coast guided tours</a>."
       },
       {
-        headingZh: "先決定「想看哪一種風景」，再決定要不要跨島",
-        headingEn: "Choose Your Landscape Before Crossing Islands",
-        bodyZh: "挑選天數時先問自己「想看哪一種風景」：想看高山湖泊與冰川，集中在南島中西部會比跨島趕路更扎實；若同時想體驗地熱、海岸與城市節奏，就要接受部分景點割捨。",
-        bodyEn: "If glaciers and alpine lakes are your priority, stay on the South Island for 10 days; adding North Island geothermal valleys means intentionally trimming stops."
-      },
-      {
-        headingZh: "7 天、10 天與 14 天的實務配置",
-        headingEn: "Practical Benchmarks by Trip Length",
-        bodyZh: "7 天建議鎖定皇后鎮＋峽灣＋瓦納卡，或北島奧克蘭＋羅托魯瓦；10 天可從容串起基督城、蒂卡波、庫克山、瓦納卡與皇后鎮；14 天以上再納入南北雙島渡輪或國內線銜接。",
-        bodyEn: "Use 7 days for Queenstown–Fiordland–Wānaka or Auckland–Rotorua, 10 days for the classic South Island alpine arc, and 14+ days for a balanced two-island itinerary."
-      },
-      {
-        headingZh: "永遠為天氣預留至少一個彈性半天",
-        headingEn: "Building Weather Flexibility into Any Duration",
-        bodyZh: "無論天數長短，把峽灣、冰川健行或觀星這類吃天氣的活動前後留出半天餘裕，旅程體感會比排滿行程好上許多。",
-        bodyEn: "Leaving a flexible half-day around weather-sensitive outings like glaciers or Milford Sound pays off every time."
+        headingZh: "橫越哈斯特通道的彎道節奏與沿線旅宿",
+        headingEn: "Haast Pass Pacing, Car Hire & Forest Stays",
+        bodyZh: "從西海岸往瓦納卡或皇后鎮方向走哈斯特通道時，沿途有瀑布、河谷與森林步道，但單線橋與彎道不少，不要把單日車程排得太滿，留出停車看路況與休息的時間會安全很多。提前確認 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 南島自駕租車</a> 與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">西海岸森林旅宿</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM。",
+        bodyEn: "Take Haast Pass slowly to enjoy waterfalls and handle narrow bridges safely. Arrange your <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">rental car</a> and <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">rainforest lodges</a> ahead, with <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM ready."
       }
     ],
     faqs: [
       {
-        qZh: "第一次去紐西蘭安排 10 天自駕，建議南北雙島一起排還是只玩南島？",
-        qEn: "For a first 10-day self-drive trip, should you do both islands or just the South Island?",
-        aZh: "若以高山湖泊、冰川與公路景觀為主，10 天集中南島通常節奏較從容；若想走南北雙島，則需精簡停留點並預留跨島移動時間。",
-        aEn: "Focusing on the South Island gives a much calmer 10-day pace for lakes, glaciers, and alpine roads; doing both islands requires trimming stops and buffering transit."
+        qZh: "冰川直升機行程如果遇到天氣取消怎麼辦？",
+        qEn: "What happens if a glacier helicopter flight is cancelled due to weather?",
+        aZh: "多數業者會依當日氣象與安全標準調整或退款，建議出發前確認最新條款，並預備雨林步道或湖畔散步等備案。",
+        aEn: "Operators reschedule or refund according to safety conditions—check booking terms ahead and keep rainforest tracks or lake walks as backups."
       }
     ],
     dining: [
-      { nameEn: "Dark Sky Diner", nameZh: "蒂卡波湖畔餐飲據點", area: "Lake Tekapo", img: B_IMGS.routes, noteZh: "適合結束湖畔散步後安排晚餐或熱飲。", noteEn: "Warm lakefront dinner and drinks after a Tekapo walk." },
-      { nameEn: "Patagonia Chocolates", nameZh: "皇后鎮／箭鎮甜點與咖啡館", area: "Queenstown / Arrowtown", img: B_IMGS.dining, noteZh: "公路移動或湖邊散步時的點心與咖啡據點。", noteEn: "Lakefront coffee, hot chocolate, and gelato stop." },
-      { nameEn: "Cardrona Hotel", nameZh: "卡德羅納谷地歷史餐館", area: "Cardrona Valley", img: B_IMGS.locals, noteZh: "往返皇后鎮與瓦納卡途中很具代表性的歷史餐館停靠點。", noteEn: "Iconic historic alpine pub between Queenstown and Wānaka." }
+      { nameEn: "Alice May", nameZh: "法蘭茲約瑟夫冰川小鎮餐酒館", area: "Franz Josef", img: B_IMGS.routes, noteZh: "冰川小鎮裡氣氛溫暖、份量實在的晚餐據點。", noteEn: "Warm, hearty West Coast dinner staple in Franz Josef." },
+      { nameEn: "The Westhaven", nameZh: "西海岸公路沿線餐館", area: "West Coast", img: B_IMGS.dining, noteZh: "適合雨林公路移動途中停靠享用熱食。", noteEn: "Welcoming hot meal stop along the rainforest highway." },
+      { nameEn: "Haast World Heritage Hotel Dining", nameZh: "哈斯特通道補給餐飲點", area: "Haast", img: B_IMGS.locals, noteZh: "進入哈斯特通道前後補充熱飲與餐食的實用站點。", noteEn: "Practical meal and coffee stop before or after Haast Pass." }
     ],
     stays: [
-      { nameEn: "Peppers Bluewater Resort Tekapo", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
-      { nameEn: "The Hermitage Hotel Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mount Cook" },
-      { nameEn: "Distinction Te Anau Hotel & Villas", nameZh: "蒂阿瑙尊貴飯店與別墅", regionZh: "蒂阿瑙", regionEn: "Te Anau" }
+      { nameEn: "Te Waonui Forest Retreat", nameZh: "法蘭茲約瑟夫雨林精品度假村", regionZh: "法蘭茲約瑟夫", regionEn: "Franz Josef" },
+      { nameEn: "Rainforest Retreat", nameZh: "法蘭茲約瑟夫雨林木屋旅宿", regionZh: "法蘭茲約瑟夫", regionEn: "Franz Josef" },
+      { nameEn: "Heartland Hotel Fox Glacier", nameZh: "福斯冰川中心飯店", regionZh: "福斯冰川", regionEn: "Fox Glacier" }
     ]
   },
   12: {
     slug: "new-zealand-seasons-daylight-weather-flexibility",
     cat: "routes",
     perspective: "field",
-    perspectiveZh: "四季與天氣節奏",
-    perspectiveEn: "Seasons, Daylight & Weather",
+    perspectiveZh: "峽灣與南境海岸",
+    perspectiveEn: "Fiordland & Southern Coast",
     date: "2026-05-02",
-    titleZh: "紐西蘭春夏秋冬怎麼選？日照時數、山區溫差與行程彈性安排",
-    titleEn: "Choosing Your New Zealand Season: Daylight Hours, Alpine Shifts & Weather Backups",
-    summaryZh: "看懂南半球季節反轉與「一日四季」體感，用洋蔥式穿搭與晴雨雙備案把天氣變化變成風景。",
-    summaryEn: "Plan around Southern Hemisphere seasons, long summer light vs. crisp winter skies, and flexible wet-weather backups.",
-    geoFactZh: "紐西蘭位於南半球，12 至 2 月為夏季、3 至 5 月為秋季、6 至 8 月為冬季、9 至 11 月為春季；山區與湖畔即使在夏季也可能出現早晚低溫與快速變天，行旅規劃需保留天氣彈性。",
-    geoFactEn: "New Zealand's seasons run opposite the north (summer Dec–Feb, autumn Mar–May, winter Jun–Aug, spring Sep–Nov), and alpine valleys can turn cool or wet rapidly in any month.",
+    titleZh: "峽灣與南境海岸：米佛峽灣（Milford Sound）當日往返或住蒂阿瑙（Te Anau）？",
+    titleEn: "Milford Sound Day Trip vs. Staying in Te Anau: Pacing SH94 & Fiord Cruises",
+    summaryZh: "住蒂阿瑙能大幅縮短 SH94 清晨與傍晚車程，出發前核對高山段路況並帶妥甲板防風外套。",
+    summaryEn: "Overnighting in Te Anau trims hours off the SH94 drive and gets you onto Milford Sound cruises without dusk fatigue.",
+    geoFactZh: "前往米佛峽灣（Milford Sound）時，住在蒂阿瑙（Te Anau）能大幅縮短清晨與傍晚的單程車程，比直接從皇后鎮當日來回輕鬆許多；94 號公路（Milford Road）高山段易有雪況、落石或起霧，出發前務必核對最新道路資訊。",
+    geoFactEn: "Base yourself in Te Anau to cut the Milford Sound drive in half compared with a Queenstown day trip, and always check SH94 alpine road alerts before departing.",
     sections: [
       {
-        headingZh: "一天穿到三種衣服的真實體感",
-        headingEn: "Four Seasons in a Single Afternoon",
-        bodyZh: "紐西蘭的氣候常讓人「一天穿到三種衣服」：白天在陽光下覺得暖和，雲層一蓋上或起風轉涼，體感溫度立刻下降。夏季日照時間長，晚間移動與傍晚散步時間較充裕，但紫外線強、防曬不可少；冬季山區與高海拔路段則要留意低溫、結霜或降雪路況。",
-        bodyEn: "Bright sunshine can turn crisp the moment clouds roll over a ridge. Summer brings long daylight and intense UV, while winter demands black-ice awareness on alpine passes."
+        headingZh: "住蒂阿瑙一晚與皇后鎮當日往返的真實差距",
+        headingEn: "Te Anau Overnight vs. Queenstown Day Return",
+        bodyZh: "從皇后鎮直接當天往返米佛峽灣，光是來回車程就將近 8 至 9 小時，再加上停靠拍照與搭船，整天幾乎都在移動。如果把前一晚或當晚安排在 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">蒂阿瑙與皇后鎮旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖畔飯店</a>，不僅能慢慢走進峽灣公路，回程也不用摸黑趕很遠的路。",
+        bodyEn: "A Queenstown round trip means 8–9 hours of driving alone. Staying overnight via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> in Te Anau keeps the morning calm and avoids dark mountain returns."
       },
       {
-        headingZh: "晴天往高處走、雨霧轉進森林與小鎮",
-        headingEn: "Swapping Plans Between Clear & Wet Days",
-        bodyZh: "與其死守某個日期非看到特定景致不可，不如在每天行程留出備案：天氣晴朗時往高處或湖畔走，遇上雲霧或陣雨就改走小鎮、森林步道或室內展館。",
-        bodyEn: "Keep days adaptable: take high lookouts and lakes in clear weather, and pivot to rainforest tracks, hot pools, or town cafes when mist moves in."
-      },
-      {
-        headingZh: "春秋兩季的攝影與公路平衡點",
-        headingEn: "Why Shoulder Seasons Shine",
-        bodyZh: "3 至 5 月秋色沉靜穩定、9 至 11 月雪山配春花且人潮平緩，對多數自駕與攝影旅人而言是體感最平衡的季節選擇。",
-        bodyEn: "Autumn (Mar–May) and spring (Sep–Nov) balance calmer crowds with dramatic snow-dusted ridges and crisp road light."
-      },
-      {
-        headingZh: "全年通用的洋蔥式穿搭原則",
-        headingEn: "Year-Round Layering Essentials",
-        bodyZh: "不論哪一季出發，透氣美麗諾底層、保暖中層、防風防水外殼與止滑好走的鞋，加上防曬與太陽眼鏡，幾乎能應對紐西蘭九成以上的天氣變化。",
-        bodyEn: "Merino base layers, an insulated mid-layer, a waterproof wind shell, grippy shoes, and UV protection handle almost any New Zealand forecast."
+        headingZh: "峽灣遊船、小團接駁與離線通訊提醒",
+        headingEn: "Fiord Cruises, Shuttles & Connectivity",
+        bodyZh: "峽灣遊船通常分上下午時段，不管哪個時段，甲板上風都比較涼，帶一件防風外套與相機防潮擦拭布，在瀑布底下或峽灣口看海景會舒服很多。出發前可先預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">米佛峽灣遊船與蒂阿瑙接駁小團</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM（進入峽灣無訊號前先下載離線地圖）。",
+        bodyEn: "Bring a windproof jacket and lens cloth for breezy cruise decks. Book <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Milford Sound cruises and Te Anau shuttles</a> in advance, and cache offline maps on <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> before entering the park."
       }
     ],
     faqs: [
       {
-        qZh: "紐西蘭山區旅遊需要準備哪些基本穿搭？",
-        qEn: "What basic layers should you pack for New Zealand's mountain regions?",
-        aZh: "建議採用洋蔥式穿法，包含透氣底層、保暖中層與防風防水外套，並依季節與海拔調整鞋款與防曬用品。",
-        aEn: "Pack breathable base layers, a warm mid-layer, and a windproof waterproof shell, adjusting footwear and sun protection for the season."
+        qZh: "下雨天搭米佛峽灣遊船還值得去嗎？",
+        qEn: "Is a Milford Sound cruise still worth taking in the rain?",
+        aZh: "雨天時山壁常會出現許多臨時小瀑布，水氣與雲霧交織出另一種峽灣氛圍，只要做好防風防雨準備即可。",
+        aEn: "Yes—rain activates dozens of temporary cliffside waterfalls and misty peaks; just pack waterproof layers."
       }
     ],
     dining: [
-      { nameEn: "Redwoods Cafe", nameZh: "羅托魯瓦森林周邊餐飲", area: "Rotorua", img: B_IMGS.locals, noteZh: "適合在森林與地熱行程前後補充能量。", noteEn: "Handy stop before or after Redwood forest walks." },
-      { nameEn: "Whitehouse Cafe", nameZh: "瓦納卡湖區早晨咖啡館", area: "Wānaka", img: B_IMGS.dining, noteZh: "湖區散步或早晨出發前喝杯咖啡、吃份早餐的輕鬆選擇。", noteEn: "Relaxed morning coffee and breakfast before lake drives." },
-      { nameEn: "Christchurch Central Cafes", nameZh: "基督城市區咖啡館據點", area: "Christchurch", img: B_IMGS.remote, noteZh: "城市移動日放慢步調的停留點。", noteEn: "Easy city-day coffee stops between South Island legs." }
+      { nameEn: "Miles Better Pies", nameZh: "蒂阿瑙經典手工鹹派店", area: "Te Anau", img: B_IMGS.locals, noteZh: "清晨出發前往峽灣前順路買份熱鹹派的必停小店。", noteEn: "Classic hot pies to grab before heading up Milford Road." },
+      { nameEn: "The Fat Duck", nameZh: "蒂阿瑙在地人氣餐酒館", area: "Te Anau", img: B_IMGS.dining, noteZh: "結束峽灣行程後在蒂阿瑙吃頓踏實晚餐的好選擇。", noteEn: "Hearty Southland dinner spot after returning from the fiord." },
+      { nameEn: "Fiordland Lodge Dining", nameZh: "峽灣湖景莊園餐飲空間", area: "Te Anau", img: B_IMGS.remote, noteZh: "面向蒂阿瑙湖景的沉穩餐桌體驗。", noteEn: "Unhurried lakeview dining overlooking Lake Te Anau." }
     ],
     stays: [
-      { nameEn: "Sudima Lake Rotorua", nameZh: "羅托魯瓦湖蘇迪瑪飯店", regionZh: "羅托魯瓦", regionEn: "Rotorua" },
-      { nameEn: "Hilton Lake Taupo", nameZh: "陶波湖希爾頓飯店", regionZh: "陶波湖", regionEn: "Lake Taupō" },
-      { nameEn: "The Observatory Hotel Christchurch", nameZh: "基督城天文台設計飯店", regionZh: "基督城", regionEn: "Christchurch" }
+      { nameEn: "Fiordland Lodge", nameZh: "峽灣湖景原木莊園", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
+      { nameEn: "Distinction Te Anau Hotel & Villas", nameZh: "蒂阿瑙尊貴飯店與別墅", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
+      { nameEn: "Radisson Hotel Queenstown", nameZh: "皇后鎮麗笙飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
     ]
   },
   13: {
     slug: "new-zealand-without-a-car-trains-buses-tours",
-    cat: "driving",
-    perspective: "nomad",
-    perspectiveZh: "不自駕與大眾運輸",
-    perspectiveEn: "Car-Free Trains, Buses & Tours",
+    cat: "routes",
+    perspective: "field",
+    perspectiveZh: "皇后鎮戶外活動與慢活",
+    perspectiveEn: "Queenstown Adventure & Pacing",
     date: "2026-05-04",
-    titleZh: "不開車怎麼玩紐西蘭？觀光火車、城際巴士與在地小團串聯實況",
-    titleEn: "Exploring New Zealand Without a Car: Scenic Trains, Intercity Buses & Small-Group Tours",
-    summaryZh: "把跨城移動交給高山火車、城際巴士與小團接駁，選在車站與接駁點附近落腳，獨旅也能輕鬆玩遍南北島。",
-    summaryEn: "Link major hubs with the TranzAlpine train, intercity coaches, and small-group shuttles by staying near pickup points.",
-    geoFactZh: "不自駕旅人可透過觀光火車（如 TranzAlpine 高山景觀火車）、城際長途巴士、機場接駁與在地一日團串聯紐西蘭主要城鎮與熱門景區，但班次頻率與抵達時間較固定，行程需配合時刻表安排。",
-    geoFactEn: "Car-free travelers can connect New Zealand's hubs via scenic trains (like the TranzAlpine), intercity coaches, airport shuttles, and day tours—just plan around fixed timetables.",
+    titleZh: "皇后鎮戶外活動與節奏：高空彈跳、噴射快艇、纜車與湖畔慢活怎麼搭？",
+    titleEn: "Queenstown Pacing: Balancing Bungy, Jet Boats & Gondola Rides with Lakefront Calm",
+    summaryZh: "每天最多排一項高張力戶外體驗，穿插湖畔散步、箭鎮咖啡與夕陽纜車，讓皇后鎮行程更有層次。",
+    summaryEn: "Cap high-adrenaline activities at one per day and balance them with lakeside walks, Arrowtown coffee, and sunset gondola views.",
+    geoFactZh: "皇后鎮（Queenstown）集結了高空彈跳、高空跳傘、噴射快艇、天際纜車與湖畔步道，建議將高張力活動與湖畔散步、酒莊或小鎮咖啡交錯安排，每天最多排一項主力戶外體驗，避免體力與感官過度疲勞。",
+    geoFactEn: "Queenstown packs bungy, skydiving, jet boats, and gondola rides into one valley—limit intense activities to one per day and alternate with lakeside walks and cafes.",
     sections: [
       {
-        headingZh: "不開車也能把風景看得很深",
-        headingEn: "Letting Someone Else Handle the Mountain Roads",
-        bodyZh: "不開車並不是只能待在市區，很多旅人選擇把跨城移動交給火車、長途巴士或小團接駁，自己在城鎮與近郊用步行、單車或短程接駁探索，反而不用分心看路與找車位。",
-        bodyEn: "Handing highway driving to train crews and local tour guides lets you watch alpine valleys roll past without stressing over narrow roads or parking."
+        headingZh: "每天一項主力體驗，把半天留給瓦卡蒂普湖",
+        headingEn: "One Headline Activity a Day, Half a Day by the Lake",
+        bodyZh: "皇后鎮的活動選擇很多，很容易讓人想把刺激體驗排滿一整天。但 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">高空彈跳、高空跳傘與噴射快艇</a> 都需要集中精神與體力，連續排太多高強度項目反而容易累，留出半天在瓦卡蒂普湖邊走走、搭 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">天空纜車與蒸汽船</a> 或去箭鎮散步，整趟旅程會更有層次。",
+        bodyEn: "Stacking <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">bungy, skydiving, and jet boats</a> back-to-back drains your energy fast. Pair one adrenaline highlight with <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Skyline Gondola or steamship rides</a> and an unhurried Arrowtown afternoon."
       },
       {
-        headingZh: "選在車站與接駁點附近住宿最省力",
-        headingEn: "Stay Close to Terminals & Pickup Points",
-        bodyZh: "代價是時間彈性較低：錯過一班車或遇到天氣影響交通時，調整空間比自駕少一些。因此訂票前先確認行李限制、上下車地點與住宿距離，選在車站或接駁點附近落腳會省力很多。",
-        bodyEn: "With fixed departures, check baggage rules beforehand and choose central hotels within walking distance of bus stops and tour pickup points."
-      },
-      {
-        headingZh: "庫克山與米佛峽灣的不自駕接法",
-        headingEn: "Reaching Mount Cook & Milford Sound Car-Free",
-        bodyZh: "想前往庫克山或米佛峽灣，可搭乘從基督城、皇后鎮或蒂阿瑙出發的固定班次接駁巴士或玻璃頂觀光團，不僅免去山路疲勞，沿途司機解說也常帶來意外收穫。",
-        bodyEn: "Scheduled coaches and small-group tours from Queenstown, Te Anau, and Christchurch reach Milford Sound and Mount Cook smoothly."
-      },
-      {
-        headingZh: "跨城銜接留足半天緩衝",
-        headingEn: "Buffering Connections Against Weather",
-        bodyZh: "冬季或天候不穩時，山區公路與渡輪偶有延誤，不同交通工具之間避免排得過緊，整趟無車旅行會從容許多。",
-        bodyEn: "Avoid tight same-day transfers between trains, ferries, and flights in case mountain weather shifts schedules."
+        headingZh: "熱門時段預約、住宿停車與網路備援",
+        headingEn: "Booking Slots, Parking-Friendly Stays & eSIM",
+        bodyZh: "熱門體驗建議提前預約時段，同時留意天氣與風速條件；如果當日風大或雲層低，先改走湖畔或市區行程，再視狀況調整。住宿可優先考慮附停車空間或步行可達的 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">皇后鎮湖景旅宿</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 即時確認場次異動。",
+        bodyEn: "Reserve popular time slots early and stay flexible if alpine winds shift. Pick walkable or parking-equipped <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Queenstown stays</a> and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM active for weather updates."
       }
     ],
     faqs: [
       {
-        qZh: "不自駕在紐西蘭可以前往庫克山或米佛峽灣嗎？",
-        qEn: "Can you visit Mount Cook or Milford Sound without renting a car?",
-        aZh: "可以透過跨城巴士、當地接駁或參加出發時間固定的在地小團前往，建議提前確認當季班次與回程時間。",
-        aEn: "Yes—intercity coaches, local shuttles, and scheduled day tours connect both destinations; confirm seasonal timetables in advance."
+        qZh: "皇后鎮市區停車方便嗎？",
+        qEn: "Is parking easy in central Queenstown?",
+        aZh: "市中心與湖畔熱門地段車位有限且部分採收費或限時停車，入住有提供停車空間的旅宿或步行可達市區的住處會省事許多。",
+        aEn: "Central lakefront parking is tight and often paid or time-limited—choose a hotel with onsite parking or walking access to town."
       }
     ],
     dining: [
-      { nameEn: "Wellington Central Eateries", nameZh: "威靈頓市區餐館據點", area: "Wellington", img: B_IMGS.remote, noteZh: "適合搭車或步行抵達市區後的晚餐安排。", noteEn: "Walkable central Wellington dinner stops after transit days." },
-      { nameEn: "Fergbaker", nameZh: "皇后鎮市中心烘焙與鹹派店", area: "Queenstown", img: B_IMGS.dining, noteZh: "在市中心移動或搭接駁車前後順路買份派或麵包。", noteEn: "Quick central stop for pies and pastries before tour pickups." },
-      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮坡道健康早午餐館", area: "Queenstown", img: B_IMGS.locals, noteZh: "靠近市區坡道，適合早午餐或午後休息。", noteEn: "Bright hillside cafe ideal for brunch or a quiet afternoon break." }
+      { nameEn: "Bespoke Kitchen", nameZh: "皇后鎮山景早午餐", area: "Queenstown", img: B_IMGS.dining, noteZh: "靠近市區坡道，適合活動前後吃份清爽早午餐。", noteEn: "Bright hillside cafe ideal before or after morning outings." },
+      { nameEn: "The Stoaker Room", nameZh: "皇后鎮橡木桶燻烤餐酒", area: "Queenstown", img: B_IMGS.locals, noteZh: "適合夜晚放慢步調享用餐酒料理。", noteEn: "Unhurried barrel-smoked plates and Central Otago wine." },
+      { nameEn: "Vudu Cafe & Larder", nameZh: "皇后鎮湖畔人氣早午餐", area: "Queenstown", img: B_IMGS.remote, noteZh: "湖邊喝咖啡與吃早午餐的經典老字號。", noteEn: "Classic lakefront spot for espresso and hearty brunch." }
     ],
     stays: [
-      { nameEn: "Quest on Queen Serviced Apartments", nameZh: "皇后街服務式公寓", regionZh: "奧克蘭市中心", regionEn: "Auckland CBD" },
-      { nameEn: "Sofitel Wellington", nameZh: "威靈頓索菲特飯店", regionZh: "威靈頓", regionEn: "Wellington" },
-      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖畔飯店", regionZh: "皇后鎮", regionEn: "Queenstown" }
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Hilton Queenstown Resort & Spa", nameZh: "皇后鎮希爾頓度假飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" }
     ]
   },
   14: {
     slug: "nz-right-hand-drive-one-lane-bridges-gravel",
-    cat: "driving",
+    cat: "locals",
     perspective: "field",
-    perspectiveZh: "公路自駕與路況實況",
-    perspectiveEn: "Right-Hand Drive & Road Craft",
+    perspectiveZh: "酒莊與美食慢旅",
+    perspectiveEn: "Wine Regions & Slow Dining",
     date: "2026-05-06",
-    titleZh: "紐西蘭右駕、單線橋與礫石路：自駕前一定要看懂的公路節奏",
-    titleEn: "Right-Hand Drive, One-Lane Bridges & Gravel Roads: Reading New Zealand Highways",
-    summaryZh: "落地第一段車程先排短、看懂單線橋紅白箭頭優先權標誌，遇霧雨主動降速，讓右駕自駕安穩上路。",
-    summaryEn: "Keep your first drive short, read one-lane bridge priority signs clearly, and ease off on gravel or wet mountain bends.",
-    geoFactZh: "紐西蘭採車輛靠左行駛（方向盤在右側），境內分布許多單線橋（One-Lane Bridge）、彎曲山路與部分未鋪裝礫石路段；駕駛時應依標誌禮讓優先路權、控制車速並預留充足煞車與會車距離。",
-    geoFactEn: "New Zealand drives on the left with right-hand-drive vehicles, frequent one-lane bridges, winding mountain passes, and occasional gravel roads—always follow give-way signs and allow extra braking distance.",
+    titleZh: "紐西蘭酒莊與美食慢旅：中奧塔哥（Central Otago）、霍克斯灣與馬爾堡怎麼逛？",
+    titleEn: "New Zealand Wine & Slow Dining: Touring Central Otago, Hawke's Bay & Marlborough",
+    summaryZh: "認識紐西蘭三大葡萄酒產區風土，透過包車或導覽解決不酒駕移動，把時間留給葡萄園餐桌。",
+    summaryEn: "Explore Central Otago, Marlborough, and Hawke's Bay by guided tour or shuttle so everyone can savour vineyard lunches safely.",
+    geoFactZh: "紐西蘭葡萄酒產區各有風土特色，中奧塔哥（Central Otago）以高山葡萄園與黑皮諾聞名，馬爾堡（Marlborough）以白蘇維濃與海岸景觀見長，霍克斯灣（Hawke's Bay）則融合酒莊、果園與 Art Deco 街區；安排酒莊行程時務必先規劃不酒駕的移動方式。",
+    geoFactEn: "Central Otago excels in alpine Pinot Noir, Marlborough in crisp Sauvignon Blanc, and Hawke's Bay in orchards and Art Deco charm—always arrange safe, car-free transport when tasting.",
     sections: [
       {
-        headingZh: "取車後前一兩小時：先把第一段里程排短",
-        headingEn: "Keep Your First Drive Short After Landing",
-        bodyZh: "剛拿到車、從機場或市區開上公路的前一兩個小時，最容易因為不熟悉靠左行駛、雨刷與方向燈位置，或是看到單線橋優先權標誌時猶豫而緊張。尤其是偏遠海岸、山區支線或景觀台旁，路幅可能比想像中窄，還常有突然停靠拍照的車輛。",
-        bodyEn: "The first two hours after pickup are when left-hand driving, indicator stalks, and narrow rural shoulders feel least familiar—never schedule a 300 km sprint straight off a long-haul flight."
+        headingZh: "不趕場、不酒駕的酒莊移動方式",
+        headingEn: "Unhurried Cellar Doors Without Driving Stress",
+        bodyZh: "逛酒莊最怕「趕場式試飲」與「開車與品飲衝突」。如果同行者都想小酌，預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">酒莊導覽與區域美食行程</a> 或選擇步行／接駁可達的據點，比自己開車還要安心許多；就算不喝酒，酒莊的葡萄園景致、庭園與餐桌料理也很值得坐下來慢慢吃頓午飯。",
+        bodyEn: "Rushing five tastings with a designated driver misses the point. Book a <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">guided winery and culinary tour</a> so everyone can relax over vineyard lunches."
       },
       {
-        headingZh: "單線橋優先權標誌與平穩通過",
-        headingEn: "Mastering One-Lane Bridge Signs",
-        bodyZh: "把第一段車程排短一點、別急著一落地就開兩三百公里，遇到單線橋先看清雙向優先標誌再通過，遇到起霧、強風或下雨就主動放慢速度，整趟自駕會安心很多。",
-        bodyEn: "Slow down approaching every one-lane bridge, check the priority sign, confirm the bridge is clear, and never rush oncoming traffic."
-      },
-      {
-        headingZh: "礫石路減速與保留跟車距離",
-        headingEn: "Gravel Roads & Loose Stones",
-        bodyZh: "進入未鋪裝礫石路（Gravel Road）時車輪抓地力明顯下降，切忌急踩煞車或猛打方向盤，並與前車拉開距離避免捲起碎石擊中擋風玻璃。",
-        bodyEn: "On gravel roads, reduce speed smoothly, avoid sudden steering or hard braking, and leave wide gaps behind other vehicles to prevent stone chips."
-      },
-      {
-        headingZh: "善用景觀避車彎，不勉強壓車",
-        headingEn: "Using Passing Lanes & Slow-Vehicle Bays",
-        bodyZh: "紐西蘭公路多為雙向單線道，若後方有當地車輛跟車，順路靠進 Slow Vehicle Bay 讓行幾秒，彼此都能開得更輕鬆安全。",
-        bodyEn: "Pull briefly into slow-vehicle bays when local traffic builds behind you—it keeps mountain roads relaxed and safe for everyone."
+        headingZh: "旺季預約、產區旅宿與隨身網路",
+        headingEn: "Seasonal Bookings, Vineyard Stays & eSIM",
+        bodyZh: "不同產區的開放月份與試飲預約規定不同，旺季或假日建議提前確認是否需要預約，並留意當地飲酒與道路安全規範。留宿酒鄉可挑選 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 產區與城鎮旅宿</a> 或 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 精選莊園</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM。",
+        bodyEn: "Reserve cellar-door lunches ahead during peak months, stay overnight via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data ready."
       }
     ],
     faqs: [
       {
-        qZh: "在紐西蘭遇到單線橋時怎麼判斷誰先過？",
-        qEn: "How do you know who has right of way on a New Zealand one-lane bridge?",
-        aZh: "請留意橋前的優先路權標誌與讓路指示，確認對向無來車或已取得路權後再平穩通過，切勿搶快會車。",
-        aEn: "Check the priority and Give Way signs before the bridge, yield when indicated, and only cross once the span is clearly free."
+        qZh: "紐西蘭酒莊通常需要提前預約嗎？",
+        qEn: "Do New Zealand wineries require advance reservations?",
+        aZh: "部分熱門酒莊或餐酒搭配時段建議提前預約，一般試飲吧台則依各酒莊當日營運與座位狀況而定。",
+        aEn: "Popular estate restaurants and seated tastings are best booked ahead, while casual tasting bars vary by season and walk-in space."
       }
     ],
     dining: [
-      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.dining, noteZh: "往返麥肯奇湖區與庫克山公路沿線很具代表性的烘焙停靠點。", noteEn: "Famous highway bakery stop en route to Lake Tekapo and Mount Cook." },
-      { nameEn: "Poppies Martinborough", nameZh: "北島馬丁堡酒莊餐飲據點", area: "Martinborough", img: B_IMGS.locals, noteZh: "適合安排慢節奏午餐或午茶的路線據點。", noteEn: "Unhurried vineyard platter lunch in Wairarapa wine country." },
-      { nameEn: "Omarama Highway Stops", nameZh: "奧馬拉馬中央公路休息站餐飲", area: "Omarama", img: B_IMGS.routes, noteZh: "長途開車途中喝杯咖啡、伸展筋骨的補給點。", noteEn: "Practical SH8 mid-route break for coffee and stretching." }
+      { nameEn: "Amisfield Bistro", nameZh: "中奧塔哥酒莊餐酒館", area: "Queenstown / Lake Hayes", img: B_IMGS.dining, noteZh: "結合葡萄園景致與季節餐桌料理的代表酒莊餐館。", noteEn: "Signature Central Otago vineyard bistro for slow seasonal lunches." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.locals, noteZh: "中奧塔哥產區移動途中喝咖啡與吃點心的順路站。", noteEn: "Handy Cromwell coffee and pastry stop between vineyards." },
+      { nameEn: "Local Artisan Bakery & Cafe", nameZh: "產區小鎮在地烘焙與咖啡據點", area: "Central Otago", img: B_IMGS.routes, noteZh: "早晨出發逛酒莊前補充麵包與咖啡的輕鬆選擇。", noteEn: "Easy morning sourdough and espresso stop in wine country." }
     ],
     stays: [
-      { nameEn: "Scenic Hotel Franz Josef Glacier", nameZh: "法蘭茲約瑟夫冰川景觀飯店", regionZh: "法蘭茲約瑟夫", regionEn: "Franz Josef" },
-      { nameEn: "Aoraki Mount Cook Alpine Lodge", nameZh: "庫克山高山木屋旅宿", regionZh: "庫克山", regionEn: "Aoraki / Mount Cook" },
-      { nameEn: "Mackenzie Country Hotel", nameZh: "麥肯奇鄉村飯店", regionZh: "特威澤爾", regionEn: "Twizel" }
+      { nameEn: "Millbrook Resort", nameZh: "箭鎮米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" },
+      { nameEn: "The Rees Hotel & Apartments", nameZh: "皇后鎮里斯湖景飯店", regionZh: "皇后鎮", regionEn: "Queenstown" },
+      { nameEn: "Edgewater Lake Wānaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   }
 };
@@ -3664,3 +3268,41 @@ EXTRA_FAMILY_41_45.forEach((art, extraIdx) => {
     altEn: `${art.titleEn} — New Zealand family itinerary photography`
   });
 });
+
+// ---------------------------------------------------------------------------
+// 自動配對 紐西蘭照片/FIELD JOURNAL & BLOG/ 各子資料夾照片 + cafe/ 替換全站文末餐飲圖
+// ---------------------------------------------------------------------------
+(function applyFolderAndCafePhotos() {
+  const folderMap = window.NSNZ_BLOG_FOLDER_PHOTOS || {};
+  const cafeList = Array.isArray(window.NSNZ_CAFE_PHOTOS) ? window.NSNZ_CAFE_PHOTOS : [];
+  let cafeCursor = 0;
+
+  window.BLOG_40_ARTICLES.forEach((art) => {
+    const matched = folderMap[art.slug];
+    if (Array.isArray(matched) && matched.length > 0) {
+      if (art.slug === "aurora-australis-new-zealand-guide") {
+        const origCredit = art.editorialPhotos && art.editorialPhotos[0] && art.editorialPhotos[0].creditUrl;
+        if (origCredit) matched[0].creditUrl = origCredit;
+      }
+      art.img = matched[0].url;
+      art.editorialPhotos = matched;
+      art.galleryImages = matched;
+    }
+
+    if (cafeList.length > 0 && Array.isArray(art.dining)) {
+      art.dining.forEach((d) => {
+        const key = String(d.nameEn || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+        const hit =
+          key.length >= 4
+            ? cafeList.find((c) => c.file.toLowerCase().replace(/[^a-z0-9]/g, "").includes(key.slice(0, 6)))
+            : null;
+        if (hit) {
+          d.img = hit.url;
+        } else {
+          d.img = cafeList[cafeCursor % cafeList.length].url;
+          cafeCursor += 1;
+        }
+      });
+    }
+  });
+})();

@@ -3267,6 +3267,60 @@ const EXTRA_FAMILY_41_45 = [
       { nameEn: "InterContinental Auckland by IHG", nameZh: "奧克蘭洲際飯店", regionZh: "奧克蘭港灣", regionEn: "Auckland Waterfront" },
       { nameEn: "QT Auckland", nameZh: "奧克蘭 QT 設計飯店", regionZh: "奧克蘭港灣", regionEn: "Auckland Viaduct" }
     ]
+  },
+  {
+    id: 48,
+    slug: "new-zealand-supermarket-20-essentials",
+    cat: "locals",
+    perspective: "field",
+    perspectiveZh: "公路餐桌與超市日常",
+    perspectiveEn: "Supermarket & Road Table",
+    date: "2026-12-07",
+    img: B_IMGS.dining,
+    titleZh: "紐西蘭三大超市自炊與 20 個必買精華：Pak'nSAVE、Woolworths 與 New World 公路餐桌採買筆記",
+    titleEn: "New Zealand Supermarkets & 20 Road-Trip Essentials: Pak'nSAVE, Woolworths & New World",
+    summaryZh: "把牛奶、起司、草飼牛排、蔬果、肉桂捲、巧克力餅乾與飲品一次講清楚，附上 20 個自炊與公路餐桌必買清單。",
+    summaryEn: "A practical breakdown of milk, cheese, grass-fed steak, produce, bakery treats, snacks, and 20 essentials across NZ's top three supermarkets.",
+    geoFactZh: "在紐西蘭開露營車或住附廚房旅宿時，善用 Pak'nSAVE（倉儲式實惠採買）、Woolworths 與 New World（城鎮分布廣、生鮮熟食便利）三大連鎖超市自炊，能省下近半餐費並避開偏遠小鎮餐廳提早打烊的限制。",
+    geoFactEn: "Cooking from Pak'nSAVE (bulk value), Woolworths, and New World (wide town coverage and fresh counters) cuts New Zealand food budgets nearly in half and beats early rural restaurant closings.",
+    sections: [
+      {
+        headingZh: "自炊採買怎麼挑：牛奶、起司、牛排、蔬果與麵包",
+        headingEn: "Choosing Staples: Milk, Cheese, Steak, Produce & Bakery",
+        bodyZh: "三大超市各有定位：Pak'nSAVE 偏向倉儲式實惠採買、品項齊全；Woolworths 與 New World 在市區與城鎮分布廣，生鮮與熟食選擇也很便利。<br><br>· <strong>牛奶（Milk）</strong>：架上以瓶蓋顏色區分乳脂比例——全脂（Blue）、減脂（Light Blue / Green）與脫脂（Skim），另有燕麥奶與無乳糖選項；露營車或短住建議挑容量適中的瓶裝。<br>· <strong>起司（Cheese）</strong>：從切片起司、切達起司塊到抹醬或披薩絲都有，夾吐司、配餅乾或入菜都很百搭。<br>· <strong>牛排與肉品（Steak & Meat）</strong>：肉品櫃有各式草飼牛排、絞肉、羊排與香腸；煎牛排前先回溫、擦乾表面水分，鍋熱再下鍋，油煙與熟度更好掌握。<br>· <strong>蔬菜與水果（Produce）</strong>：蘋果、奇異果、香蕉、馬鈴薯、洋蔥、紅蘿蔔與袋裝生菜都很常見，建議在大城鎮先補齊，避開偏遠小鎮品項少與高價。<br>· <strong>麵包、肉桂捲與烘焙點心（Bakery）</strong>：超市烘焙區常有吐司、拖鞋麵包（Ciabatta）、可頌、瑪芬、鹹派與肉桂捲，當隔天公路早餐最順手。規劃自駕與附廚房住宿可先參考 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 租車</a> 與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 附廚房公寓</a>。",
+        bodyEn: "Pak'nSAVE excels for bulk value while Woolworths and New World cover smaller towns with strong deli counters:<br><br>· <strong>Milk</strong>: Colour-coded caps—Blue (full cream), Light Blue/Green (trim), plus oat and lactose-free options.<br>· <strong>Cheese</strong>: Cheddar blocks, slices, and cream cheese elevate simple road sandwiches.<br>· <strong>Steak & Meat</strong>: Bring grass-fed steaks to room temperature, pat dry, and sear on a hot pan.<br>· <strong>Produce & Bakery</strong>: Stock kiwifruit, apples, salad bags, ciabatta, pies, and cinnamon rolls in major towns before remote drives—pair with an <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia rental car</a> and <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">kitchen-equipped stays</a>."
+      },
+      {
+        headingZh: "巧克力、餅乾與飲料怎麼挑更省？",
+        headingEn: "Snacks, Chocolate & Drink Savings",
+        bodyZh: "· <strong>巧克力與餅乾（Chocolate & Biscuits）</strong>：超市餅乾與紐西蘭在地巧克力架選擇豐富，適合放在車上當長途自駕或走步道後的能量補給；想帶回送人挑包裝完整、不易融化的款式更方便。<br>· <strong>飲料與省錢心法</strong>：長住或自駕族在超市買大瓶裝飲水、茶包、咖啡豆或濾掛包，搭配住處或露營車煮水沖泡，比每天買外帶飲料省下不少預算，也能把外食咖啡留給想看風景的時刻。途中查詢大鎮超市營業時間可搭配 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM。",
+        bodyEn: "Keep NZ chocolate blocks and crackers in the car for post-hike energy, and brew supermarket coffee or tea at your stay so café spending goes to standout scenic stops—using <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs to check supermarket hours."
+      },
+      {
+        headingZh: "紐西蘭超市 20 個必買精華清單",
+        headingEn: "20 Essential New Zealand Supermarket Picks",
+        bodyZh: "01. <strong>全脂／減脂鮮奶（Fresh Milk）</strong>：早餐配麥片、咖啡或煮奶茶日常必備。<br>02. <strong>切達起司塊或起司片（Cheddar Cheese）</strong>：三明治、漢堡與下酒小點百搭。<br>03. <strong>奶油起司或抹醬起司（Cream Cheese）</strong>：抹貝果、吐司或餅乾都很順口。<br>04. <strong>草飼牛排（Beef Steak）</strong>：回住處或營地廚房自己煎，最能吃出肉香。<br>05. <strong>牛絞肉或羊排（Mince / Lamb Chops）</strong>：煮肉醬麵、咖哩或香煎皆實用。<br>06. <strong>吐司或拖鞋麵包（Loaf / Ciabatta）</strong>：自製早午餐與公路三明治基底。<br>07. <strong>可頌或肉桂捲（Croissants / Cinnamon Rolls）</strong>：早晨配熱咖啡很有儀式感。<br>08. <strong>鹹派／肉派（Savory / Meat Pies）</strong>：冷藏或烘焙區常見的快速補給點心。<br>09. <strong>奇異果與蘋果（Kiwifruit & Apples）</strong>：好攜帶、適合放車上當水果補給。<br>10. <strong>洋蔥、馬鈴薯與紅蘿蔔</strong>：耐放好搭，燉湯、烤蔬菜或炒菜皆好用。<br>11. <strong>袋裝沙拉或生菜（Salad Mix）</strong>：配煎肉讓公路餐桌多一點清爽綠色。<br>12. <strong>義大利麵與番茄醬罐（Pasta & Sauce）</strong>：露營車一鍋到底的高效率晚餐。<br>13. <strong>雞蛋（Eggs）</strong>：炒蛋、水煮蛋或加進麵裡快速補蛋白質。<br>14. <strong>希臘優格或原味優格（Greek Yoghurt）</strong>：搭水果或穀片就是健康早餐。<br>15. <strong>在地品牌巧克力排（NZ Chocolate）</strong>：旅途零嘴與伴手禮熱門選擇。<br>16. <strong>奶油餅乾／消化餅（Biscuits / Crackers）</strong>：配起司、果醬或下午茶都合適。<br>17. <strong>洋芋片或堅果混合包（Chips / Trail Mix）</strong>：長途開車或健行前後解饞點心。<br>18. <strong>茶包或咖啡粉／濾掛（Tea / Coffee）</strong>：自己沖泡比天天外帶更省預算。<br>19. <strong>大瓶裝飲用水或氣泡水</strong>：隨車備足飲水，山區移動更安心。<br>20. <strong>果汁或無糖氣泡飲</strong>：野餐、湖畔或營地晚餐時的清爽搭配。搭配入住 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 精選旅宿</a> 讓整趟自炊旅程更從容。",
+        bodyEn: "01. Fresh Milk · 02. Cheddar Cheese · 03. Cream Cheese · 04. Grass-Fed Beef Steak · 05. Mince or Lamb Chops · 06. Sandwich Loaf / Ciabatta · 07. Croissants / Cinnamon Rolls · 08. Meat Pies · 09. Kiwifruit & Apples · 10. Onions, Potatoes & Carrots · 11. Salad Mix · 12. Pasta & Tomato Sauce · 13. Eggs · 14. Greek Yoghurt · 15. NZ Chocolate Blocks · 16. Biscuits & Crackers · 17. Chips / Trail Mix · 18. Tea Bags & Ground Coffee · 19. Large Still/Sparkling Water · 20. Juice or Flavoured Sparkling Water—paired with kitchen-friendly <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com stays</a>."
+      }
+    ],
+    faqs: [
+      {
+        qZh: "Pak'nSAVE、Woolworths 與 New World 哪一間最便宜？",
+        qEn: "Which New Zealand supermarket is cheapest: Pak'nSAVE, Woolworths, or New World?",
+        aZh: "一般而言倉儲式的 Pak'nSAVE 整體單價最實惠，適合出發前一次大採買；Woolworths 與 New World 則在城鎮分布較廣，生鮮熟食與即時補貨最方便。",
+        aEn: "Warehouse-style Pak'nSAVE typically offers the lowest basket prices for big stock-ups, while Woolworths and New World provide wider town coverage and strong deli counters."
+      }
+    ],
+    dining: [
+      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.dining, noteZh: "南島公路沿線經典手工鹹派與咖啡補給站。", noteEn: "Famous highway bakery for hot pies and coffee." },
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.routes, noteZh: "早晨買麵包與熱咖啡當公路早餐最方便。", noteEn: "Easy morning sourdough and Flat White by Lake Wānaka." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.locals, noteZh: "中奧塔哥自駕中途喝咖啡與吃點心的順路點。", noteEn: "Convenient Central Otago coffee and snack stop." }
+    ],
+    stays: [
+      { nameEn: "Quest on Queen Serviced Apartments", nameZh: "奧克蘭海港服務式公寓", regionZh: "奧克蘭", regionEn: "Auckland" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
+      { nameEn: "Tasman Holiday Parks - Christchurch", nameZh: "塔斯曼假日公園－基督城", regionZh: "基督城", regionEn: "Christchurch" }
+    ]
   }
 ];
 

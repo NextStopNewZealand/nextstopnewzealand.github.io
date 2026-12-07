@@ -683,10 +683,10 @@
       .slice(0, 3)
       .map((st) => {
         const tripHref = window.resolveHotelTripUrl
-          ? window.resolveHotelTripUrl(st)
+          ? window.resolveHotelTripUrl("", st.nameEn || st.nameZh, st.regionEn || "")
           : "https://trip.tpk.lu/bOWMb12T";
-        const bookingHref = window.resolveAffiliateUrl
-          ? window.resolveAffiliateUrl("booking", st.bookingUrl, `${st.nameEn} ${st.regionEn}`)
+        const bookingHref = window.resolveHotelBookingUrl
+          ? window.resolveHotelBookingUrl("", st.nameEn || st.nameZh, st.regionEn || "")
           : "https://booking.tpk.lu/lxERA9sG";
 
         return `

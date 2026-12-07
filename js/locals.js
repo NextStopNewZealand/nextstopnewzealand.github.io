@@ -137,7 +137,7 @@
             const hotelKw = `${h.nameEn || h.nameZh}${h.townEn ? " " + h.townEn : ""} New Zealand`;
             const tripHref = `https://www.trip.com/hotels/list?locale=en-XX&curr=NZD&keyword=${encodeURIComponent(hotelKw)}&allianceid=1094387&SID=2209817&trip_sub1=locals_stay`;
             const bookingHref = window.resolveHotelBookingUrl
-              ? window.resolveHotelBookingUrl(h.bookingUrl || h.tpBookingUrl, h.nameEn || h.nameZh, h.townEn || "")
+              ? window.resolveHotelBookingUrl("", h.nameEn || h.nameZh, h.townEn || "")
               : "https://booking.tpk.lu/lxERA9sG";
 
             return `

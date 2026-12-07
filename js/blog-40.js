@@ -747,8 +747,8 @@
         const href = window.resolveNzEsimUrl ? window.resolveNzEsimUrl(p) : p.fallbackUrl;
         const btnClass =
           idx === 0
-            ? "inline-flex items-center px-5 py-2.5 rounded-none bg-white hover:bg-[#F5F6F5] text-[#141514] text-xs font-semibold tracking-wider whitespace-nowrap shrink-0 transition-colors"
-            : "inline-flex items-center px-5 py-2.5 rounded-none border border-white/80 text-white hover:bg-white hover:text-[#141514] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors";
+            ? "pb-0.5 border-b border-white/80 hover:border-white text-white text-xs sm:text-sm font-semibold tracking-[0.14em] whitespace-nowrap inline-flex items-center shrink-0 transition-colors"
+            : "pb-0.5 border-b border-white/50 hover:border-white text-white/90 hover:text-white text-xs sm:text-sm font-medium tracking-[0.14em] whitespace-nowrap inline-flex items-center shrink-0 transition-colors";
         return `<a href="${href}" target="_blank" rel="noopener noreferrer" class="${btnClass}">${p.name}</a>`;
       })
       .join("");

@@ -1549,28 +1549,64 @@ const FEATURED_21_25_MAP = {
     titleEn: "Campervan Water, Power & Dump Station Flow: Essential First-Day Routine",
     summaryZh: "上路前熟悉淨水加注、電力連接與灰水黑水排放步驟，僅於合法排污站排放並養成順路補給習慣。",
     summaryEn: "Learn freshwater refills, power hookups, and legal dump station etiquette on day one for calm campervan travel.",
-    geoFactZh: "在紐西蘭駕駛露營車時，出發前應熟悉淨水加注、電力連接與灰水／黑水排放步驟，僅在合法指定的排污站（Dump Station）或營地設施排放廢水，並妥善處理垃圾與環境清潔，維持合法與環保的露營節奏。",
-    geoFactEn: "Before setting off in a New Zealand campervan, master freshwater filling, power hookups, and legal Dump Station procedures for grey and black water so every camp stay remains clean and compliant.",
+    geoFactZh: "在紐西蘭駕駛露營車時，第一天應熟悉淨水加注、240V 電力連接與生活電瓶監控、水泵開關，以及灰水與黑水在合法排污站（Dump Station）的操作順序；所有廢水皆須排入指定合法設施，嚴禁隨意傾倒於路邊、草地或自然水域，並養成看到順路補給站就提前處理的節奏，避免水箱見底或廢水快滿時才手忙腳亂。",
+    geoFactEn: "On day one in a New Zealand campervan, master freshwater filling, 240V shore-power hookups, house-battery monitoring, water-pump switches, and legal Dump Station routines for grey and black water—never empty waste roadside or near waterways, and top up or dump whenever passing convenient stations.",
     sections: [
       {
-        headingZh: "取車第一天先認清水管與面板位置",
-        headingEn: "Knowing Your Hoses & Panels on Day One",
-        bodyZh: "很多第一次開露營車的旅人，取車時聽完工作人員講解覺得都記住了，到了第一天晚上或第二天早上卻在營地旁卡住：不確定哪一條水管是加飲用水、哪一條是排灰水，或是遇到排污站前有車在排隊時不知道怎麼順暢操作。出發前透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 露營車與交通</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 車款比價</a> 挑選操作直覺的車型，現場再請店員實際示範一次最安心。",
-        bodyEn: "Many first-time drivers think they remember the depot briefing until they reach camp and hesitate over freshwater vs. grey-water hoses. Compare campervan layouts on <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> and record a quick walkthrough at pickup."
+        headingZh: "步驟一：取車當下先做五件事確認",
+        headingEn: "Step 1: Five Essentials to Verify Before Leaving the Depot",
+        bodyZh: "交車時打開手機錄影，請工作人員或自己親自確認五個位置與開關，到了營地才不會盲猜：第一，淨水加注孔（Fresh Water）與飲用水管、轉接頭收納位置；第二，水泵開關（Water Pump）位置，水龍頭沒水時先確認水泵是否已開啟；第三，控制面板（Control Panel）如何讀取淨水箱百分比、灰水箱水位與生活電瓶電量；第四，240V 外接電源線（Power Lead）長度、接頭與車身插座位置；第五，灰水排放閥門或拉桿位置，以及黑水馬桶卡匣如何抽出與鎖回。出發前可先透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 露營車與交通</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 交通與行程</a> 挑選介面直覺的車款。",
+        bodyEn: "Record a quick video at handover confirming five locations: the fresh-water inlet and drinking hose; the Water Pump switch (taps will not flow if it is off); the Control Panel for fresh/grey tank levels and house-battery voltage; the 240V shore-power lead and external socket; and the grey-water valve plus black-water cassette latch. Compare user-friendly campervan layouts beforehand via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>."
       },
       {
-        headingZh: "順路補給習慣、備援住宿與隨身網路",
-        headingEn: "Routine Top-Ups, Backup Stays & Mobile eSIM",
-        bodyZh: "實際上路後，養成「看到順路的補給站或營地設施就先看一眼水箱與廢水容量」的習慣，比等到水快沒了、廢水快滿了才到處找站點從容許多。操作排污站時保持耐心、注意腳下濕滑與衛生防護，用完把地面沖洗乾淨，也是對下一位使用者的體貼。若想中途休息或洗烘衣物，可搭配 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">營地周邊與備援住宿</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 查詢沿途合法排污站。",
-        bodyEn: "Check tank levels whenever you pass a town dump station instead of waiting until alarms flash, and rinse the pad cleanly afterward. Pair longer routes with <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">backup stays</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs to locate stations effortlessly."
+        headingZh: "步驟二：第一天怎麼加水？淨水補給的正確節奏",
+        headingEn: "Step 2: Freshwater Refills & Drinking Water Habits",
+        bodyZh: "將車停妥在靠近水源的合法位置並拉起手煞車，先用清水稍微沖洗水管接頭內側（尤其是剛取車或久未使用的水管），再將水管接上水源與車身淨水加注孔，打開水龍頭確認水流順暢，水位接近滿格時適時關水，避免溢流浪費。紐西蘭多數自來水品質良好，但部分偏遠營地或水箱若久放，飲用或煮水前可依現場標示判斷是否煮沸或自備瓶裝水；水箱不必每次都硬撐到滿載，剩約一半或經過順路補給點就補一些，車重與行程彈性都更好。",
+        bodyEn: "Park beside a marked drinking-water tap with the handbrake on, flush the hose end briefly, connect to the fresh-water inlet, and shut off the tap as the tank nears full. While most town tap water is potable, follow local signs in remote camps or boil water if unsure; topping up around half-full keeps vehicle weight and travel rhythm balanced."
+      },
+      {
+        headingZh: "步驟三：240V 外接電源、水泵與電瓶管理",
+        headingEn: "Step 3: 240V Hookup Order & Off-Grid Battery Care",
+        bodyZh: "插上營地 240V 電源時，先確認營位電源柱開關處於關閉狀態，把電源線先接上露營車車身插座並扣緊，再接上電源柱並開啟開關，最後進車內確認控制面板顯示已通電。拔除順序相反：先關閉電源柱開關並拔下電源柱端，再拔除車身插座並把電線捲好收妥，起步前務必繞車一圈確認電源線與水管都已收起。沒插電時，車載冰箱、照明、水泵與手機充電都在消耗生活電瓶，高瓦數吹風機或電熱水壺通常需接 240V 外接電才推得動，第一天先熟悉耗電節奏最穩妥。",
+        bodyEn: "For 240V shore power, ensure the camp bollard switch is off, plug into the campervan first, then connect to the bollard and switch on; confirm power on the interior panel. Unplug in reverse—switch off and disconnect the bollard first, then the van—and always walk around the vehicle before driving off. Off-grid, fridges, lights, and pumps draw down the house battery, while high-wattage hairdryers and kettles generally require 240V power."
+      },
+      {
+        headingZh: "步驟四：排污站（Dump Station）灰水與黑水操作順序",
+        headingEn: "Step 4: Dump Station Etiquette for Black & Grey Water",
+        bodyZh: "排污站（Dump Station）多設在城鎮公共設施區、服務區或營地內，操作時建議穿包鞋並備妥一次性手套與洗手用品。前方有車時耐心排隊，輪到自己時下車看清排污口位置再慢慢對準停妥。順序上先處理黑水（馬桶廢水）：依車款取出黑水箱或接妥排污管至黑水排放口，先開通氣閥平衡壓力再緩慢打開排放口避免噴濺，排空後用排污站專用沖洗水龍頭沖淨內部與管線（切記：此沖洗水龍頭嚴禁拿來加注淨水箱，必須嚴格分開），再加入適量分解除臭劑與少量清水。接著排放灰水（洗手台、淋浴與流理台廢水）：將灰水軟管對準地面灰水口，緩慢打開閥門排空後關閉收管。收尾時將排污口周圍地面沖淨並徹底洗手，所有廢水嚴禁排在路邊、草地、水溝或溪流旁。",
+        bodyEn: "Wear closed shoes and disposable gloves at public or camp Dump Stations. Wait your turn, align carefully, and empty black water (toilet cassette) first: open the vent valve to prevent splashing, drain smoothly, rinse using the dedicated non-potable rinse tap (never use this tap for fresh drinking water), and add chemical plus a splash of water. Next, connect the grey-water hose to the ground drain, open the valve until empty, then close and stow. Rinse the concrete pad clean and wash your hands thoroughly—never dump waste roadside or near streams."
+      },
+      {
+        headingZh: "步驟五：睡前 3 分鐘巡檢與沿線備援連結",
+        headingEn: "Step 5: Three-Minute Bedtime Check & Onward Resources",
+        bodyZh: "第一天結束前花三分鐘做最後巡檢：水泵開關與水龍頭是否關緊無滴漏；電源線、水管與排污管是否都已收妥未留在車外；窗戶、換氣扇、車門與遮光簾是否調好，垃圾是否封口收妥。若途中想安排營地周邊旅宿或備援住宿，可參考 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 旅宿</a> 與 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿</a>，步道與自然體驗可搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 體驗</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身行動上網，隨時查詢沿途合法排污站與補給點。",
+        bodyEn: "Before turning in on night one, do a quick three-minute check: water pump and taps off with no drips; power lead, water hose, and waste hose stowed; vents, locks, and blinds set, with rubbish sealed. For backup stays along your route check <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> and <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, browse <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide outdoor experiences</a>, and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data active to locate dump stations effortlessly."
       }
     ],
     faqs: [
       {
-        qZh: "露營車的廢水可以在一般路邊或自然溪流附近排放嗎？",
-        qEn: "Can campervan waste water be emptied roadside or near streams?",
-        aZh: "不可以，所有灰水與黑水都必須在合法指定的排污站或具備相應設施的營地排放，切勿隨意傾倒或污染水源與環境。",
-        aEn: "No—all grey and black water must be emptied strictly at designated public Dump Stations or equipped campsites."
+        qZh: "露營車第一天到營地，加水、接電與排污的先後順序有講究嗎？",
+        qEn: "Does the order of dumping, filling water, and hooking up power matter on day one?",
+        aZh: "通常建議先停妥車、確認水電與排污點位置；若到達時廢水箱已接近滿載或當天正好經過合法排污站（Dump Station），先完成排污與加水會最順暢，接著再依營位規則接上 240V 電源或使用車載電力。",
+        aEn: "Yes—park safely and locate each service point first. If tanks need attention or you pass a legal Dump Station on arrival, dump waste and refill fresh water before parking up and connecting 240V power."
+      },
+      {
+        qZh: "排污站（Dump Station）的水龍頭可以直接拿來幫露營車加飲用水嗎？",
+        qEn: "Can I use the tap at a Dump Station to fill my campervan's drinking water tank?",
+        aZh: "不行。排污站旁的水龍頭多半是用來沖洗黑水箱、排污管與排污口周圍環境的，切勿用來加注車內淨水箱，加水應使用標示清楚的飲用水與淨水補給點。",
+        aEn: "No. Dump Station taps are strictly for rinsing toilet cassettes, hoses, and the concrete pad—always use a separate, clearly signed potable fresh-water tap."
+      },
+      {
+        qZh: "露營車的灰水和黑水可以排在一般路邊、草地或溪流附近嗎？",
+        qEn: "Can campervan grey or black water be emptied roadside or near streams?",
+        aZh: "絕對不行。灰水與黑水都必須在合法指定的排污站或具備相應設施的營地排放，隨意傾倒不僅違反環保與地方規範，也可能面臨罰款並污染環境。",
+        aEn: "Never. Both grey and black water must be emptied strictly at legal public Dump Stations or equipped campgrounds to protect waterways and avoid heavy fines."
+      },
+      {
+        qZh: "什麼時候最適合去排污站（Dump Station）或加水？",
+        qEn: "When is the best time to visit a Dump Station or refill water?",
+        aZh: "建議把加水與排污排在看到順路站點、水箱剩約一半或廢水尚未滿載時順手處理，並盡量避開熱門營地早晨最集中的尖峰時段，能省去排隊與臨時找站的壓力。",
+        aEn: "Top up and dump whenever you pass a convenient town station around half-tank rather than waiting until full, and avoid the busy morning checkout rush at popular campgrounds."
       }
     ],
     dining: [

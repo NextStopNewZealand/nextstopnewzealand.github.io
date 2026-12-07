@@ -559,10 +559,6 @@
                 )
                 .join("")}
             </div>
-            <figcaption class="max-w-6xl mx-auto px-6 sm:px-8 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] text-[#5E6260]">
-              <span class="font-serif-editorial italic text-xs text-[#141514]">${isZh ? data.microZh : data.microEn}</span>
-              <span>${isZh ? data.captionZh : data.captionEn}</span>
-            </figcaption>
           </figure>`;
         return;
       }
@@ -571,10 +567,6 @@
           <div class="w-full h-[300px] sm:h-[420px] lg:h-[520px] overflow-hidden bg-[#141514] rounded-none">
             <img src="${data.img}" alt="${isZh ? data.altZh : data.altEn}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
           </div>
-          <figcaption class="max-w-6xl mx-auto px-6 sm:px-8 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] text-[#5E6260]">
-            <span class="font-serif-editorial italic text-xs text-[#141514]">${isZh ? data.microZh : data.microEn}</span>
-            <span>${isZh ? data.captionZh : data.captionEn}</span>
-          </figcaption>
         </figure>`;
     };
 

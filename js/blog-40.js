@@ -282,7 +282,7 @@
     // Auto-enrich unlinked high-intent keywords across all 47 articles (max 1 per keyword per article, never nesting inside existing <a>)
     const PL = window.NSNZ_PARTNER_LINKS || {
       booking: "https://booking.tpk.lu/lxERA9sG",
-      trip: "https://trip.tpk.lu/5lJiJcRC",
+      trip: "https://trip.tpk.lu/RTRN16G6",
       expedia: "https://expedia.tpk.lu/wUUxd1BI",
       getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
       airalo: "https://airalo.tpk.lu/6vcPZlFF",
@@ -549,7 +549,7 @@
       .map((st) => {
         const tripHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("trip_hotel", st.tripUrl, `${st.nameEn} ${st.regionEn}`)
-          : "https://trip.tpk.lu/5lJiJcRC";
+          : "https://trip.tpk.lu/RTRN16G6";
         const bookingHref = window.resolveAffiliateUrl
           ? window.resolveAffiliateUrl("booking", st.bookingUrl, `${st.nameEn} ${st.regionEn}`)
           : "https://booking.tpk.lu/lxERA9sG";
@@ -576,8 +576,8 @@
     // Module 3: Full-Bleed eSIM Banner + 4 Portals
     const esimPortals =
       (window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals) || [
-        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
-        { name: "Klook eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
+        { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/RTRN16G6" },
+        { name: "Klook eSIM", fallbackUrl: "https://trip.tpk.lu/RTRN16G6" },
         { name: "Airalo", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
         { name: "Saily", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" }
       ];
@@ -628,8 +628,8 @@
               ? (() => {
                   const lCfg = window.BLOG_LOUNGE_CONFIG || {};
                   const loungeHref = isZh
-                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/5lJiJcRC"
-                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/5lJiJcRC";
+                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/RTRN16G6"
+                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/RTRN16G6";
                   return `
                   <section class="bg-[#F5F6F5] border border-[#E2E4E3] p-6 sm:p-8 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                     <div class="space-y-1.5 max-w-xl">
@@ -653,8 +653,8 @@
             art.slug === "flights-compare"
               ? (() => {
                   const isAsia = activeFlightTab === "asia";
-                  const tripAsiaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "asia", currentLang) : "https://trip.tpk.lu/5lJiJcRC";
-                  const tripWestUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "western", currentLang) : "https://trip.tpk.lu/5lJiJcRC";
+                  const tripAsiaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "asia", currentLang) : "https://trip.tpk.lu/RTRN16G6";
+                  const tripWestUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("trip", "western", currentLang) : "https://trip.tpk.lu/RTRN16G6";
                   const expediaUrl = window.resolveFlightPartnerUrl ? window.resolveFlightPartnerUrl("expedia", "western", currentLang) : "https://expedia.tpk.lu/wUUxd1BI";
                   return `
                   <section class="pt-12 border-t border-[#141514]/20">

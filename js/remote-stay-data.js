@@ -544,8 +544,8 @@ window.REMOTE_ESIM = {
       descEn: "Clear daily and total data tiers managed alongside flights and stays.",
       ctaZh: "查看 Trip.com 方案",
       ctaEn: "Explore Trip.com eSIM",
-      urlZh: "https://trip.tpk.lu/5lJiJcRC",
-      urlEn: "https://trip.tpk.lu/5lJiJcRC"
+      urlZh: "https://trip.tpk.lu/RTRN16G6",
+      urlEn: "https://trip.tpk.lu/RTRN16G6"
     },
     {
       brand: "Klook eSIM",
@@ -555,8 +555,8 @@ window.REMOTE_ESIM = {
       descEn: "Instant QR activation with both New Zealand and NZ-Australia options.",
       ctaZh: "查看 Klook 方案",
       ctaEn: "Explore Klook eSIM",
-      urlZh: "https://trip.tpk.lu/5lJiJcRC",
-      urlEn: "https://trip.tpk.lu/5lJiJcRC"
+      urlZh: "https://trip.tpk.lu/RTRN16G6",
+      urlEn: "https://trip.tpk.lu/RTRN16G6"
     }
   ]
 };

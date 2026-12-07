@@ -96,7 +96,7 @@
       if (window.resolveHotelTripUrl) {
         return window.resolveHotelTripUrl(customTrip, hotel.nameEn, hotel.regionEn);
       }
-      return "https://trip.tpk.lu/5lJiJcRC";
+      return "https://trip.tpk.lu/RTRN16G6";
     }
     if (platform === "booking") {
       const customBooking = custom.bookingUrl || hotel.customBookingUrl || "";

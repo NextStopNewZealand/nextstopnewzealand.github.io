@@ -324,7 +324,7 @@
 
         const tripHref = window.resolveHotelTripUrl
           ? window.resolveHotelTripUrl(h.tripUrl || h.tpTripUrl, h.nameEn, h.regionEn || "")
-          : "https://trip.tpk.lu/5lJiJcRC";
+          : "https://trip.tpk.lu/RTRN16G6";
         const bookingHref = window.resolveHotelBookingUrl
           ? window.resolveHotelBookingUrl(h.bookingUrl || h.tpBookingUrl, h.nameEn, h.regionEn || "")
           : "https://booking.tpk.lu/lxERA9sG";

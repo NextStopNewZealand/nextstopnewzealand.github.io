@@ -166,7 +166,7 @@
         .map((l) => {
           const href = window.resolveFlightPartnerUrl
             ? window.resolveFlightPartnerUrl(l.provider, f.id, currentLang)
-            : "https://trip.tpk.lu/5lJiJcRC";
+            : "https://trip.tpk.lu/RTRN16G6";
           const cls = l.primary
             ? "inline-flex items-center px-4 py-2 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors"
             : "inline-flex items-center px-4 py-2 rounded-none bg-[#FFFFFF] border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-xs font-medium tracking-wider whitespace-nowrap shrink-0 transition-colors";

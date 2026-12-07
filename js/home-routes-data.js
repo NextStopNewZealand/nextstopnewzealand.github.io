@@ -93,8 +93,8 @@ window.HOME_SELF_DRIVE_PILLARS = [
     // 預留合作追蹤網址欄位（未填時自動帶入 New Zealand 租車／露營車備援網址）
     rentalLabelZh: "查詢租車與露營車",
     rentalLabelEn: "Browse Rentals",
-    rentalUrlZh: "https://trip.tpk.lu/5lJiJcRC",
-    rentalUrlEn: "https://trip.tpk.lu/5lJiJcRC"
+    rentalUrlZh: "https://trip.tpk.lu/RTRN16G6",
+    rentalUrlEn: "https://trip.tpk.lu/RTRN16G6"
   },
   {
     num: "03",
@@ -177,7 +177,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Peppers%20Bluewater%20Resort%20Tekapo.jpg",
     altZh: "紐西蘭蒂卡波湖畔景觀套房實景",
     altEn: "Lake Tekapo alpine resort room interior",
-    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tripUrl: "https://trip.tpk.lu/RTRN16G6",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -192,7 +192,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/The%20Hermitage%20Hotel%20Mount%20Cook.jpg",
     altZh: "紐西蘭庫克山國家公園雪山景觀旅宿",
     altEn: "Aoraki Mount Cook alpine lodge architecture",
-    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tripUrl: "https://trip.tpk.lu/RTRN16G6",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -207,7 +207,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/The%20Rees%20Hotel%20Queenstown.jpg",
     altZh: "紐西蘭皇后鎮湖畔現代設計套房",
     altEn: "Queenstown lakefront modern hotel suite",
-    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tripUrl: "https://trip.tpk.lu/RTRN16G6",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   },
@@ -222,7 +222,7 @@ window.HOME_ALPINE_STAYS = [
     img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/Hilton%20Queenstown%20Resort%20%26%20Spa%20.jpg",
     altZh: "紐西蘭瓦納卡湖畔木質景觀旅宿",
     altEn: "Lake Wānaka waterfront lodge surrounded by nature",
-    tripUrl: "https://trip.tpk.lu/5lJiJcRC",
+    tripUrl: "https://trip.tpk.lu/RTRN16G6",
     bookingUrl: "https://booking.tpk.lu/lxERA9sG",
     agodaUrl: "https://booking.tpk.lu/lxERA9sG"
   }
@@ -238,7 +238,7 @@ window.HOME_ALPINE_STAYS = [
 
   function resolveRouteTripUrl(r) {
     if (r.tripUrl && r.tripUrl.trim()) return r.tripUrl.trim();
-    return "https://trip.tpk.lu/5lJiJcRC";
+    return "https://trip.tpk.lu/RTRN16G6";
   }
 
   function renderHomeRoutes() {
@@ -331,7 +331,7 @@ window.HOME_ALPINE_STAYS = [
           ${
             item.rentalLabelZh
               ? `<div class="mt-3">
-                   <a href="${isZh ? item.rentalUrlZh || "https://trip.tpk.lu/5lJiJcRC" : item.rentalUrlEn || "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" class="editorial-link text-xs font-medium tracking-wider text-[#141514]">
+                   <a href="${isZh ? item.rentalUrlZh || "https://trip.tpk.lu/RTRN16G6" : item.rentalUrlEn || "https://trip.tpk.lu/RTRN16G6"}" target="_blank" rel="noopener noreferrer" class="editorial-link text-xs font-medium tracking-wider text-[#141514]">
                      ${isZh ? item.rentalLabelZh : item.rentalLabelEn}
                    </a>
                  </div>`
@@ -420,7 +420,7 @@ window.HOME_ALPINE_STAYS = [
     grid.innerHTML = window.HOME_ALPINE_STAYS.map((s) => {
       const tripHref = window.resolveHotelTripUrl
         ? window.resolveHotelTripUrl(s.tripUrl, s.nameEn, s.regionEn || "")
-        : "https://trip.tpk.lu/5lJiJcRC";
+        : "https://trip.tpk.lu/RTRN16G6";
       const bookingHref = window.resolveHotelBookingUrl
         ? window.resolveHotelBookingUrl(s.bookingUrl, s.nameEn, s.regionEn || "")
         : "https://booking.tpk.lu/lxERA9sG";

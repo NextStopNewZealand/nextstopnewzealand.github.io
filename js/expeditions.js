@@ -277,7 +277,7 @@
               <span>${themeLabel}</span>
             </div>
             <h3 class="font-serif-editorial text-xl font-semibold text-[#141514] leading-snug mb-2">
-              <a href="${(item.tripUrl && item.tripUrl.trim()) || "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" data-exp-ext="title" class="hover:underline underline-offset-4 transition-colors">${title}</a>
+              <a href="${(item.tripUrl && item.tripUrl.trim()) || "https://trip.tpk.lu/RTRN16G6"}" target="_blank" rel="noopener noreferrer" data-exp-ext="title" class="hover:underline underline-offset-4 transition-colors">${title}</a>
             </h3>
             <p class="text-sm text-[#5E6260] leading-relaxed mb-4">${note}</p>
 
@@ -298,7 +298,7 @@
 
           <!-- Dual-Platform Zero-Radius Buttons: Trip.com Priority / GetYourGuide Secondary -->
           <div class="pt-3.5 border-t border-[#E2E4E3] grid grid-cols-2 gap-2.5">
-            <a href="${(item.tripUrl && item.tripUrl.trim()) || "https://trip.tpk.lu/5lJiJcRC"}" target="_blank" rel="noopener noreferrer" data-exp-ext="trip" class="py-2 px-3 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-center text-xs font-medium tracking-wider whitespace-nowrap transition-colors">
+            <a href="${(item.tripUrl && item.tripUrl.trim()) || "https://trip.tpk.lu/RTRN16G6"}" target="_blank" rel="noopener noreferrer" data-exp-ext="trip" class="py-2 px-3 rounded-none bg-[#141514] hover:bg-[#2B2D2B] text-white text-center text-xs font-medium tracking-wider whitespace-nowrap transition-colors">
               Trip.com
             </a>
             <a href="${gygHref}" target="_blank" rel="noopener noreferrer" data-exp-ext="gyg" class="py-2 px-3 rounded-none border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-center text-xs font-medium tracking-wider whitespace-nowrap transition-colors">

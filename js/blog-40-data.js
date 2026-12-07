@@ -1473,51 +1473,69 @@ const FEATURED_21_25_MAP = {
     titleEn: "DOC Campsites vs. Holiday Parks: When to Save and When to Pay for Comfort",
     summaryZh: "用「兩晚 DOC 自然營地＋一晚假日公園」的交替節奏，平衡湖畔星空體驗與充電、熱水澡、洗衣的日常體力。",
     summaryEn: "Alternate two wilderness DOC nights with one powered Holiday Park stay to balance budget, batteries, and hot showers.",
-    geoFactZh: "紐西蘭保育部（DOC）營地多位於自然保護區或偏遠湖畔，收費親民但設施精簡；商業假日公園（Holiday Parks，如 TOP 10 或獨立營地）提供供電營位、衛浴、廚房與洗衣設備，適合需要充電、洗熱水澡或補齊物資的晚間停留。",
-    geoFactEn: "DOC campsites sit in scenic conservation areas with modest fees and basic facilities; commercial Holiday Parks (such as TOP 10) provide powered sites, hot showers, kitchens, and laundry for recharge nights.",
+    geoFactZh: "紐西蘭保育部（DOC）營地多位於自然保護區、森林或湖畔周邊，收費親民且環境單純但設施精簡；商業假日公園（Holiday Parks，如 TOP 10 或獨立營地）提供供電營位、衛浴、廚房與洗衣設備，適合需要充電、洗熱水澡或補齊物資的晚間停留。建議將 DOC 營地與假日公園交叉搭配，並留意當地露營與自給自足規範（含現行 Green Warrant 認證要求與各營地公告），不要在禁止區域隨意過夜。",
+    geoFactEn: "DOC campsites sit in conservation areas, forests, and lakeshores with modest fees and basic facilities; commercial Holiday Parks (such as TOP 10) provide powered sites, hot showers, kitchens, and laundry for recharge nights. Alternate both styles and always follow local freedom-camping rules, current Green Warrant certification requirements, and posted site notices.",
     sections: [
       {
-        headingZh: "別把每晚都壓到最低預算",
-        headingEn: "Why Pure Budget Camping Drains Energy",
-        bodyZh: "很多開露營車的人一開始想把每一晚都壓在最低預算，結果連續三天沒插電、冰箱與駐車暖氣電力吃緊，還要排隊等冷水或有限的衛浴，反而把體力耗在日常瑣事上。",
-        bodyEn: "Trying to minimize every single overnight fee often backfires: after three unpowered nights, fridge batteries and heaters run low, and daily chores eat into travel energy."
+        headingZh: "什麼時候省錢（選 DOC 保育部營地）？",
+        headingEn: "When to Save: Choosing DOC Conservation Campsites",
+        bodyZh: "想貼近自然、看星空或住在步道與湖岸起點旁時，DOC 營地往往就在森林、溪谷、湖泊或步道入口附近，夜晚光害少、環境安靜，特別適合早起走步道或享受安靜獨處的旅人。如果前一天已經充飽電、加滿淨水、排空廢水，當晚只想安靜睡一覺、隔天一早繼續推進，挑合適的 DOC 營地能有效控制預算。不過入住前要有真實心理準備：不少 DOC 營地沒有 240V 供電、沒有熱水淋浴甚至只有簡易廁所，且部分營地無手機訊號或對車長與自給自足規範有明確限制；天黑前抵達、自備足量飲水與照明、把垃圾依規定帶走，是住在 DOC 營地的基本功。",
+        bodyEn: "Choose DOC campsites when you want dark skies, forest quiet, or trailhead access for a modest fee—especially after a powered night when your battery is full, fresh water is topped up, and grey water is emptied. Go in prepared: many DOC sites lack 240V power, hot showers, or mobile coverage, and some enforce length or self-containment limits. Arrive before dusk with drinking water and headlamps, and pack out all rubbish."
       },
       {
-        headingZh: "DOC 營地的真正魅力與前提",
-        headingEn: "What Makes DOC Sites Special",
-        bodyZh: "DOC 營地的魅力在於推開門就是森林、湖岸或星空，但不少營地沒有供電甚至只有旱廁或簡易設施，天黑前抵達、自己帶足飲水與照明非常重要。",
-        bodyEn: "DOC camps place you right beside forest trails, lakeshores, and dark skies, though many lack power or flush toilets—arrive before dusk with drinking water and headlamps ready."
+        headingZh: "什麼時候該花錢買方便（選 Holiday Parks 假日公園）？",
+        headingEn: "When to Pay for Comfort: Holiday Parks & Recharge Nights",
+        bodyZh: "露營車的冰箱、照明、水泵與低溫時的駐車暖氣都在持續耗電，連續兩到三晚沒插電、只靠行車回充時，電瓶很容易吃緊，進到假日公園插上 240V 外接電源會安心許多。長途自駕或帶著家人與旅伴同行時，穩定熱水淋浴、共用廚房、洗衣烘衣機與寬敞公共空間能省下大量耗在日常瑣事上的精力；遇到低溫寒流、連續雨天或趕路疲勞時，舒服的衛浴、暖氣與便利機能，往往比省下一點營地費更能讓整趟旅程維持好心情。",
+        bodyEn: "After two or three unpowered nights, campervan fridges, water pumps, and overnight heaters drain house batteries—plugging into a 240V powered site restores peace of mind. Holiday Parks are also worth every dollar when you need hot showers, laundry dryers, a full kitchen, or extra space with family, and on cold, rainy, or fatigued evenings when comfort keeps the whole trip enjoyable."
       },
       {
-        headingZh: "「兩晚自然＋一晚供電」的交替節奏",
-        headingEn: "The Two-Wild, One-Powered Rhythm",
-        bodyZh: "比較舒服的節奏是「交替搭配」：連續住兩晚自然感強的 DOC 或自給自足營地後，第三晚安排進 Holiday Park 充飽電、洗衣服、煮一頓熱食並整理行李，預算與體感會平衡很多。",
-        bodyEn: "A sustainable rhythm is two nights at scenic DOC or self-contained camps followed by one night at a Holiday Park to recharge batteries, do laundry, and cook a proper meal."
+        headingZh: "交叉搭配的實務節奏",
+        headingEn: "Alternating Both Styles for a Sustainable Pace",
+        bodyZh: "最舒服的節奏不是全程只住最便宜或最貴，而是依行程節奏交替搭配：連續住一到兩晚貼近自然的 DOC 或合法營地後，接著安排一晚住進假日公園充電、洗烘衣物、煮一頓熱食與整理裝備；若是帶孩子同行或旅程後段體力下滑，假日公園的比例也可以適度提高。出發前在有訊號的城鎮先查好營地預約規定，就不會在天黑後才匆忙找營位。",
+        bodyEn: "Rather than going all-budget or all-powered, alternate one or two wilderness DOC nights with a Holiday Park night to recharge batteries, wash clothes, cook a proper meal, and reorganize gear—raising the Holiday Park ratio when travelling with children or later in a long trip."
       },
       {
-        headingZh: "出發前核對營地等級與預約規則",
-        headingEn: "Checking DOC Tiers Before Driving Out",
-        bodyZh: "偏遠山區與湖畔常沒有手機訊號，出發前先下載離線地圖並確認該營地是否需要提前線上預約，能避免天黑抵達卻找不到合法營位的窘境。",
-        bodyEn: "Remote valleys frequently lack cell reception; verify online booking requirements and save offline maps before leaving town."
+        headingZh: "代表性 DOC 營地與假日公園方向（附地圖搜尋）",
+        headingEn: "Representative DOC Campsites & Holiday Parks (with Maps)",
+        bodyZh: "各營地開放季節、預約規定、收費與自給自足限制會隨管理單位調整，出發前務必以 DOC 官方與各營地最新公告為準。DOC 營地方向包含北島羅托魯瓦湖林氛圍的 <a href=\"https://www.google.com/maps/search/?api=1&query=Lake+Okareka+DOC+Campsite+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Lake Okareka DOC Campsite</a>、陶波湖畔步道動線旁的 <a href=\"https://www.google.com/maps/search/?api=1&query=Whakaipo+Bay+Campsite+Taupo+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Whakaipo Bay Campsite Taupo</a>，以及 <a href=\"https://www.google.com/maps/search/?api=1&query=DOC+Campsite+South+Island+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">南島沿線 DOC 營地</a>；假日公園方向則有適合旅程起點與收尾休整的 <a href=\"https://www.google.com/maps/search/?api=1&query=Tasman+Holiday+Parks+Christchurch+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Tasman Holiday Parks Christchurch</a>、陶波湖區機能完整的 <a href=\"https://www.google.com/maps/search/?api=1&query=Taupo+TOP+10+Holiday+Park+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Taupō TOP 10 Holiday Park</a> 與 <a href=\"https://www.google.com/maps/search/?api=1&query=Holiday+Park+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">全紐西蘭假日公園</a>。若想穿插飯店或小屋休息，可透過 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 旅宿</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿</a> 彈性銜接，搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 步道與自然體驗</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身行動上網，出發前即時確認營位與路況。",
+        bodyEn: "Always verify seasonal openings, fees, and self-containment rules with DOC or the park operator. Representative DOC options include <a href=\"https://www.google.com/maps/search/?api=1&query=Lake+Okareka+DOC+Campsite+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Lake Okareka DOC Campsite</a>, <a href=\"https://www.google.com/maps/search/?api=1&query=Whakaipo+Bay+Campsite+Taupo+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Whakaipo Bay Campsite Taupo</a>, and <a href=\"https://www.google.com/maps/search/?api=1&query=DOC+Campsite+South+Island+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">South Island DOC Campsites</a>; full-facility Holiday Parks include <a href=\"https://www.google.com/maps/search/?api=1&query=Tasman+Holiday+Parks+Christchurch+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Tasman Holiday Parks Christchurch</a>, <a href=\"https://www.google.com/maps/search/?api=1&query=Taupo+TOP+10+Holiday+Park+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Taupō TOP 10 Holiday Park</a>, and <a href=\"https://www.google.com/maps/search/?api=1&query=Holiday+Park+New+Zealand\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Holiday Parks nationwide</a>. Mix in hotel or cabin nights via <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, pair with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide nature experiences</a>, and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data active."
       }
     ],
     faqs: [
       {
-        qZh: "DOC 營地可以臨時現場登記入住嗎？",
+        qZh: "DOC 保育部營地和假日公園（Holiday Parks）最大的差別是什麼？",
+        qEn: "What is the main difference between DOC campsites and Holiday Parks?",
+        aZh: "DOC 營地多位於自然保護區、湖畔或步道旁，收費較低、自然氛圍濃厚但設施精簡（部分無供電或無熱水淋浴）；假日公園則提供供電營位、公用衛浴、廚房與洗衣設備，補給與生活便利度高很多。",
+        aEn: "DOC sites sit in conservation areas with low fees and minimal facilities (often no power or hot showers), whereas Holiday Parks provide 240V powered sites, hot showers, shared kitchens, and laundry."
+      },
+      {
+        qZh: "什麼時候選 DOC 營地省錢，什麼時候該選假日公園買方便？",
+        qEn: "When should I save with a DOC site and when should I pay for a Holiday Park?",
+        aZh: "當水電充足、想貼近自然或住在步道與湖岸旁且只停一晚時，選 DOC 營地較划算；當連續幾天沒插電、需要洗熱水澡與洗烘衣、遇到低溫或雨天、或帶小孩同行時，選假日公園會輕鬆許多。",
+        aEn: "Pick DOC sites when your battery and water are full and you want a quiet night in nature; pick a Holiday Park after 2–3 unpowered nights, in cold or wet weather, or when you need laundry and hot showers."
+      },
+      {
+        qZh: "DOC 營地可以隨時直接開進去過夜嗎？",
         qEn: "Can you walk in without booking at DOC campsites?",
-        aZh: "部分熱門或旺季營地需提前線上預約或依現場規定付費，偏遠營地也常沒有手機訊號，出發前最好先查好營地等級與預約方式。",
-        aEn: "Popular and peak-season DOC camps require advance online booking, and remote areas often have no signal—check tiers and reserve before leaving town."
+        aZh: "不一定。部分營地旺季需提前線上預約，有些僅限符合自給自足規範的車輛或有車長限制，偏遠營地也可能沒有手機訊號，出發前應先確認營地規則與最新公告。",
+        aEn: "Not always—many popular or peak-season DOC camps require advance online booking, some restrict vehicle length or require self-containment, and remote areas often lack cell signal."
+      },
+      {
+        qZh: "露營車可以在一般公路旁或湖邊隨意露營嗎？",
+        qEn: "Can campervans overnight freely beside highways or lakes in New Zealand?",
+        aZh: "不行。紐西蘭對露營與過夜停車有嚴格規定，務必停在合法營地或符合規定的指定區域，並遵守當地議會與現行自給自足規範，避免違規受罰。",
+        aEn: "No. New Zealand strictly regulates freedom camping—always stay in legal campgrounds or designated areas and follow local council rules and current self-containment requirements."
       }
     ],
     dining: [
-      { nameEn: "Lake Tekapo / Twizel Bakery Stops", nameZh: "麥肯奇盆地沿線烘焙與輕食站", area: "Mackenzie Basin", img: B_IMGS.dining, noteZh: "適合採買露營車早餐與路途咖啡。", noteEn: "Handy morning stops for campervan pastries and road coffee." },
-      { nameEn: "The Fat Duck", nameZh: "南島公路城鎮在地餐館", area: "Te Anau / South Island", img: B_IMGS.routes, noteZh: "想在營地煮食之外換換口味的輕鬆選擇。", noteEn: "Relaxed local gastropub when you want a break from camp cooking." },
-      { nameEn: "Cromwell Orchard & Fruit Stalls", nameZh: "中奧塔哥農產與果園小站", area: "Cromwell", img: B_IMGS.locals, noteZh: "夏季或產季順路挑水果、當作車上點心很實在。", noteEn: "Seasonal Central Otago orchard stalls for fresh road snacks." }
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.dining, noteZh: "早晨買麵包與熱咖啡當作露營車早餐很方便。", noteEn: "Easy morning bread and Flat White for campervan breakfasts." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡小站", area: "Cromwell", img: B_IMGS.routes, noteZh: "公路往返途中適合稍作歇息的咖啡與點心站。", noteEn: "Handy Central Otago coffee and snack break along the highway." },
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村老登山家咖啡餐館", area: "Aoraki / Mt Cook", img: B_IMGS.locals, noteZh: "山區走完步道後補充熱食與飲品的落腳點。", noteEn: "Warm alpine stop for hot food and drinks after mountain trails." }
     ],
     stays: [
-      { nameEn: "TOP 10 Holiday Parks & Lakeside Stays", nameZh: "TOP 10 假日公園與湖畔住宿", regionZh: "南島沿線", regionEn: "South Island" },
-      { nameEn: "Mackenzie Country Hotel", nameZh: "麥肯奇鄉村飯店", regionZh: "特威澤爾", regionEn: "Twizel" },
-      { nameEn: "Sudima Hotel Christchurch Airport", nameZh: "基督城機場蘇迪瑪飯店", regionZh: "基督城", regionEn: "Christchurch" }
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "The Hermitage Hotel Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mt Cook" },
+      { nameEn: "Edgewater Lake Wānaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   21: {

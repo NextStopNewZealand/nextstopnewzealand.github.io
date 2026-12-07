@@ -1141,36 +1141,36 @@ const FEATURED_16_20_MAP = {
     geoFactEn: "Interislander and Bluebridge Cook Strait ferries take 3–3.5 hours with 60–90 minute vehicle check-in cutoffs; treat crossing day as half-day transit plus a short local stop rather than a long evening drive.",
     sections: [
       {
-        headingZh: "為什麼跨島日最容易把整晚行程打亂",
-        headingEn: "Why Crossing Day Disrupts Tight Schedules",
-        bodyZh: "很多第一次安排南北雙島的旅人，會把「早上還在市區逛街、中午趕去搭船、下船後還要一口氣開兩三個小時到很遠的小鎮」排在同一天。實際上，海峽風浪變化大、碼頭裝卸車輛需要時間，加上下船後還要適應南島的公路節奏，一旦船班延誤或塞車，整晚的住宿與用餐都會被打亂。",
-        bodyEn: "Packing city sightseeing, a midday ferry, and a three-hour post-arrival drive into one day leaves zero margin. Strait swells and vehicle loading delays happen—keep the afternoon light."
+        headingZh: "航程時長、報到時間與「半日移動＋半日短程停留」的真實邏輯",
+        headingEn: "Crossing Time, Check-In Buffers & Half-Day Pacing",
+        bodyZh: "搭乘 Interislander 或 Bluebridge 渡輪橫跨庫克海峽，單趟航程約 3 至 3.5 小時；若是開車或開露營車上船，通常需要提前 60 至 90 分鐘抵達碼頭辦理報到、排隊與上船，旺季、連假或車型較大時更建議提早確認當日指示。很多第一次安排南北雙島的旅人，會把早上還在市區逛街、中午趕去搭船、下船後還要一口氣開兩三個小時到很遠的小鎮排在同一天；但海峽風浪變化大、碼頭裝卸車輛需要時間，加上下船後還要適應南島或北島的公路節奏，一旦船班延誤或市區塞車，整晚的住宿與用餐都會被打亂。把跨島日當成「半日移動＋半日短程停留」，留出餘裕反而走得更順。",
+        bodyEn: "Crossing Cook Strait with Interislander or Bluebridge takes around 3 to 3.5 hours, and drivers or campervan travellers typically need to arrive at the terminal 60 to 90 minutes before departure for check-in and vehicle loading. Packing city sightseeing, a midday sailing, and a three-hour post-arrival mountain drive into one day leaves zero margin for sea swells or unloading queues. Treating crossing day as half-day transit plus a calm, short local stop keeps your whole itinerary relaxed."
       },
       {
-        headingZh: "抵達皮克頓後的從容節奏",
-        headingEn: "A Calmer First Afternoon in Picton & Marlborough",
-        bodyZh: "比較從容的做法，是把跨島日安排得鬆一點：抵達皮克頓（Picton）後，先在海港邊或馬爾堡（Marlborough）酒莊與小鎮周邊停留、慢慢開往第一站住宿點，讓身體跟車況都穩下來，隔天再拉長里程。",
-        bodyEn: "Pause by Picton's harbour or settle into Marlborough's vineyard towns on arrival afternoon, saving long South Island distances for the following morning."
+        headingZh: "兩家渡輪（Interislander 與 Bluebridge）與跨島搭乘細節",
+        headingEn: "Interislander vs. Bluebridge: Vehicle Specs, Daypacks & Swell Tips",
+        bodyZh: "預訂渡輪時，若是駕駛露營車或大型休旅車，務必核對實際車長、車高與乘客人數，並確認租車公司是否允許原車登船或須於碼頭換車；旺季與連假船艙車位極易額滿，建議提早數週至數月預訂。航行期間車輛甲板會封閉，無法臨時回車上拿東西，上船前請把保暖外套、暈船藥、相機、充電線、飲水與護照等必需品收進隨身小包帶上客艙。庫克海峽開闊海域風勢較強、偶有浪湧，容易暈船者建議提早服藥並選擇船身中段座位；後段駛入馬爾堡峽灣（Marlborough Sounds）時水面平靜、群山環抱，非常適合上甲板吹風看風景。",
+        bodyEn: "When booking with Interislander or Bluebridge—especially in peak season or with a campervan—book weeks to months ahead, double-check exact vehicle length, height, and passenger counts, and confirm whether your rental crosses intact or swaps at the terminal. Because vehicle decks are locked during sailing, pack a daypack with a warm jacket, seasickness medication, camera, cables, water, and passports before heading upstairs. Open strait waters can be breezy and choppy (sit mid-ship if sensitive to motion), while the sheltered Marlborough Sounds approach is ideal for stepping out on deck."
       },
       {
-        headingZh: "車輛長度申報與提前預約時機",
-        headingEn: "Vehicle Length & Advance Booking",
-        bodyZh: "旺季、連假或駕駛露營車與大型休旅車時，船艙車位極易額滿，建議提早數週至數月預訂，並確認租車公司是否允許原車登船或須於碼頭換車。",
-        bodyEn: "Peak-season vehicle decks fill weeks or months ahead, especially for campervans; confirm whether your rental car crosses intact or swaps at the terminal."
-      },
-      {
-        headingZh: "海峽海象與甲板風景",
-        headingEn: "Strait Swells & Marlborough Sounds Views",
-        bodyZh: "後段駛入馬爾堡峽灣時水面平靜、群山環抱，建議上甲板吹風看風景；若容易暈船則於登船前先備妥暈船藥並選擇船身中段座位。",
-        bodyEn: "As the ferry enters the sheltered Marlborough Sounds, step onto the deck for the views; if prone to seasickness, sit mid-ship during the open strait crossing."
+        headingZh: "下船後怎麼接續南島與北島路線",
+        headingEn: "Onward Routes from Picton & Wellington Terminals",
+        bodyZh: "北島南下在皮克頓（Picton）下船後，最從容的做法是先在海港邊喝杯咖啡、喘口氣，再以中短程車程前往馬爾堡（Marlborough）布倫海姆、尼爾森（Nelson）或東岸首站住宿點，隔天精神飽滿再拉長山路里程。南島北上抵達威靈頓（Wellington）時，碼頭離市區很近，適合直接入住海港周邊旅宿、補給食材與散步休息，避免剛下船就在天黑後急著開長途北上。跨島交通與住宿可先透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 交通與住宿</a> 與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 沿線旅宿</a> 預先銜接，並搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">馬爾堡峽灣與在地體驗</a>；出發前備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 行動上網，在碼頭即時接收船班動態與下船導航更從容。",
+        bodyEn: "Disembarking southbound in Picton, pause by the harbour for coffee before a short-to-medium first leg into Marlborough, Blenheim, or Nelson, saving longer South Island mountain drives for the next morning. Arriving northbound in Wellington, the terminal sits right beside the compact waterfront—check into a city stay, rest, and resupply instead of pushing north after dark. Line up onward transport and stays via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> and <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, pair your arrival afternoon with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Marlborough Sounds experiences</a>, and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data active for live sailing alerts and navigation."
       }
     ],
     faqs: [
       {
-        qZh: "跨庫克海峽搭渡輪需要提前多久預約？",
-        qEn: "How far ahead should I book the Cook Strait ferry?",
-        aZh: "尤其在旺季、連假或攜帶露營車、大型車輛時，建議提早數週至數月預訂，並留意各船公司的報到截止時間。",
-        aEn: "Book weeks to months ahead in peak season or with a campervan, and note the strict 60–90 minute vehicle check-in cutoff."
+        qZh: "自駕或開露營車搭庫克海峽渡輪，為什麼建議提前 60 至 90 分鐘到碼頭？",
+        qEn: "Why should drivers and campervans arrive 60 to 90 minutes early for the Cook Strait ferry?",
+        aZh: "車輛登船須經過報到核對車型與車長、排隊候船並依工作人員指引分批駛入車艙，作業時間比純步行乘客長；提早抵達可避免錯過報到截止時間，也能從容整理要帶上客艙的隨身小包。",
+        aEn: "Vehicle boarding involves length/booking verification, marshalling queues, and staged deck loading. Arriving 60–90 minutes early protects against strict check-in cutoffs and gives you time to pack your cabin daypack."
+      },
+      {
+        qZh: "跨島當天可以安排下船後直接開很遠的山路或趕夜路嗎？",
+        qEn: "Should I plan a long mountain drive or night drive right after getting off the ferry?",
+        aZh: "不建議。加上碼頭報到、3 至 3.5 小時航程與下船裝卸，整段跨海已消耗大半天體力，若遇風浪延誤或天黑後才開陌生彎道容易疲勞；把跨島日視為半日移動加半日短程停留，先在皮克頓、馬爾堡或威靈頓周邊過夜最穩妥。",
+        aEn: "It is best avoided. Between check-in, the 3–3.5 hour crossing, and disembarkation, half the day is already spent; staying nearby in Picton, Marlborough, or Wellington avoids fatigued night driving on unfamiliar winding roads."
       }
     ],
     dining: [

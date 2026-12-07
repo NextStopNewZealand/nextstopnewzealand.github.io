@@ -1399,28 +1399,52 @@ const FEATURED_16_20_MAP = {
     titleEn: "Milford Road (SH94) & Fiordland Drive: Scenic Stops, Alpine Conditions & Time Buffers",
     summaryZh: "SH94 穿越高山與森林峽谷，出發前確認最新道路通報，以蒂阿瑙作為中繼過夜點最能從容走完峽灣公路。",
     summaryEn: "SH94 winds through alpine valleys and Homer Tunnel—check live road alerts and use Te Anau as your overnight base.",
-    geoFactZh: "前往米佛峽灣（Milford Sound）的 94 號國道（SH94）穿越高山與森林峽谷，冬季或低溫時段可能出現雪況、結冰、起霧或雪崩管制；建議預留充裕行車時間、留意最新道路通報，並將蒂阿瑙（Te Anau）作為重要的中繼停留點。",
-    geoFactEn: "State Highway 94 to Milford Sound crosses alpine valleys prone to winter snow, ice, fog, or avalanche controls—check live road alerts, build generous time buffers, and base yourself in Te Anau.",
+    geoFactZh: "前往米佛峽灣（Milford Sound）的 94 號國道（SH94）穿越高山與森林峽谷，單程自皇后鎮約 280 至 290 公里、自蒂阿瑙約 120 公里，高山段與荷馬隧道（Homer Tunnel）前後易有雪況、結冰、落石、起霧或單向放行管制；建議將蒂阿瑙（Te Anau）作為中繼過夜點，並為沿途停靠與天氣變化預留充足緩衝時間，避免同日趕長途山路與摸黑行車。",
+    geoFactEn: "State Highway 94 (SH94) to Milford Sound runs roughly 280–290 km one way from Queenstown or 120 km from Te Anau through alpine valleys and Homer Tunnel, where snow, ice, rockfall, fog, or one-way controls occur; base yourself in Te Anau and build generous buffers rather than driving long mountain roads after dark.",
     sections: [
       {
-        headingZh: "高山段與隧道前後的從容行車節奏",
-        headingEn: "Unhurried Driving Through Alpine Valleys & Homer Tunnel",
-        bodyZh: "米佛公路沿途的森林、溪谷與山壁很有層次，但這條路不是一路都能開很快的平直公路，尤其是接近高山段與隧道前後，天氣與路況變化明顯。如果當天還要搭 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">米佛峽灣遊船與接駁體驗</a> 或透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 峽灣交通</a> 銜接行程，把時間抓得太緊很容易變成一路趕路。",
-        bodyEn: "Milford Road's beech forests and glacial valleys reward slow driving, especially near alpine passes and Homer Tunnel. Give yourself generous margin before <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Milford Sound cruises</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">fiord transfers</a>."
+        headingZh: "為什麼建議住蒂阿瑙（Te Anau）而不是皇后鎮當日硬拚？",
+        headingEn: "Why Staying in Te Anau Beats a Queenstown Day Trip",
+        bodyZh: "從皇后鎮直接當天來回米佛峽灣，光是來回車程就將近 8 至 9 小時（含彎道、限速與停靠），整天幾乎都在車上。尤其是回程時，若遇上船班延誤、慢車或傍晚起霧、降溫，山路彎道多且部分路段沒有路燈，駕駛的專注力會非常吃緊。比較穩妥的做法，是前一天下午先開到蒂阿瑙湖畔住一晚，透過 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 蒂阿瑙與南境旅宿</a> 或 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿與交通</a> 先安頓好住宿，把油箱加滿、下載離線地圖並備妥飲水與點心；隔天從蒂阿瑙出發往峽灣移動，單程距離大幅縮短，搭完峽灣遊船後也能從容回到蒂阿瑙或往南接續下一段行程。",
+        bodyEn: "A same-day return from Queenstown means 8 to 9 hours on winding highways, leaving drivers fatigued if mist, slow traffic, or dusk sets in on unlit mountain stretches. Driving to Te Anau the afternoon before—securing a lakeside stay via <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> or <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, filling the tank, and caching offline maps—turns Milford Sound day into a relaxed 120 km drive each way."
       },
       {
-        headingZh: "住蒂阿瑙一晚、白天從容停靠與離線準備",
-        headingEn: "Overnighting in Te Anau & Offline Prep",
-        bodyZh: "在 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">蒂阿瑙與南境住宿</a> 住一晚、隔天白天從容往峽灣移動，沿途遇到合適的觀景或短程散步點可以安心停靠，回程也不用摸黑開太長的山路，整趟峽灣行程會舒服很多。出發前在蒂阿瑙透過 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 下載離線地圖並確認即時路況。",
-        bodyEn: "Staying in <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Te Anau</a> lets you pause at scenic pull-outs in daylight and return before dark. Cache offline maps and check SH94 status via <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> before leaving town."
+        headingZh: "沿途值得停靠的景觀與休息節奏",
+        headingEn: "Scenic Pull-Outs, Homer Tunnel & Cruise Pacing",
+        bodyZh: "走 94 號公路不是一路比誰開得快，而是把看風景、上洗手間、伸展筋骨與看路況串成有呼吸感的節奏。出發前先在蒂阿瑙湖畔散步確認當日氣象與 SH94 道路通報；沿途遇到有清楚標示的合法觀景台或停車灣時再靠邊停妥，欣賞山壁、溫帶雨林與溪谷瀑布，切勿在彎道盲區、單線橋附近或狹窄路肩隨意停車。接近高山段與荷馬隧道（Homer Tunnel）前後，提前減速並留意單向放行指示與排隊車流，隧道內外光線與溫度變化明顯，務必保持安全車距。安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 峽灣遊船與南境體驗</a> 時，無論早班或午班，甲板風勢通常比陸地涼，隨身備好防風防水外套與鏡頭擦拭布，雨天山壁湧現的臨時瀑布反而別有氣勢。",
+        bodyEn: "Milford Road rewards an unhurried rhythm. Check weather and SH94 alerts in Te Anau, pause only at marked legal lookouts and lay-bys for beech forests and waterfalls (never on blind bends or near one-lane bridges), and slow early for one-way traffic controls at Homer Tunnel where light and temperature shift sharply. When booking <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Milford Sound cruises and Fiordland experiences</a>, pack a windproof rain jacket and lens cloth—rainy days fill the sheer cliffs with hundreds of temporary waterfalls."
+      },
+      {
+        headingZh: "高山路況、訊號死角與行程緩衝怎麼抓？",
+        headingEn: "Alpine Conditions, Signal Dead Zones & Time Buffers",
+        bodyZh: "94 號公路高山段受氣溫、降雨、雪況、落石與雪崩管制影響大，夏季也可能遇到陣雨或低雲，秋冬與低溫時段更要留意結冰、積雪與雪鏈規定；出發前與行車途中持續關注官方路況通報，遇到管制或惡劣天候時配合現場指示、絕不硬闖。進入峽灣國家公園段後，加油站與行動網路訊號都相對有限，務必在蒂阿瑙就加滿油，並提前透過 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身行動上網把離線地圖、船票與住宿資訊下載到手機。規劃時永遠把地圖純開車時間加上停靠、隧道排隊與天氣緩衝，留出餘裕才不會一路趕路。",
+        bodyEn: "SH94's alpine stretch is sensitive to rain, low cloud, rockfall, snow, ice, and avalanche controls; always follow official closures and winter chain requirements. Beyond Te Anau, fuel stations and mobile coverage drop away—refuel in town and download offline maps, cruise tickets, and booking details beforehand using <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>. Always add generous margin to raw map times for scenic stops and Homer Tunnel queues."
       }
     ],
     faqs: [
       {
-        qZh: "走米佛公路（SH94）前最需要先確認什麼？",
+        qZh: "前往米佛峽灣（Milford Sound）是當天往返好，還是住蒂阿瑙（Te Anau）一晚比較好？",
+        qEn: "Is it better to do Milford Sound as a day trip from Queenstown or stay overnight in Te Anau?",
+        aZh: "若天數與行程允許，住蒂阿瑙一晚通常比較從容，能大幅縮短單程與回程的連續開車時間，避免同日趕長途山路與摸黑開山路。",
+        aEn: "Staying at least one night in Te Anau is much calmer—it cuts continuous driving hours dramatically and helps you avoid fatigued night driving on mountain bends."
+      },
+      {
+        qZh: "走 94 號公路（SH94 / Milford Road）前最需要先確認什麼？",
         qEn: "What should I check first before driving Milford Road (SH94)?",
-        aZh: "出發前務必查看最新道路開放與路況通報，留意高山段可能有的雪鏈要求、管制時段或天氣變化，並預留充足緩衝時間。",
-        aEn: "Always verify live road opening status, winter snow-chain requirements, tunnel wait times, and weather alerts before departing Te Anau."
+        aZh: "出發前應確認最新道路與天氣通報、高山段是否有雪況或雪鏈與管制提醒，並在蒂阿瑙先加滿油、備妥飲水與離線地圖，同時預留停靠與行車緩衝時間。",
+        aEn: "Check live road and weather alerts, winter snow-chain or tunnel controls, refuel in Te Anau, cache offline maps, and build extra time buffers."
+      },
+      {
+        qZh: "米佛峽灣下雨天還值得搭船嗎？",
+        qEn: "Is a Milford Sound cruise still worth doing on a rainy day?",
+        aZh: "值得，峽灣雨量豐沛，雨天時陡峭山壁常會出現許多臨時瀑布，雲霧與水氣交織出另一種峽灣氛圍；只要穿著防風防水外套、注意腳下防滑即可。",
+        aEn: "Yes—heavy rain transforms the sheer cliffs with hundreds of temporary waterfalls and misty drama. Just wear a windproof waterproof jacket and non-slip shoes."
+      },
+      {
+        qZh: "沿途想停下來看景或休息，有哪些基本安全原則？",
+        qEn: "What are the basic safety rules for stopping along Milford Road?",
+        aZh: "務必停入合法的觀景台、停車灣或休息點，不占用行車車道或停在彎道盲區，並隨身帶走垃圾、遵守國家公園與道路安全規範。",
+        aEn: "Use only marked legal lookouts, lay-bys, and rest areas—never stop in the lane or on blind bends—and pack out all rubbish under national park rules."
       }
     ],
     dining: [

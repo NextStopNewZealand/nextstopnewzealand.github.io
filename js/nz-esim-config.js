@@ -7,7 +7,7 @@
 window.NZ_ESIM_CONFIG = {
   region: "New Zealand",
   // 預留欄位：日後取得紐西蘭專屬 Klook eSIM 短連結後填入此處即可全站自動切換
-  klookEsimUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search",
+  klookEsimUrl: "",
   sectionTitleEn: "MOBILE CONNECTIVITY & eSIM",
   sectionTitleZh: "行動網路與 eSIM 現場筆記",
   introZh:
@@ -56,8 +56,8 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Trip.com eSIM",
       noteZh: "支援中英文介面與多天數流量方案，一站整合紐西蘭住宿、體驗與行動網路。",
       noteEn: "Bilingual interface and multi-day data plans alongside New Zealand stays and experiences.",
-      trackingUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
-      fallbackUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117"
+      trackingUrl: "https://trip.tpk.lu/5lJiJcRC",
+      fallbackUrl: "https://trip.tpk.lu/5lJiJcRC"
     },
     {
       id: "nz-esim-klook",
@@ -71,8 +71,8 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Klook eSIM",
       noteZh: "繁體中文介面與多元天數選擇，適合台灣、香港與亞洲出發旅人彈性搭配。",
       noteEn: "Traditional Chinese interface and flexible day-pass options for Asia departures.",
-      trackingUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search",
-      fallbackUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117"
+      trackingUrl: (window.NSNZ_PARTNER_LINKS && window.NSNZ_PARTNER_LINKS.klookUrl) || "https://trip.tpk.lu/5lJiJcRC",
+      fallbackUrl: "https://trip.tpk.lu/5lJiJcRC"
     },
     {
       id: "nz-esim-airalo",
@@ -86,8 +86,8 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Airalo eSIM",
       noteZh: "支援多國語言介面與彈性流量加購，適合歐美與跨國自駕旅人。",
       noteEn: "Flexible data plans with straightforward app top-ups for international travellers.",
-      trackingUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
-      fallbackUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117"
+      trackingUrl: "https://airalo.tpk.lu/6vcPZlFF",
+      fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF"
     },
     {
       id: "nz-esim-saily",
@@ -101,14 +101,14 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Saily eSIM",
       noteZh: "由資安團隊打造、安裝流程簡潔，適合重視連線穩定與隱私的歐美及遠端旅人。",
       noteEn: "Streamlined setup with built-in security features suited to international and remote travellers.",
-      trackingUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search",
-      fallbackUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search"
+      trackingUrl: "https://saily.tpk.lu/u9oYyzqx",
+      fallbackUrl: "https://saily.tpk.lu/u9oYyzqx"
     }
   ]
 };
 
 window.resolveNzEsimUrl = function (portal) {
-  if (!portal) return "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117";
+  if (!portal) return "https://trip.tpk.lu/5lJiJcRC";
   if (portal.id === "nz-esim-klook" && window.NZ_ESIM_CONFIG && (window.NZ_ESIM_CONFIG.klookEsimUrl || "").trim()) {
     return window.NZ_ESIM_CONFIG.klookEsimUrl.trim();
   }

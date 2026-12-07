@@ -13,11 +13,11 @@
     trip: "https://trip.tpk.lu/5lJiJcRC",
     expedia: "https://expedia.tpk.lu/wUUxd1BI",
     getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
-    airalo: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
-    saily: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search",
-    yesim: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
+    airalo: "https://airalo.tpk.lu/6vcPZlFF",
+    saily: "https://saily.tpk.lu/u9oYyzqx",
+    yesim: "https://yesim.tpk.lu/avP6PK4b",
     // 預留欄位：日後取得紐西蘭專屬 Klook 短連結後填入此處即可全站自動切換
-    klookUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search",
+    klookUrl: "",
     // 預留欄位：Motorhome Republic 申請通過前先以 Expedia 紐西蘭專案短連結過渡
     motorhomeRepublicUrl: "https://expedia.tpk.lu/wUUxd1BI"
   };
@@ -286,11 +286,11 @@
       case "kkday":
         return links.getyourguide || "https://getyourguide.tpk.lu/6HupJNot";
       case "airalo":
-        return links.airalo || "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117";
+        return links.airalo || "https://airalo.tpk.lu/6vcPZlFF";
       case "saily":
-        return links.saily || "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search";
+        return links.saily || "https://saily.tpk.lu/u9oYyzqx";
       case "yesim":
-        return links.yesim || "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117";
+        return links.yesim || "https://yesim.tpk.lu/avP6PK4b";
       default:
         return links.trip || "https://trip.tpk.lu/5lJiJcRC";
     }
@@ -780,9 +780,9 @@
     { name: "KKday", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
     { name: "Klook", trackingUrl: "", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
     { name: "Viator", trackingUrl: "", fallbackUrl: "https://getyourguide.tpk.lu/6HupJNot" },
-    { name: "Airalo", trackingUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117", fallbackUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117" },
-    { name: "Saily", trackingUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search", fallbackUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search" },
-    { name: "Yesim", trackingUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117", fallbackUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117" }
+    { name: "Airalo", trackingUrl: "https://airalo.tpk.lu/6vcPZlFF", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
+    { name: "Saily", trackingUrl: "https://saily.tpk.lu/u9oYyzqx", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" },
+    { name: "Yesim", trackingUrl: "https://yesim.tpk.lu/avP6PK4b", fallbackUrl: "https://yesim.tpk.lu/avP6PK4b" }
   ];
   window.NSNZ_BRAND_PARTNERS = BRAND_PARTNERS;
 

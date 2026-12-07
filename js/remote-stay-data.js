@@ -533,8 +533,8 @@ window.REMOTE_ESIM = {
       descEn: "Local NZ network coverage with one-tap app setup and easy top-ups.",
       ctaZh: "查看 Airalo 方案",
       ctaEn: "Explore Airalo Plans",
-      urlZh: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
-      urlEn: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117"
+      urlZh: "https://airalo.tpk.lu/6vcPZlFF",
+      urlEn: "https://airalo.tpk.lu/6vcPZlFF"
     },
     {
       brand: "Trip.com eSIM",

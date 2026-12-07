@@ -158,8 +158,8 @@ window.PRETRIP_ESSENTIALS = [
     descEn: "Install before boarding for instant arrival data while keeping your home SIM active; pair with offline maps in alpine passes.",
     ctaZh: "查看紐西蘭 eSIM 流量方案",
     ctaEn: "Explore New Zealand eSIM Plans",
-    urlZh: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
-    urlEn: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117"
+    urlZh: "https://airalo.tpk.lu/6vcPZlFF",
+    urlEn: "https://airalo.tpk.lu/6vcPZlFF"
   },
   {
     num: "04",

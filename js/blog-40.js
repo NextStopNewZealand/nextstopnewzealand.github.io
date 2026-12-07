@@ -285,9 +285,9 @@
       trip: "https://trip.tpk.lu/5lJiJcRC",
       expedia: "https://expedia.tpk.lu/wUUxd1BI",
       getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
-      airalo: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117",
-      saily: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search",
-      yesim: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117"
+      airalo: "https://airalo.tpk.lu/6vcPZlFF",
+      saily: "https://saily.tpk.lu/u9oYyzqx",
+      yesim: "https://yesim.tpk.lu/avP6PK4b"
     };
     const linkCls = "underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0";
     const zhRules = [
@@ -578,8 +578,8 @@
       (window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals) || [
         { name: "Trip.com eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
         { name: "Klook eSIM", fallbackUrl: "https://trip.tpk.lu/5lJiJcRC" },
-        { name: "Airalo", fallbackUrl: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%90%E8%A5%BF%E8%98%ADesim&from=home&searchClickCode=50c391a67-f9b2-401d-acf0-20426c7f1117" },
-        { name: "Saily", fallbackUrl: "https://www.klook.com/search/result/?query=%E7%B4%90%E8%A5%BF%E8%98%ADesim&search_scope=main_search" }
+        { name: "Airalo", fallbackUrl: "https://airalo.tpk.lu/6vcPZlFF" },
+        { name: "Saily", fallbackUrl: "https://saily.tpk.lu/u9oYyzqx" }
       ];
 
     const esimBtnsHtml = esimPortals

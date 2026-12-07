@@ -147,9 +147,19 @@
       activeArticleIndex = null;
     }
 
+    const HOME_JOURNAL_SLUGS = [
+      "new-zealand-supermarket-20-essentials",
+      "aurora-australis-south-island-viewing",
+      "green-warrant-campervan-2026"
+    ];
     document.querySelectorAll("[data-journal-open]").forEach((trigger) => {
       trigger.addEventListener("click", () => {
         const idx = Number(trigger.getAttribute("data-journal-open"));
+        const slug = HOME_JOURNAL_SLUGS[idx];
+        if (slug) {
+          window.location.href = `./article.html?slug=${encodeURIComponent(slug)}`;
+          return;
+        }
         activeArticleIndex = idx;
         renderArticleModal(idx);
         modal.classList.remove("hidden");

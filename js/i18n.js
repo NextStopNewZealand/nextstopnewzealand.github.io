@@ -16,9 +16,9 @@ window.MEDIA_ASSETS = {
   stayTekapo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
   stayMtCook: "https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1000&q=80",
   stayQueenstown: "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=1000&q=80",
-  blog1: "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=900&q=80",
-  blog2: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=900&q=80",
-  blog3: "https://images.unsplash.com/photo-1600208669687-f19af3638cb9?auto=format&fit=crop&w=900&q=80",
+  blog1: "./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20&%20BLOG/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World/banner.jpg",
+  blog2: "./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20&%20BLOG/Aurora%20Australis%20in%20New/banner.jpg",
+  blog3: "./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20&%20BLOG/New%20Zealand%20Self-Contained%20Campervan/banner.jpg",
   footerBg: "https://images.unsplash.com/photo-1465056836041-7f43ac27dcb5?auto=format&fit=crop&w=1800&q=80",
   // Locals' Corners media
   localsHero: "https://images.unsplash.com/photo-1465056836041-7f43ac27dcb5?auto=format&fit=crop&w=1800&q=80",
@@ -163,9 +163,9 @@ window.TRANSLATIONS = {
       closeReader: "關閉閱讀視窗",
       items: [
         {
-          tag: "路線復盤",
-          title: "南島十天自駕復盤：哪些點值得多留一晚，哪些路段可以果斷跳過",
-          excerpt: "從基督城出發繞行南島一圈後，回頭檢視每日車程、停留天數與真正讓人想再訪的城鎮。",
+          tag: "超市自炊",
+          title: "紐西蘭三大超市自炊與 20 項必買清單：Pak'nSAVE、Woolworths 與 New World",
+          excerpt: "從鮮奶、起司、草飼牛排到烘焙肉桂捲與巧克力餅乾，完整整理紐西蘭公路自炊採買分工。",
           meta: "6 分鐘閱讀",
           media: "blog1",
           sections: [
@@ -184,10 +184,10 @@ window.TRANSLATIONS = {
           ]
         },
         {
-          tag: "天候觀察",
-          title: "在紐西蘭開車遇上起霧與側風那天：我們怎麼調整隔天行程",
-          excerpt: "面對南阿爾卑斯山區突如其來的濃霧與強側風，如何重新排序步道、冰川與住宿節奏。",
-          meta: "5 分鐘閱讀",
+          tag: "南極光實況",
+          title: "紐西蘭南極光（Aurora Australis）觀測筆記：暗空保護區、季節窗口與拍攝現場",
+          excerpt: "每年 3 月至 9 月前往南島蒂卡波湖、斯圖爾特島與但尼丁，看懂地磁指數、雲量與長曝實拍節奏。",
+          meta: "6 分鐘閱讀",
           media: "blog2",
           sections: [
             {
@@ -205,10 +205,10 @@ window.TRANSLATIONS = {
           ]
         },
         {
-          tag: "日常筆記",
-          title: "紐西蘭超市與公路餐桌筆記：旅途中最真實的日常補給方式",
-          excerpt: "整理 PAK'nSAVE、Woolworths 與小鎮烘焙坊的採買節奏，在長途公路上吃得簡單又踏實。",
-          meta: "5 分鐘閱讀",
+          tag: "綠標露營車",
+          title: "紐西蘭自給自足露營車實測：2026 綠標新規、取車檢查與車宿睡眠真實體驗",
+          excerpt: "搞懂 2026 年 Green Warrant 固定式馬桶認證、取車水電檢查清單，以及低溫夜宿的保暖與空間取捨。",
+          meta: "7 分鐘閱讀",
           media: "blog3",
           sections: [
             {
@@ -540,9 +540,9 @@ window.TRANSLATIONS = {
       closeReader: "Close Reader",
       items: [
         {
-          tag: "ROUTE REVIEW",
-          title: "10-Day South Island Drive Review: Where to Stay Longer & What to Skip",
-          excerpt: "Looking back after a full Christchurch loop—honest notes on daily drive times, overnight pacing, and towns worth lingering in.",
+          tag: "SUPERMARKETS",
+          title: "New Zealand Supermarkets & 20 Road-Trip Essentials: Pak'nSAVE, Woolworths & New World",
+          excerpt: "How to shop milk, cheese, grass-fed steaks, bakery cinnamon rolls, and snacks across New Zealand's three major chains.",
           meta: "6 min read",
           media: "blog1",
           sections: [
@@ -561,10 +561,10 @@ window.TRANSLATIONS = {
           ]
         },
         {
-          tag: "WEATHER NOTES",
-          title: "The Day Fog & Crosswinds Hit Our Drive: How We Adjusted the Next Day",
-          excerpt: "When sudden Southern Alps fog and crosswinds rolled in, here is how we reshuffled hikes, glaciers, and driving legs.",
-          meta: "5 min read",
+          tag: "AURORA NOTES",
+          title: "Aurora Australis in New Zealand: Dark-Sky Windows, Kp Index & South Island Viewing",
+          excerpt: "From March to September across Lake Tekapo, Stewart Island, and Dunedin—reading solar activity, clouds, and long exposures.",
+          meta: "6 min read",
           media: "blog2",
           sections: [
             {
@@ -582,10 +582,10 @@ window.TRANSLATIONS = {
           ]
         },
         {
-          tag: "DAILY NOTES",
-          title: "New Zealand Supermarkets & Road-Trip Meals: Everyday Resupply Notes",
-          excerpt: "Balancing PAK'nSAVE stock-ups, Woolworths stops, and small-town bakeries for simple, grounding meals on the highway.",
-          meta: "5 min read",
+          tag: "GREEN WARRANT",
+          title: "New Zealand Self-Contained Campervans: 2026 Green Warrant, Handover Checks & Sleep Comfort",
+          excerpt: "Navigating the 2026 Green Warrant fixed-toilet rules, depot inspection checklists, and real-world campervan sleep comfort.",
+          meta: "7 min read",
           media: "blog3",
           sections: [
             {

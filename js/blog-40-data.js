@@ -1631,28 +1631,64 @@ const FEATURED_21_25_MAP = {
     titleEn: "Autumn & Winter Campervanning in the South Island: Heating, Layering & Frost Care",
     summaryZh: "冬季南島夜間氣溫低，留意駐車暖氣與電瓶瓦斯耗用、做好衣物分層，並縮短單日車程在天黑前停妥。",
     summaryEn: "Manage parking heaters, battery draw, and ventilation on frosty South Island nights while finishing drives before dark.",
-    geoFactZh: "秋冬與冬季在紐西蘭南島駕駛露營車時，夜間氣溫低、高山或湖區容易出現霜凍或結冰，應留意駐車暖氣與電瓶／瓦斯耗用、做好衣物保暖分層，並縮短單日移動距離與提早抵達停靠點。",
-    geoFactEn: "In autumn and winter, South Island campervan nights turn frosty—balance heating with ventilation and battery draw, layer clothing properly, and finish driving well before dusk.",
+    geoFactZh: "在秋冬與冬季駕駛露營車遊覽紐西蘭南島時，夜間與高山氣溫常降至低點甚至零度以下，應搭配分層保暖穿搭、適度通風除霧與合法水電管理，並留意高山隘口結冰、霜凍、積雪與雪鏈規定。切勿在密閉車廂內長時間不留通風或使用不當加熱設備，並盡量縮短單日車程、於日落前抵達合規停靠點，以確保夜間保暖、電力安全與行車穩定。",
+    geoFactEn: "During autumn and winter in New Zealand's South Island, alpine and lakeside nights drop to freezing or below—pair layered clothing, proper ventilation, and battery/power planning with black-ice and snow-chain awareness, never run improper heaters in a sealed cabin, and finish driving before dusk.",
     sections: [
       {
-        headingZh: "夜間車內保溫、通風與電量平衡",
-        headingEn: "Balancing Warmth, Ventilation & Battery Draw",
-        bodyZh: "冬天開露營車走南島，白天看到雪山與結霜草地的畫面很迷人，但到了晚上氣溫掉得快，車內保溫與空氣流通就成了關鍵。很多旅人習慣把暖氣開得很強卻忽略通風或電量消耗，結果清晨窗戶起霧嚴重，或是電瓶電壓偏低。出發前透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>、<a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a> 或 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a> 規劃露營車與穿插的室內旅宿，低溫夜裡能睡得更安穩。",
-        bodyEn: "Blasting heat overnight without cracking a vent causes heavy condensation and drains house batteries. Mix powered camps with warm hotel nights via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, or <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>."
+        headingZh: "著車暖氣（引擎怠速暖氣）可以開多久？溫度怎麼設？",
+        headingEn: "Engine-Idling Heat: Why Not Overnight & Ideal Daytime Setting",
+        bodyZh: "在紐西蘭許多營地、城鎮住宅區或過夜點，長時間發動引擎怠速當暖氣不僅會製造噪音與廢氣，也可能違反營地安靜時段或地方環保與停車規範；同時低轉速長時間怠速會消耗燃油、增加引擎積碳負擔，若在積雪環境停車，排氣管周圍一旦被積雪或雜物擋住更有廢氣倒灌風險。白天剛上車暖車或短暫等候時，車載暖氣設在約 20°C 至 22°C 最舒服，避免溫差過大導致頭暈或車窗起霧；正確做法是行駛中靠引擎循環帶暖，抵達營地後改由露營車合規駐車暖氣或 240V 外接電源維持。",
+        bodyEn: "Never rely on idling the engine overnight—it breaks campground quiet hours and local bylaws, wastes fuel, and risks exhaust build-up if snow blocks the tailpipe. Use cabin heating around 20°C–22°C while warming up or driving, then switch to your campervan's dedicated living-area heater or 240V shore power once parked."
       },
       {
-        headingZh: "天黑前停妥車、高山冬季體驗與氣象備援",
-        headingEn: "Parking Before Dark, Alpine Experiences & eSIM",
-        bodyZh: "比較舒服的做法是睡前依車款說明調整好暖氣與通風，身上穿分層保暖衣物而非只靠厚外套，水箱與管線也依季節溫度做好防凍留意；白天則盡量在天黑前停妥車，避免低溫與暗路增加行車壓力。白天可安排 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">高山與冬季體驗</a>，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身 eSIM 隨時查詢結冰與道路通報。",
-        bodyEn: "Follow vehicle frost-care instructions, dress in merino layers, and park before dusk. Pair crisp winter days with <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">alpine experiences</a> and <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs for live frost alerts."
+        headingZh: "睡在路上與高山，夜間車內溫度建議設幾度？",
+        headingEn: "Recommended Overnight Cabin Temperatures in Alpine Areas",
+        bodyZh: "在露營車裡過夜，不一定調得像客廳一樣高溫才好睡。夜間車內溫度設定在約 14°C 至 18°C 之間，搭配足夠保暖度的寢具與分層睡衣，通常比開到 23°C 以上更不容易口乾舌燥、悶熱流汗後受涼，也能兼顧燃料與電瓶消耗。行經麥肯奇盆地、蒂卡波、庫克山、皇后鎮或瓦納卡等高山與湖區寒流夜，室外氣溫常降到 0°C 上下甚至更低，車內穩在 15°C 至 18°C 並拉好防風遮光簾保溫，被窩裡就會相當安穩；若車款未配獨立駐車暖氣，則更仰賴保暖睡袋、羽絨被、毛襪與分層保暖衣。",
+        bodyEn: "Setting overnight cabin heat to roughly 14°C–18°C with warm bedding and layered sleepwear is far more comfortable than overheating past 23°C—it avoids dry air and saves fuel and battery. On frosty nights around Tekapo, Mount Cook, Queenstown, or Wānaka where outside temperatures dip near or below 0°C, keeping the cabin around 15°C–18°C with thermal blinds drawn keeps sleeping cosy."
+      },
+      {
+        headingZh: "暖氣與用電量：開一整天或整晚會很耗電嗎？",
+        headingEn: "Heating & Power Draw: Powered Sites vs. Off-Grid Nights",
+        bodyZh: "露營車暖氣常見分為瓦斯或柴油駐車暖氣（靠燃料加熱，但循環風扇與控制面板仍消耗 12V 生活電瓶）與 240V 外接電暖器（須插上營地電柱才可用）。耗電關鍵在於風扇持續運轉加上低溫環境會降低電瓶可用效率與回充速度。若接上營地 240V 外接電源（Powered Site），電力穩定且暖氣無後顧之憂；若在無供電營地連續整晚甚至整天開暖氣、冰箱與燈光，生活電瓶電壓隔天清晨可能降至低水位而觸發保護停機。建議白天行車讓引擎協助回充，並每隔一兩晚安排進有供電的營地或穿插室內旅宿補電休整。",
+        bodyEn: "Even gas or diesel parking heaters draw 12V house-battery power for their blowers and controls, and cold temperatures reduce battery efficiency. On a 240V Powered Site you have steady power all night; off-grid, running heat, fridge, and lights continuously can trigger low-voltage shutoffs by dawn, so alternate with powered campgrounds or hotel nights every one to two evenings."
+      },
+      {
+        headingZh: "車內開暖氣睡覺要避免什麼？安全底線一次看清",
+        headingEn: "Overnight Heating Safety: Five Rules Never to Break",
+        bodyZh: "使用合規設備並維持通風，露營車在低溫夜裡可以安全過夜，但務必避開五項高風險行為：第一，絕對不要在車內使用瓦斯爐、卡式爐或明火煮食當暖氣，燃燒會消耗氧氣並產生一氧化碳與大量水氣；第二，不要把窗戶與換氣扇完全封死，依車款說明保留適度通風口可維持空氣流通並減少清晨結露起霧；第三，棉被、衣物、窗簾與行李不可遮擋暖氣出風口，避免局部過熱起火；第四，積雪較深時啟動引擎或暖氣機前先確認排氣口暢通；第五，上車第一天就確認一氧化碳警報器與菸霧偵測器有電且正常運作，切勿拆電池或遮蔽。",
+        bodyEn: "Overnight heating is safe when you follow five strict rules: never use a cooking stove or open flame for heat (carbon monoxide and fire hazard); keep a roof vent or window slightly cracked for airflow and moisture control; never block heater outlets with bedding, clothes, or bags; check that exhaust vents are clear of snow before starting; and verify on day one that smoke and carbon-monoxide alarms are working."
+      },
+      {
+        headingZh: "保暖分層、防結冰管理與南島冬季行車節奏",
+        headingEn: "Layering, Frost Care & Short-Daylight Winter Pacing",
+        bodyZh: "車內暖、車外冷，下車上洗手間或看星空溫差極大，建議採排汗透氣底層、刷毛或輕量羽絨中層、防風防水外層的洋蔥式穿搭，搭配毛帽、手套、厚襪與防滑鞋，睡前把隔天衣物放進車內較暖處。低溫夜晚路面易出現霜凍與黑冰（Black Ice），水箱與排水管線也須依車款說明做好防凍留意，隔天上路前徹底除霜除霧並清理車頂積雪。秋冬南島下午四五點後天色轉暗，縮短單日車程、天黑前停妥最安心；冬季高山體驗與沿線住宿可透過 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 冬季與山區體驗</a>、<a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿與交通</a>、<a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 沿線住宿</a> 與 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 交通與行程</a> 彈性搭配，並備妥 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨身行動上網即時查詢道路與氣象通報。",
+        bodyEn: "Dress in three layers (breathable base, fleece/down mid-layer, windproof shell) plus beanie, gloves, wool socks, and grippy shoes for big cabin-to-outdoor temperature swings. Follow frost-care notes for water tanks and clear windscreen frost and roof snow before departing. With winter dusk arriving by 4:30–5:00 pm, keep driving days short; pair alpine stops and flexible warm stays via <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide</a>, <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, and <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>, backed by <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIM data for live frost alerts."
       }
     ],
     faqs: [
       {
-        qZh: "冬季開露營車需要特別注意哪些道路與天氣狀況？",
-        qEn: "What road and weather conditions matter most for winter campervan driving?",
-        aZh: "出發前務必查看最新氣象與道路通報，留意清晨與夜間的結冰、霜凍、起霧或雪鏈要求，放慢車速並保持安全車距。",
-        aEn: "Check live weather and NZTA road alerts daily, watch for black ice, frost, fog, or snow-chain signs, and allow extra braking distance."
+        qZh: "在紐西蘭開露營車，著車暖氣（引擎怠速）通常可以開多久？溫度建議幾度？",
+        qEn: "How long can I idle the campervan engine for heat, and what temperature works best?",
+        aZh: "不建議長時間靠發動引擎怠速當作整晚暖氣，一方面可能違反營地安靜或環保規範、增加油耗與引擎負擔，另一方面在積雪環境下還需留意排氣安全；白天上車或短暫暖車時可設在約 20°C 至 22°C 左右，到營地後則應改由合規的露營車暖氣系統或外接電源維持。",
+        aEn: "Never idle the engine overnight—it violates camp rules, wastes fuel, and poses exhaust risks in snow. Use 20°C–22°C for brief warm-ups or driving, then switch to your campervan's dedicated heater or 240V shore power."
+      },
+      {
+        qZh: "秋冬或冬季睡在路上或高山露營車裡，車內溫度建議設幾度？",
+        qEn: "What cabin temperature is best for sleeping in a campervan in winter?",
+        aZh: "夜間睡眠建議將車內溫度設定在約 14°C 至 18°C 之間，搭配分層保暖睡衣、毛襪與足夠保暖度的寢具，通常比開到過高溫度更不容易口乾或悶熱，也能兼顧能源消耗。",
+        aEn: "Aim for 14°C–18°C overnight with warm bedding and layered sleepwear—it prevents dry air and overheating while conserving fuel and battery power."
+      },
+      {
+        qZh: "露營車暖氣開一整天或整晚會很耗電嗎？",
+        qEn: "Does running the campervan heater all night drain the battery?",
+        aZh: "即使暖氣以瓦斯或柴油加熱，循環風扇、控制面板、冰箱與照明仍會消耗 12V 生活電瓶電力，低溫下電瓶效率也會下降；若有接上營地 240V 外接電源會穩很多，若長時間沒插電又持續開暖氣，電瓶電量容易吃緊，建議適度搭配行車回充與有電營地補給。",
+        aEn: "Even gas or diesel heaters use 12V battery power for fans and controls, and cold weather lowers battery capacity. On 240V powered sites it is effortless; off-grid, alternate with driving recharge and powered camp nights."
+      },
+      {
+        qZh: "車內開暖氣晚上睡覺有危險嗎？要避免哪些事？",
+        qEn: "Is sleeping with the campervan heater on safe, and what should I avoid?",
+        aZh: "只要使用合規暖氣設備並維持適當通風，一般可安全過夜；但務必避免用瓦斯爐或明火取暖、避免完全封閉通風造成悶熱或結露、避免衣物與棉被遮擋出風口，並確保排氣管暢通與警報器正常運作。",
+        aEn: "Yes, when using the built-in heater properly—never use cooking stoves for heat, keep a vent slightly open, keep bedding clear of heater vents, ensure exhausts are snow-free, and check smoke/CO alarms."
       }
     ],
     dining: [

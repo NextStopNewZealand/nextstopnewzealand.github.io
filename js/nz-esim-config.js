@@ -56,8 +56,8 @@ window.NZ_ESIM_CONFIG = {
       ctaEn: "View Trip.com eSIM",
       noteZh: "支援中英文介面與多天數流量方案，一站整合紐西蘭住宿、體驗與行動網路。",
       noteEn: "Bilingual interface and multi-day data plans alongside New Zealand stays and experiences.",
-      trackingUrl: "https://trip.tpk.lu/5lJiJcRC",
-      fallbackUrl: "https://trip.tpk.lu/5lJiJcRC"
+      trackingUrl: "https://trip.tpk.lu/RTRN16G6",
+      fallbackUrl: "https://trip.tpk.lu/RTRN16G6"
     },
     {
       id: "nz-esim-klook",
@@ -108,7 +108,7 @@ window.NZ_ESIM_CONFIG = {
 };
 
 window.resolveNzEsimUrl = function (portal) {
-  if (!portal) return "https://trip.tpk.lu/5lJiJcRC";
+  if (!portal) return "https://trip.tpk.lu/RTRN16G6";
   if (portal.id === "nz-esim-klook" && window.NZ_ESIM_CONFIG && (window.NZ_ESIM_CONFIG.klookEsimUrl || "").trim()) {
     return window.NZ_ESIM_CONFIG.klookEsimUrl.trim();
   }

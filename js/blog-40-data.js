@@ -3287,51 +3287,63 @@ const EXTRA_FAMILY_41_45 = [
     titleEn: "Family Campervan & Self-Drive Notes: Holiday Parks, Afternoon Groceries & Road Readiness",
     summaryZh: "帶小孩開露營車「營地設施先於省錢」，下午 4 點前補齊食材與飲水，讓家庭公路旅行省力又安心。",
     summaryEn: "Prioritize Holiday Park facilities over bare-bones camps, stock groceries by 4 PM, and keep water and warm layers on board.",
-    geoFactZh: "帶孩童在紐西蘭進行露營車或自駕公路旅行時，建議優先選擇設施齊全的假日公園（Holiday Parks）或位置安全的合法營地，並養成下午提前採買食材、隨車備妥飲水與急救／保暖物資的習慣。",
-    geoFactEn: "When road-tripping New Zealand with kids by campervan or car, prioritize well-equipped Holiday Parks, restock groceries each afternoon, and carry water, first-aid basics, and warm spare layers.",
+    geoFactZh: "帶孩童在紐西蘭進行露營車或自駕公路旅行時，建議優先選擇衛浴、廚房、洗衣與地面條件較齊全的假日公園（Holiday Parks）或合規營地，並遵守當地露營與自給自足規範；日常養成下午提前前往超市採買食材與飲水的習慣，並隨車備妥保暖衣物、飲用水、急救與應急物資，以從容應對山區天候變化、車況異常或孩童作息調整。",
+    geoFactEn: "When road-tripping New Zealand with children by campervan or car, prioritize well-equipped Holiday Parks with clean bathrooms, kitchens, laundry, and flat grounds, follow local self-containment rules, restock groceries each afternoon, and carry water, warm layers, and basic first-aid supplies for mountain weather shifts.",
     sections: [
       {
-        headingZh: "露營車對小孩像探險，對爸媽則是日常管理",
-        headingEn: "Balancing Kid Adventure with Parent Logistics",
-        bodyZh: "很多爸媽覺得「開露營車帶小孩去紐西蘭一定超酷，小朋友會像在探險」，這句話只對一半。小孩確實會喜歡上下舖、在車上吃點心或看湖邊營地，但對爸媽來說，每天的加水、充電、排污、整理床鋪與孩子半夜想上廁所，都是實實在在的考驗。",
-        bodyEn: "Kids love bunk beds and lakeside camps, while parents juggle water tanks, power hookups, dump stations, and midnight bathroom trips—planning for that reality keeps everyone smiling."
+        headingZh: "營地挑選：把設施與安全感放在省錢前面",
+        headingEn: "Choosing Campsites with Kids: Facilities & Safety Before Lowest Price",
+        bodyZh: "<p class=\"mb-4\">很多爸媽出發前都想像帶孩子開露營車醒來就是湖畔與山景，孩子確實會愛上上下舖與湖邊水鳥，但對大人來說，每天的加水、充電、排污、整理床鋪，加上孩子半夜上洗手間與洗澡，都是很實在的日常考驗。</p><ul class=\"space-y-3 my-4\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">假日公園（Holiday Parks）的實用價值：</strong>乾淨衛浴、穩定熱水、共用廚房、洗衣烘衣機與寬敞平坦草地，能幫爸媽省下大量瑣事心力，在連住幾晚或天冷雨天時特別安心。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">自然營地與法規界線：</strong>若安排步道周邊或自然營地，務必提前確認設施、預約規定與現行綠色認證（Green Warrant）固定式馬桶等自給自足規範，不於禁止區域過夜，廢水與垃圾完全依規處理。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">露營車與一般自駕的取捨：</strong>若不想每天處理水電與拆組床鋪，租用空間合適的休旅車搭配附廚房與洗衣機的公寓或飯店，有時會比全程開露營車更輕鬆。</li></ul>",
+        bodyEn: "<p class=\"mb-4\">Kids love bunk beds and lakeside camps, while parents handle water tanks, power hookups, dump stations, and bedtime routines. Putting convenience and safety ahead of bare-bones pricing keeps everyone rested.</p><ul class=\"space-y-3 my-4\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Holiday Parks First:</strong> Hot showers, shared kitchens, laundry dryers, and flat lawns take huge friction out of multi-day family travel, especially on cold or wet nights.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Conservation Camps & Rules:</strong> Verify booking rules, facilities, and current Green Warrant self-containment standards before staying at natural camps—never overnight in prohibited areas.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Campervan vs. SUV + Apartments:</strong> If daily hookups feel like too much work, pairing a spacious SUV with kitchen-equipped apartments often yields a calmer family trip.</li></ul>"
       },
       {
-        headingZh: "帶小孩選營地：設施齊全先於省錢",
-        headingEn: "Holiday Parks First When Traveling with Kids",
-        bodyZh: "實戰上最省力的做法，是「營地設施先於省錢」：帶小孩時，有乾淨衛浴、共用廚房、洗衣設備與平坦草地的假日公園（Holiday Parks），往往比完全沒有水電與設施的偏遠營地輕鬆很多；若開露營車，也要留意法規與合法停靠規定，不隨意在禁止區域過夜。",
-        bodyEn: "Holiday Parks with hot showers, shared kitchens, laundry, and flat lawns save huge parent energy compared to unpowered wilderness sites—and always follow legal overnight camping rules."
+        headingZh: "下午超市採買：別等天黑或餓著肚子才找吃的",
+        headingEn: "The Afternoon Supermarket Habit: Never Search for Dinner After Dark",
+        bodyZh: "<p class=\"mb-4\">帶孩子在紐西蘭跑公路，最容易讓氣氛緊繃的時刻之一，就是傍晚抵達小鎮卻發現餐廳客滿或提早打烊，孩子又餓又累。</p><div class=\"space-y-2.5 my-4\"><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">下午提前補齊三餐：</strong>趁下午移動或進城鎮的空檔，先在 Pak'nSAVE、Woolworths 或 New World 買齊隔天早餐的麵包、牛奶、優格、水果，以及簡單晚餐食材與點心。</div><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">車上固定常備補給：</strong>車內常備一箱飲用水、濕紙巾、衛生紙、密封垃圾袋與孩子愛吃的小點心，遇山區起霧、陣雨或延誤也不必慌張。</div></div>",
+        bodyEn: "<p class=\"mb-4\">Arriving at a rural town at dusk with hungry kids only to find kitchens closed is an avoidable stress.</p><div class=\"space-y-2.5 my-4\"><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">Shop Each Afternoon:</strong> Stop at Pak'nSAVE, Woolworths, or New World mid-afternoon for next-day bread, milk, yogurt, fruit, and simple dinner ingredients.</div><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">Cabin Essentials:</strong> Keep drinking water, wet wipes, tissues, sealed rubbish bags, and favourite snacks on board for weather delays or scenic stops.</div></div>"
       },
       {
-        headingZh: "每天下午 4 點前補齊食材與車上常備品",
-        headingEn: "The 4 PM Supermarket Habit",
-        bodyZh: "每天下午 4 點左右就先找超市把隔天早餐、水果、牛奶、麵包與簡單晚餐食材買好，並隨車放一箱飲用水、濕紙巾、垃圾袋與備用衣物，就算遇到山區起霧或天氣轉涼，車上也有足夠的補給與安全感。",
-        bodyEn: "Pick up breakfast, milk, fruit, and simple dinner ingredients around 4 PM, and keep water, wipes, rubbish bags, and spare warm clothes in the vehicle."
+        headingZh: "突發狀況應對：天氣轉變、車況異常與孩子不舒服怎麼辦？",
+        headingEn: "Handling Unexpected Shifts: Weather, Breakdowns & Tired Kids",
+        bodyZh: "<p class=\"mb-4\">在紐西蘭山區與公路上，突發狀況多半來自天候變化、車況或旅途疲勞，保持冷靜並提早調整最關鍵：</p><ul class=\"space-y-3 my-4\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">起霧、強風、低溫或封路：</strong>絕不硬撐趕路，先在安全寬敞處停靠查詢最新路況與天氣預報；若山區能見度差或有結冰積雪風險，立刻改往有遮蔽的小鎮、咖啡館或室內空間，守住「日落前抵達住處」底線。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">車況異常、輪胎或玻璃破損：</strong>打方向燈靠邊停妥並開警示燈，讓孩子與家人移往遠離車流的安全處等候，拍照存證後聯繫租車公司 24 小時道路救援，切勿在車道旁勉強處理。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">孩子暈車、著涼或精神下滑：</strong>立刻放慢車速靠邊休息，寧可少去一個景點、提早回住處洗熱水澡與睡覺，也不要硬撐趕完表定行程。</li></ul>",
+        bodyEn: "<p class=\"mb-4\">Calm, early adjustments keep mountain weather or minor hiccups from derailing a family trip:</p><ul class=\"space-y-3 my-4\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Fog, Crosswinds or Closures:</strong> Pull into a safe bay to check live NZTA alerts and MetService forecasts, pivot to sheltered town cafés or indoor stops, and always arrive before sunset.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Tyre, Glass or Mechanical Issues:</strong> Park well off the lane with hazards on, move children safely away from traffic, take photos, and call 24/7 roadside assistance.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Motion Sickness or Fatigue:</strong> Stop early, drop a planned detour without guilt, and head to your stay for a warm shower and early rest.</li></ul>"
       },
       {
-        headingZh: "安全座椅與合法營地雙重確認",
-        headingEn: "Child Restraints & Legal Overnight Stops",
-        bodyZh: "預訂露營車或休旅車時務必先確認兒童安全座椅錨點規格，並在每晚天黑前抵達合法營地，讓孩子有充足時間用餐與休息。",
-        bodyEn: "Confirm child-seat anchor points before booking your vehicle and aim to park at your legal campsite well before dark."
+        headingZh: "親子公路旅宿、交通與隨身網路銜接",
+        headingEn: "Planning Family Stays, Transport & Mobile eSIM",
+        bodyZh: "<p>租車、交通與親子體驗可提前參考 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 交通與租車</a>、<a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 交通與行程</a> 與 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 紐西蘭體驗</a>；沿線家庭與湖區旅宿可透過 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿</a> 與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 旅宿</a> 銜接；隨身行動上網備妥 <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>、<a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>、<a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>，隨時查路況與超市營業時間更安心。</p>",
+        bodyEn: "<p>Compare vehicles and family activities via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>, and <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide</a>, book family stays on <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, and keep live road updates handy with <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>, <a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>, <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>.</p>"
       }
     ],
     faqs: [
       {
-        qZh: "帶小孩開露營車玩紐西蘭，選營地時最該注意什麼？",
+        qZh: "帶小孩開露營車或自駕玩紐西蘭，選營地時最該優先看什麼？",
         qEn: "What matters most when choosing campsites with children in New Zealand?",
-        aZh: "建議優先確認衛浴與洗手設施是否便利、營位地面是否平坦安全，以及是否符合當地合法露營規定。",
-        aEn: "Prioritize clean, accessible bathrooms, flat safe grounds for kids, and full compliance with local legal camping rules."
+        aZh: "建議優先確認衛浴、洗手與洗衣設備是否便利、營位地面是否平坦安全，以及是否符合當地合法露營與自給自足規範，讓大人與孩子都能有充足休息與衛生保障。",
+        aEn: "Prioritize clean bathrooms, kitchens, and laundry, flat safe grounds for kids, and full compliance with local legal camping and self-containment rules."
+      },
+      {
+        qZh: "帶孩子在紐西蘭自駕，餐飲與超市採買怎麼安排比較不容易卡關？",
+        qEn: "How should families pace supermarket shopping on a New Zealand road trip?",
+        aZh: "建議養成每天下午提前在超市採買隔天早餐、水果、飲水與簡單晚餐食材的習慣，並隨車準備點心與濕紙巾，避免傍晚才在偏遠小鎮找餐廳或遇到店家提早打烊。",
+        aEn: "Stock up each afternoon at major supermarkets for next-day breakfast, fruit, water, and simple dinners, and keep snacks and wipes in the car so late closures never catch you out."
+      },
+      {
+        qZh: "在紐西蘭公路上遇到天氣變差或車況異常時，帶小孩同行該怎麼應對？",
+        qEn: "How should families handle bad weather or car trouble on New Zealand highways?",
+        aZh: "應先將人車移往安全位置並留意官方路況與救援管道，放慢或調整當日行程，避免在起霧、強風、低溫或天黑山路上勉強趕路。",
+        aEn: "Move safely off the road first, check official NZTA alerts or call roadside assistance, and adjust the day's plan rather than pushing through fog, wind, frost, or dark mountain passes."
       }
     ],
     dining: [
-      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.dining, noteZh: "早起買麵包與咖啡當公路早餐很方便。", noteEn: "Easy morning stop for road-trip bread and coffee." },
-      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡與點心站", area: "Cromwell", img: B_IMGS.locals, noteZh: "南島公路串聯時喝咖啡與吃點心的順路點。", noteEn: "Handy Central Otago stop for espresso and snacks." },
-      { nameEn: "Ciabatta Bakery & Cafe", nameZh: "羅托魯瓦早晨酸種烘焙坊", area: "Rotorua", img: B_IMGS.routes, noteZh: "北島路線早晨買咖啡與麵包的順路站點。", noteEn: "Beloved North Island morning bakery stop." }
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.dining, noteZh: "早晨買麵包與熱咖啡當公路早餐很方便。", noteEn: "Easy morning stop for road-trip bread and coffee." },
+      { nameEn: "The Top Hatch", nameZh: "克倫威爾公路咖啡與點心站", area: "Cromwell", img: B_IMGS.locals, noteZh: "南島公路串聯時喝咖啡與吃點心的順路站點。", noteEn: "Handy Central Otago stop for espresso and snacks." },
+      { nameEn: "Fairlie Bakehouse", nameZh: "費爾利人氣手工鹹派烘焙坊", area: "Fairlie", img: B_IMGS.routes, noteZh: "往返麥肯奇湖區與公路沿線很具代表性的烘焙停靠點。", noteEn: "Classic South Island bakery stop entering or leaving Mackenzie Country." }
     ],
     stays: [
-      { nameEn: "Mackenzie Country Hotel", nameZh: "麥肯奇鄉村飯店", regionZh: "特威澤爾", regionEn: "Twizel" },
-      { nameEn: "Distinction Luxmore Hotel Lake Te Anau", nameZh: "蒂阿瑙盧克斯莫爾尊貴飯店", regionZh: "蒂阿瑙", regionEn: "Te Anau" },
-      { nameEn: "Sudima Hotel Christchurch Airport", nameZh: "基督城機場蘇迪瑪飯店", regionZh: "基督城", regionEn: "Christchurch" }
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "Edgewater Hotel Lake Wanaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" },
+      { nameEn: "Sudima Christchurch City", nameZh: "基督城市中心蘇迪瑪飯店", regionZh: "基督城", regionEn: "Christchurch" }
     ]
   },
   {

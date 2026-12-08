@@ -1863,32 +1863,32 @@ const FEATURED_26_30_MAP = {
     titleEn: "Cross-Time-Zone Remote Work in New Zealand: Balancing Calls, Fibre & Afternoon Trails",
     summaryZh: "把跨時區會議與深度工作留在光纖據點，將公路移動與海灣步道留給離峰時段，讓遠端旅居真正穩定。",
     summaryEn: "Anchor focus blocks and cross-time-zone calls in fibre-connected bases, saving off-peak hours for coastal walks.",
-    geoFactZh: "紐西蘭標準時間（NZST，UTC+12）與夏令時間（NZDT，UTC+13）與亞洲及歐美時區存在明顯時差，遠端旅居者安排線上會議或視訊協作時，建議將高專注度或跨時區時段固定在住宿或共同工作空間，並將戶外步道與公路移動留在離峰時段。",
-    geoFactEn: "New Zealand operates on NZST (UTC+12) and NZDT (UTC+13), creating wide offsets with Asia, Europe, and North America; schedule live calls from fixed fibre bases and keep trails and drives for off-peak hours.",
+    geoFactZh: "紐西蘭標準時間（NZST，UTC+12）與夏令時間（NZDT，UTC+13）與亞洲及歐美時區存在時差，遠端旅居者安排線上會議或視訊協作時，建議以定點光纖或穩定寬頻作為主要連線並將外出移動留給離峰時段，偏遠山區與公路則提前下載離線地圖；若同時兼顧親子作息，可善用白天空檔或下班後走附近步道、一起吃午餐，再將需要專注或補齊的工作安排在較安靜的時段，維持工作與生活節奏。",
+    geoFactEn: "New Zealand operates on NZST (UTC+12) and NZDT (UTC+13) across wide offsets with Asia, Europe, and North America; rely on fixed fibre for live calls, download offline maps before mountain drives, and when travelling with children, pair sunny morning walks or café outings with focused work during quiet nap or evening blocks.",
     sections: [
       {
-        headingZh: "避免把重要會議排在移動日或偏遠湖畔",
-        headingEn: "Never Stack Live Calls on Transit Days",
-        bodyZh: "許多人在紐西蘭邊工作邊旅行，最容易遇到兩種狀況：一是白天忙著趕路或走長步道，晚上才發現網路不穩或精神耗盡；二是把重要會議排在偏遠湖畔或移動途中，結果訊號一掉整天節奏都亂了。",
-        bodyEn: "Two habits derail working trips fast: exhausting yourself on long drives before evening calls, or booking meetings from remote lakeshores where signal drops mid-sentence."
+        headingZh: "離開日常瑣事的繁雜：步調慢下來與空氣好，心境也跟著變了",
+        headingEn: "Stepping Away from Daily Friction: Slower Pace, Cleaner Air & Clearer Perspective",
+        bodyZh: "<p class=\"mb-4\">在台灣生活久了，或在原本熟悉的工作環境裡待太久，每天往往被各種瑣碎小事、趕進度與通勤節奏推著走，心裡很容易累積煩躁與疲憊。但真正來到紐西蘭展開一段遠端旅居工作後，看待事情的感受會變得非常不同。</p><p>這裡的生活步調慢了下來，空氣乾淨開闊，光是早晨推開門呼吸一口冷冽清新的空氣、看著雲層與光影慢慢移動，整個心情就會跟著鬆開。當日常那些繁雜的瑣碎小事少了，人的注意力反而能回到真正重要的事情上——不是一直盯著待辦清單焦慮，而是有餘裕感受自己的心情、整理思緒，也更專注在陪孩子度過的每一個時刻。</p>",
+        bodyEn: "<p class=\"mb-4\">After years in a familiar commute-and-deadline routine, tiny daily errands quietly build up fatigue. Working remotely from New Zealand shifts that lens almost immediately.</p><p>The pace slows and the air feels crisp and wide. Stepping outside each morning to watch clouds drift across open skies clears mental clutter, letting your focus return to meaningful work and unhurried time with your children.</p>"
       },
       {
-        headingZh: "把「工作時段」與「移動日」清楚錯開",
-        headingEn: "Separate Work Blocks from Road Days",
-        bodyZh: "比較穩健的作息，是把「工作時段」與「移動日」錯開：住進市區或生活機能完整的城鎮時，把線上會議與深度產出集中在固定時段，午後或非工時再去走海灣步道、喝咖啡或採買食材，這樣旅居的品質會穩定許多。",
-        bodyEn: "Stay in well-serviced towns on workdays, cluster meetings and deep work into fixed blocks, and use afternoons or non-work hours for harbor walks, coffee, and groceries."
+        headingZh: "孩子知道來放鬆與玩：願意寫功課、幫忙更多，也在日常裡長大",
+        headingEn: "Growing Up on the Road: Relaxed Kids, More Initiative & Unexpected Snow Memories",
+        bodyZh: "<p class=\"mb-4\">帶孩子出來旅居時，最讓人驚喜的轉變，是孩子心態上的鬆弛與成熟。因為他們知道這趟旅程不是趕著打卡、也不是單純被塞進補習與行程表，而是來體驗生活、放鬆與探索的，所以當大人安排寫功課、整理行李，或是請他們在生活上幫忙多一點時，孩子往往更願意配合、也更有參與感。</p><p>在這樣的生活節奏裡，你能很清楚地觀察到孩子慢慢地長大了：他們開始用自己的眼睛去好奇、去探索，願意試著觀察路邊的植物、海邊的浪花或小鎮裡的陌生角落。甚至連生活中看似麻煩的狀況——像是突然遇到下雪了、或是車子輪胎在雪地裡稍微卡住——在適當安全的前提下，也能變成一家人一起動手、一起笑出來的好玩記憶。</p>",
+        bodyEn: "<p class=\"mb-4\">One of the best surprises of family remote living is how relaxed and cooperative children become. Because they know the trip is about living and exploring rather than rushing between checklists, they willingly handle homework, pack bags, and pitch in around the apartment.</p><p>You watch them grow in everyday moments—noticing roadside plants, ocean surf, and quiet village lanes. Even small hiccups like sudden snowfall or a tyre briefly stuck in snow, handled calmly and safely, turn into shared stories the whole family laughs about later.</p>"
       },
       {
-        headingZh: "夏令時間（NZDT）與跨洲協作提醒",
-        headingEn: "Watching NZDT Daylight Saving Shifts",
-        bodyZh: "紐西蘭與北半球的夏令時間切換月份相反，春季與秋季跨時區時差可能一次變動兩小時，建議在行事曆同時顯示紐西蘭當地與團隊主時區。",
-        bodyEn: "Because Southern Hemisphere daylight saving shifts opposite the north, time differences can swing by two hours—keep dual time zones visible on your calendar."
+        headingZh: "怎麼排作息？善用陽光、戶外咖啡區、午睡空檔與飯後探險",
+        headingEn: "Structuring the Day: Morning Sun, Outdoor Cafés, Quiet Work Blocks & Evening Walks",
+        bodyZh: "<p class=\"mb-4\">在跨時區遠端工作的時候，不用把自己綁死在「一定要整天關在房間裡等開會」的框架裡，只要把工作時段與生活空檔拆開，日子會順很多：</p><ul class=\"space-y-3 my-4\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">早晨有陽光時帶孩子在附近玩：</strong>清晨或上午陽光剛亮、空氣最清新的時候，帶孩子去住處附近的公園草地、海灣或短程步道走走；挑到有戶外座位區的咖啡館，孩子能安全活動，大人也能趁空檔喝杯熱飲、整理思緒。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">會議結束後一起用餐、喝杯咖啡與散步：</strong>當線上會議或一段專注工作結束後，一家人一起吃頓飯、去附近散步走走，讓眼睛離開螢幕、讓身體動一動。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">把專注工作留給午睡空檔或晚間補齊：</strong>需要高度專注或處理文字、回信的工作，排在孩子午睡或安靜休息的時段最有效率；白天留給陽光與彼此，晚上收尾後再放鬆。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">每天飯後在沒有便利商店與車水馬龍的地方探險：</strong>少了隨時被商業與車流包圍的喧囂，飯後和孩子在街上慢慢走、發現沒看過的小巷、樹影或晚霞，反而能靜下心來聽見自己的聲音，把思緒理清楚。</li></ul>",
+        bodyEn: "<p class=\"mb-4\">Splitting work blocks cleanly from daylight family time keeps cross-time-zone days calm:</p><ul class=\"space-y-3 my-4\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Morning Sunlight & Outdoor Cafés:</strong> Head to nearby parks, bays, or cafés with outdoor seating while the air is crisp so kids can roam safely while you enjoy a warm coffee.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Post-Call Lunches & Short Walks:</strong> Step away from the screen together right after meetings for a relaxed meal and fresh air.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Quiet Focus Windows:</strong> Reserve deep writing and inbox catch-up for afternoon nap hours or calm evening blocks.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">After-Dinner Neighbourhood Wanders:</strong> Without neon convenience stores or heavy traffic, evening walks through quiet lanes and sunset skies become the easiest way to unwind and clear your head.</li></ul>"
       },
       {
-        headingZh: "固定寬頻為主、行動網路與 eSIM 為備援",
-        headingEn: "Fibre Primary, Mobile eSIM as Backup",
-        bodyZh: "重要視訊協作一律以住宿光纖寬頻或共同工作空間為主連線，外出移動與臨時回覆訊息則仰賴行動網路或 eSIM，並提前把必要簡報與離線地圖存妥。",
-        bodyEn: "Rely on fixed fibre for video calls, use mobile eSIM for transit and quick replies, and keep key decks and maps cached offline."
+        headingZh: "時差、網路與公路移動的務實取捨",
+        headingEn: "Time Zones, Fibre Stability, Snow Safety & Practical Links",
+        bodyZh: "<p class=\"mb-4\">生活節奏慢下來，不代表工作與路況可以隨性忽略。紐西蘭夏令時間（NZDT）比台灣與新加坡快 5 小時（標準時間 NZST 快 4 小時），安排跨國線上會議或大型檔案傳輸時，仍要回到光纖或穩定寬頻、安靜有書桌的定點環境；外出移動或進入山區前，先下載離線地圖並備妥行動網路。若自駕遇到下雪、結冰與低溫路面，務必把安全放在第一位：不硬闖封閉或積雪過深的隘口，輪胎打滑或卡雪時先確保人車安全再冷靜處理。</p><p>旅居與家庭住宿可參考 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿</a> 與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 旅宿</a>，隨身行動網路備妥 <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>、<a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>、<a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>，步道與湖畔體驗則可搭配 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide 紐西蘭體驗</a> 與 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 交通與行程</a>。</p>",
+        bodyEn: "<p class=\"mb-4\">New Zealand runs 4 to 5 hours ahead of Taipei and Singapore depending on daylight saving. Keep video calls and large uploads on fixed fibre at a quiet desk, cache offline maps before scenic drives, and always put safety first on icy or snowy roads.</p><p>Plan family-ready stays via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a> and <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, stay online with <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>, <a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>, <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>, and add weekend outings via <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">GetYourGuide</a> and <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>.</p>"
       }
     ],
     faqs: [
@@ -1897,6 +1897,18 @@ const FEATURED_26_30_MAP = {
         qEn: "How should remote workers handle dead zones on mountain roads?",
         aZh: "出發前應先下載離線地圖與必要文件，並以定點寬頻作為主要工作連線，行動網路或 eSIM 則作為外出與臨時備援。",
         aEn: "Download offline maps and files in advance, treat fixed city fibre as your primary work connection, and use eSIM as mobile backup."
+      },
+      {
+        qZh: "帶孩子一起遠端旅居，白天或下班後怎麼安排景點比較不累？",
+        qEn: "How can parents balance remote work and outings with kids without burnout?",
+        aZh: "可利用早晨有陽光或白天空檔走住處附近的公園草地、海灣或平緩短程步道，並一起吃頓輕鬆的午餐，也可挑有戶外區的咖啡館讓孩子自在活動，再把需要專注、午睡空檔或晚上補齊的工作留在安靜的定點時段，飯後則安排附近散步探險。",
+        aEn: "Use sunny mornings for nearby parks, bays, or outdoor-seating cafés, keep deep work for nap or evening blocks, and wind down with relaxed after-dinner neighbourhood walks."
+      },
+      {
+        qZh: "跨時區安排線上會議時，在紐西蘭要注意什麼？",
+        qEn: "What should remote workers watch out for when scheduling cross-time-zone calls in New Zealand?",
+        aZh: "紐西蘭有標準時間（UTC+12）與夏令時間（UTC+13）之分，安排跨國會議前應確認當下時差與日照時間，並優先在網路穩定的住宿或工作空間進行。",
+        aEn: "Check whether New Zealand is in NZST (UTC+12) or NZDT (UTC+13) before booking international calls, and anchor meetings at a fibre-connected stay or coworking space."
       }
     ],
     dining: [

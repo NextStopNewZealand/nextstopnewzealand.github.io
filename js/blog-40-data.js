@@ -3104,51 +3104,57 @@ const EXTRA_FAMILY_41_45 = [
     titleEn: "10-Day South Island Family Route: Tekapo, Mount Cook & Wānaka at Kid-Friendly Pace",
     summaryZh: "採每兩到三天換一次住宿的節奏，搭配附廚房與洗衣機的家庭房型，讓孩子白天玩得盡興、晚上睡得安穩。",
     summaryEn: "Stay 2–3 nights per base in family apartments with kitchens and laundry to balance glacier lakes, trails, and bedtime.",
-    geoFactZh: "安排 10 天 9 夜紐西蘭南島親子自由行時，建議採「基督城進、皇后鎮出（或環線）」並於蒂卡波湖（Lake Tekapo）與皇后鎮／瓦納卡各停留 2 至 3 晚，搭配附廚房與洗衣機的家庭房型，能兼顧湖畔觀景、短程步道與孩童作息。",
-    geoFactEn: "A 10-day South Island family trip works best entering Christchurch and exiting Queenstown (or looping), spending 2–3 nights each in Tekapo and Wānaka/Queenstown in apartments with kitchens and laundry.",
+    geoFactZh: "安排 10 天紐西蘭南島親子行程時，建議聚焦基督城（Christchurch）、蒂卡波湖（Lake Tekapo）、庫克山（Aoraki / Mount Cook）與瓦納卡（Wanaka）等車程相對合理的路線，每 2 至 3 晚固定同一住宿並將單日純車程控制在輕鬆可負荷的範圍內；觀星與夜間活動應依當晚雲量與孩童睡眠狀況彈性調整，白天則選擇坡度平緩的湖畔與冰川河谷步道並做好洋蔥式保暖，下午提前採買食材與飲水，以兼顧湖山體驗、行車安全與充足睡眠。",
+    geoFactEn: "For a 10-day South Island family itinerary, focus on Christchurch, Lake Tekapo, Aoraki / Mount Cook, and Wānaka with 2–3 nights per base and manageable daily drives. Keep stargazing flexible around cloud cover and bedtime, pick flat valley walks with windproof layers, and stock groceries each afternoon.",
     sections: [
       {
-        headingZh: "每兩到三天才換一次飯店，孩子才撐得住",
-        headingEn: "Fewer Hotel Moves Mean Happier Kids",
-        bodyZh: "10 天是許多家庭第一次走南島最平衡的天數，但要讓孩子撐得住，關鍵在於「每兩到三天才換一次飯店」，而不是每天換一間。從基督城往麥肯奇盆地移動時，沿途湖水色澤與開闊草原本身就是最好的風景，不用硬排太多付費門票。",
-        bodyEn: "Staying two to three nights per base avoids daily packing fatigue—and turquoise glacier lakes and wide Mackenzie plains keep kids engaged without stacking paid attractions."
+        headingZh: "為什麼帶孩子走這條線，要先把充足睡眠放進算盤裡？",
+        headingEn: "Putting Bedtime & Sleep First on a 10-Day South Island Family Route",
+        bodyZh: "<p class=\"mb-4\">很多家庭排南島 10 天時，總想把能看的都看齊，結果每天早上收行李、白天開長途山路、晚上又硬撐著出門看星星，大人小孩的睡眠都被切得零碎。孩子一旦睡不夠、作息亂了，隔天在湖邊或步道上就容易鬧脾氣、沒胃口，原本期待的風景也變成體力消耗戰。</p><p>比較穩健的做法，是把「每 2 至 3 晚固定同一個住處」當作主軸，讓孩子有熟悉床鋪與安穩睡覺的時間；晚上要不要看星星、隔天要走哪一段步道，都以當天的精神狀態與天氣為準，不硬逼自己或孩子熬夜打卡。</p>",
+        bodyEn: "<p class=\"mb-4\">Trying to pack every South Island highlight into 10 days—switching hotels daily, driving long passes, and staying up late for stars—quickly leaves kids overtired and cranky.</p><p>Staying 2 to 3 nights per base gives children familiar beds and steady sleep; treat stargazing and hikes as flexible choices matched to weather and energy.</p>"
       },
       {
-        headingZh: "Day 1–3：基督城暖身與蒂卡波湖畔停留",
-        headingEn: "Days 1–3: Christchurch Warm-Up & Lake Tekapo",
-        bodyZh: "前兩三天先讓孩子適應氣候與時差。在蒂卡波安排觀星或夜間活動時，要誠實評估孩子的作息與當晚雲量——如果孩子平常 8 點就睡、硬拖到深夜出門看星星，隔天容易鬧脾氣；不如白天好好看普卡基湖與蒂卡波湖的藍綠色湖水，晚上視天氣與孩子精神狀況彈性決定。",
-        bodyEn: "Match stargazing to bedtime reality: enjoy Lake Pukaki and Tekapo's vivid glacial blue by day, and only head out late if skies are clear and kids are rested."
+        headingZh: "兼顧星空、冰川湖與山谷的 10 天節奏安排",
+        headingEn: "10-Day Pacing Across Tekapo, Mount Cook & Wānaka",
+        bodyZh: "<ul class=\"space-y-3 my-2\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Day 1–2｜基督城（Christchurch）落地適應與公園散步：</strong>不拉長途，在市區與公園草地吹風調時差、熟悉右駕與圓環，並於大型超市採買第一批飲水、水果與點心。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Day 3–4｜基督城至蒂卡波湖（Lake Tekapo）：</strong>中途於順路小鎮停靠伸展；連住兩晚，白天看湖水色澤與散步，夜間觀星視雲量與孩子睡意彈性決定。參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">蒂卡波觀星與湖區體驗</a>、<a href=\"https://kkday.tpk.lu/9UxILCXH\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">KKday 紐西蘭行程</a>。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Day 5–6｜蒂卡波湖至庫克山村（Aoraki / Mount Cook）：</strong>沿湖岸進山谷挑坡度平緩、路面清楚的短程步道看冰川湖景，備妥防風外套與毛帽，必要時改進室內高山中心避風。參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">庫克山與冰川湖體驗</a>。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Day 7–8｜庫克山至瓦納卡（Wānaka）：</strong>挑附廚房與洗衣機的湖區公寓把換洗衣物洗烘好、煮頓簡單晚餐，白天在湖畔草地看水鳥放風。參考 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">瓦納卡湖區體驗</a>。</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Day 9–10｜瓦納卡至箭鎮、皇后鎮返程：</strong>走平緩河谷公路避開易暈車的陡峭彎道，最後一天留足時間還車與赴機場。旅宿與交通可搭配 <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com 旅宿</a>、<a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 旅宿</a> 與 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 交通與行程</a>。</li></ul>",
+        bodyEn: "<ul class=\"space-y-3 my-2\"><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Days 1–2 · Christchurch Arrival:</strong> Unwind in city parks, adjust to right-hand drive, and stock fruit, water, and snacks at a major supermarket.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Days 3–4 · Lake Tekapo:</strong> Break the drive with a town bakery stop; stay two nights, enjoying turquoise lake views by day and flexible <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Tekapo stargazing</a> or <a href=\"https://kkday.tpk.lu/9UxILCXH\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">KKday tours</a> when skies are clear.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Days 5–6 · Aoraki / Mount Cook:</strong> Walk flat valley sections for glacier views with windproof jackets and beanies, or add <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Mount Cook glacier experiences</a>.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Days 7–8 · Wānaka:</strong> Book a lakefront apartment with kitchen and laundry to catch up on washing, cook simple dinners, and let kids play by the shore.</li><li class=\"pl-3 border-l-2 border-[#0F4C5C]\"><strong class=\"text-[#141514]\">Days 9–10 · Arrowtown, Queenstown & Departure:</strong> Take the gentler valley highway for motion-sensitive kids and leave generous airport buffer, pairing stays via <a href=\"https://trip.tpk.lu/5lJiJcRC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com</a>, <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com</a>, and <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>.</li></ul>"
       },
       {
-        headingZh: "Day 4–6：庫克山山谷與平坦步道",
-        headingEn: "Days 4–6: Flat Valley Walks at Aoraki / Mount Cook",
-        bodyZh: "進入庫克山國家公園後，挑選坡度平緩、路面清楚的步道段落，讓孩子走一段就能看到山谷與冰川景觀，不必勉強走到終點。山區風速與氣溫變化快，洋蔥式穿法與防風外套一定要隨身。",
-        bodyEn: "Choose flat, well-formed valley tracks where kids see glaciers early without needing to finish the whole trail, and always carry windproof layers."
-      },
-      {
-        headingZh: "Day 7–10：瓦納卡、皇后鎮與下午採買習慣",
-        headingEn: "Days 7–10: Wānaka, Queenstown & Afternoon Supplies",
-        bodyZh: "後段進入湖區與小鎮節奏，白天安排輕鬆散步或搭乘適合親子的觀光體驗，晚餐善用超市採買搭配餐廳換口味。根據 Google Maps 評論提醒，紐西蘭小鎮超商與餐廳打烊時間較早，下午先備好零食、水果與飲水，帶小孩出門會安心很多。",
-        bodyEn: "Mix family-friendly dining with apartment cooking, and restock fruit, snacks, and water in the afternoon before small-town shops close."
+        headingZh: "麥肯奇湖區與南阿爾卑斯山親子的三個實務提醒",
+        headingEn: "Three Practical Reminders for Alpine Family Travel & eSIM",
+        bodyZh: "<div class=\"space-y-3 my-4\"><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">下午提前採買：</strong>山區與湖區小鎮餐廳打烊早，下午先去超市買好隔天早餐、水果與簡單晚餐食材，避免天黑後孩子又餓又累。</div><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">日落前抵達住處：</strong>南島鄉間與山區公路多數無路燈，把當日車程收尾在天黑前最安心。</div><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">保留雨天與起風備案：</strong>遇起風、低雲或陣雨就改成湖畔短散步、咖啡館或室內展館，並備妥 <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>、<a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>、<a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>、<a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a> 或 <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> 隨時查氣象與路況。</div></div>",
+        bodyEn: "<div class=\"space-y-3 my-4\"><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">Shop Each Afternoon:</strong> Small-town kitchens close early—stock breakfast, fruit, and simple dinner items mid-afternoon.</div><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">Arrive Before Sunset:</strong> Many rural alpine roads are unlit; finishing drives in daylight keeps everyone relaxed.</div><div class=\"bg-[#F5F6F5] border-l-2 border-[#0F4C5C] px-4 py-3 text-sm leading-relaxed text-[#2B2F2D] rounded-none\"><strong class=\"text-[#141514]\">Keep Weather Backups & eSIM Ready:</strong> Swap windy hikes for cafés or alpine centres, and monitor forecasts via <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>, <a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>, <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a>.</div></div>"
       }
     ],
     faqs: [
       {
-        qZh: "帶小孩去蒂卡波與庫克山，什麼季節比較好？",
-        qEn: "Which season is best for visiting Tekapo and Mount Cook with kids?",
-        aZh: "春夏日照長、白天戶外時間充裕，秋冬則能看到雪山與冬季氛圍，但山區氣溫低且風大，務必依季節準備保暖衣物與防滑鞋款。",
-        aEn: "Spring and summer offer long daylight for outdoor walks, while autumn and winter bring snow-dusted peaks—pack warm layers and grippy footwear for alpine wind."
+        qZh: "帶小孩走 10 天南島親子路線，蒂卡波湖與庫克山怎麼排才不會太累？",
+        qEn: "How should families pace Lake Tekapo and Mount Cook on a 10-day South Island trip?",
+        aZh: "建議每地連住 2 晚左右，白天挑平緩短程的湖畔或冰川河谷步道、做好洋蔥式保暖，晚上觀星則依當晚雲量與孩子睡眠作息彈性決定，不勉強熬夜。",
+        aEn: "Stay around two nights in each area, pick flat valley walks with warm layers by day, and keep stargazing flexible around clouds and bedtime."
+      },
+      {
+        qZh: "帶小孩在麥肯奇湖區或南阿爾卑斯山自駕，用餐與補給要注意什麼？",
+        qEn: "What should families know about meals and groceries in Mackenzie Country?",
+        aZh: "由於部分小鎮餐館打烊較早且城鎮間距較長，建議養成下午提前在超市採買早餐、水果、飲水與點心的習慣，並盡量在日落前抵達當晚住處。",
+        aEn: "Because small-town restaurants close early and towns are spread out, restock breakfast, fruit, water, and snacks each afternoon and arrive before sunset."
+      },
+      {
+        qZh: "庫克山與湖區步道適合帶年紀較小的孩子走嗎？",
+        qEn: "Are Mount Cook and Tekapo trails suitable for younger children?",
+        aZh: "適合，只要挑選坡度平緩、路面清楚的短程步道走一段看景即可，不執著走完長線，並隨身攜帶防風外套、飲用水與防滑鞋款。",
+        aEn: "Yes—stick to flat, well-formed short sections for great glacier views without forcing full-length hikes, and carry windproof jackets, water, and grippy shoes."
       }
     ],
     dining: [
-      { nameEn: "Kohan Restaurant", nameZh: "蒂卡波湖畔景觀餐館", area: "Lake Tekapo", img: B_IMGS.routes, noteZh: "湖景與在地料理兼具，用餐時段建議提早規劃。", noteEn: "Lake-view dining in Tekapo—reserve ahead for family dinners." },
-      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村山谷咖啡館", area: "Aoraki / Mount Cook", img: B_IMGS.dining, noteZh: "走完山谷步道後喝杯熱飲、吃點簡餐很合適。", noteEn: "Warm alpine cafe ideal after a Mount Cook valley walk." },
-      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.locals, noteZh: "早晨買烘焙點心與咖啡的順路站點。", noteEn: "Reliable morning bakery before lakefront play." }
+      { nameEn: "The Greedy Cow Cafe", nameZh: "蒂卡波湖畔人氣早午餐咖啡館", area: "Lake Tekapo", img: B_IMGS.routes, noteZh: "適合親子早午餐與午間補給，尖峰時段建議提早前往。", noteEn: "Family-friendly Tekapo brunch stop—arrive early at peak hours." },
+      { nameEn: "The Old Mountaineers' Cafe", nameZh: "庫克山村山谷咖啡館", area: "Aoraki / Mount Cook", img: B_IMGS.dining, noteZh: "走完山谷步道後補充熱食與咖啡的實務落腳點。", noteEn: "Warm alpine cafe ideal after a Mount Cook valley walk." },
+      { nameEn: "Lakefront Bakery & Cafe", nameZh: "瓦納卡湖畔清晨烘焙坊", area: "Wānaka", img: B_IMGS.locals, noteZh: "早晨買麵包與熱咖啡當湖畔早餐很方便。", noteEn: "Reliable morning bakery before lakefront play." }
     ],
     stays: [
-      { nameEn: "Peppers Bluewater Resort Lake Tekapo", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
+      { nameEn: "Peppers Bluewater Resort", nameZh: "蒂卡波湖佩珀斯藍水度假村", regionZh: "蒂卡波湖", regionEn: "Lake Tekapo" },
       { nameEn: "The Hermitage Hotel Aoraki Mount Cook", nameZh: "庫克山隱士飯店", regionZh: "庫克山", regionEn: "Aoraki / Mount Cook" },
-      { nameEn: "Millbrook Resort", nameZh: "米爾布魯克度假村", regionZh: "箭鎮", regionEn: "Arrowtown" }
+      { nameEn: "Edgewater Hotel Lake Wānaka", nameZh: "瓦納卡水岸飯店", regionZh: "瓦納卡", regionEn: "Wānaka" }
     ]
   },
   {

@@ -162,42 +162,41 @@
 
       <!-- CONTACT & QUICK INQUIRY (DARK LUXURY DESK) -->
       <section id="contact-desk" class="max-w-4xl mx-auto px-6 sm:px-8 pt-20">
-        <h2 class="text-center space-y-2 mb-12">
+        <h2 class="text-center mb-12">
           <span class="block font-serif-editorial text-2xl sm:text-4xl font-light tracking-[0.16em] uppercase text-[#F4F1EA]">
             CONTACT US
           </span>
-          ${isZh ? `<span class="block text-sm sm:text-base tracking-[0.16em] text-[#D4C4A8]">聯繫我們</span>` : ""}
         </h2>
 
         <div class="bg-[#141615] border border-white/15 p-7 sm:p-10 rounded-none space-y-6">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div>
               <label for="collab-type" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4C4A8] mb-2">
-                ${isZh ? "合作類型" : "Partnership Type"}
+                Partnership Type
               </label>
               <select id="collab-type" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] rounded-none focus:outline-none focus:border-[#D4C4A8]">
-                ${PILLARS.map((p) => `<option value="${isZh ? p.subjectZh : p.subjectEn}">${isZh ? p.tagZh : p.tagEn}</option>`).join("")}
+                ${PILLARS.map((p) => `<option value="${p.subjectEn}">${p.tagEn}</option>`).join("")}
               </select>
             </div>
             <div>
               <label for="collab-org" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4C4A8] mb-2">
-                ${isZh ? "品牌／單位名稱" : "Brand / Organization"}
+                Brand / Organization
               </label>
-              <input id="collab-org" type="text" placeholder="${isZh ? "例如：紐西蘭旅宿品牌、戶外裝備或教育機構" : "e.g. Boutique Lodge, Outdoor Brand, School"}" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] placeholder-[#707773] rounded-none focus:outline-none focus:border-[#D4C4A8]" />
+              <input id="collab-org" type="text" placeholder="e.g. Boutique Lodge, Outdoor Brand, School" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] placeholder-[#707773] rounded-none focus:outline-none focus:border-[#D4C4A8]" />
             </div>
           </div>
           <div>
             <label for="collab-notes" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4C4A8] mb-2">
-              ${isZh ? "合作簡述與預計時程" : "Project Brief & Timeline"}
+              Project Brief &amp; Timeline
             </label>
-            <textarea id="collab-notes" rows="4" placeholder="${isZh ? "請簡述合作內容、拍攝／體驗需求、預期時程與聯絡方式。" : "Share your concept, filming or study scope, preferred dates, and contact details."}" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] placeholder-[#707773] rounded-none focus:outline-none focus:border-[#D4C4A8]"></textarea>
+            <textarea id="collab-notes" rows="4" placeholder="Share your concept, filming or study scope, preferred dates, and contact details." class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] placeholder-[#707773] rounded-none focus:outline-none focus:border-[#D4C4A8]"></textarea>
           </div>
           <div class="flex flex-wrap items-center justify-between gap-4 pt-3">
             <button type="button" id="collab-send-btn" class="px-8 py-3 bg-[#D4C4A8] hover:bg-[#F4F1EA] text-[#0D0E0D] text-xs font-semibold tracking-[0.2em] uppercase rounded-none whitespace-nowrap inline-flex items-center shrink-0 cursor-pointer transition-colors">
-              ${isZh ? "發送" : "Send"}
+              Send
             </button>
             <a href="./index.html" class="text-xs font-medium tracking-wider text-[#9FA6A2] hover:text-[#F4F1EA] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0">
-              ${isZh ? "返回首頁" : "Back to Home"}
+              Back to Home
             </a>
           </div>
         </div>

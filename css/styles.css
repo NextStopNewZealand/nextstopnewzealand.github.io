@@ -194,3 +194,76 @@ body {
 .dark-editorial-page .bilingual-section-heading .heading-zh {
   color: #c9cec9;
 }
+
+/* ==========================================================================
+   Site-Wide Mobile Reading, Touch & Table Optimization (<= 767px)
+   ========================================================================== */
+html {
+  scroll-padding-top: 84px;
+  -webkit-text-size-adjust: 100%;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* Keep hero and section headings crisp and balanced on narrow screens */
+  .bilingual-hero-heading .heading-en {
+    letter-spacing: 0.08em;
+    line-height: 1.18;
+  }
+
+  .bilingual-hero-heading .heading-zh {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .bilingual-section-heading .heading-en {
+    letter-spacing: 0.1em;
+    line-height: 1.25;
+  }
+
+  /* Comfortable long-form mobile reading rhythm */
+  article p,
+  article li {
+    font-size: 0.96875rem; /* 15.5px */
+    line-height: 1.85;
+    word-break: break-word;
+  }
+
+  /* Prevent comparison tables from crushing columns into 1-char vertical strips */
+  .overflow-x-auto table {
+    min-width: 560px;
+  }
+
+  .overflow-x-auto th,
+  .overflow-x-auto td {
+    padding: 0.65rem 0.75rem !important;
+    font-size: 0.8125rem;
+    line-height: 1.65;
+  }
+
+  /* Generous tap targets for buttons & filter controls */
+  button,
+  a[class*="px-"][class*="py-"] {
+    min-height: 38px;
+  }
+
+  /* Keep inline links from overflowing narrow phone viewports */
+  article p a,
+  article li a,
+  article td a {
+    white-space: normal !important;
+    display: inline !important;
+  }
+}

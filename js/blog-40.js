@@ -1101,7 +1101,68 @@
             </div>
           </div>
         </section>
+
+        <!-- RELATED JOURNAL: 3 SAME-CATEGORY STORIES -->
+        ${(() => {
+          const allArts = window.BLOG_40_ARTICLES || [];
+          const sameCat = allArts.filter((x) => x.slug !== art.slug && x.cat === art.cat);
+          const others = allArts.filter((x) => x.slug !== art.slug && x.cat !== art.cat);
+          const related = [...sameCat, ...others].slice(0, 3);
+          if (!related.length) return "";
+          return `
+            <section class="max-w-7xl mx-auto px-6 sm:px-8 py-16">
+              <div class="text-center mb-10">
+                <h2 class="font-serif-editorial text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-[#141514]">
+                  RELATED JOURNAL
+                </h2>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                ${related
+                  .map(
+                    (r) => `
+                    <a href="./article.html?slug=${encodeURIComponent(r.slug)}" class="group flex flex-col bg-[#FFFFFF] border border-[#E2E5E3] rounded-none">
+                      <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                        <img src="${r.img}" alt="${isZh ? r.titleZh : r.titleEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
+                      </div>
+                      <div class="p-5 flex-1 flex flex-col">
+                        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] mb-1.5">${r.date || ""}</p>
+                        <h3 class="font-serif-editorial text-base font-semibold text-[#141514] group-hover:text-[#0F4C5C] leading-snug mb-2 transition-colors">${isZh ? r.titleZh : r.titleEn}</h3>
+                        <p class="text-xs text-[#5E6260] leading-relaxed line-clamp-2">${isZh ? r.summaryZh : r.summaryEn}</p>
+                      </div>
+                    </a>`
+                  )
+                  .join("")}
+              </div>
+            </section>`;
+        })()}
       </article>`;
+
+    // Update OpenGraph (og:title, og:description, og:image, og:url) & Canonical URL for SEO/GEO
+    const setMeta = (attr, key, val) => {
+      let el = document.querySelector(`meta[${attr}="${key}"]`);
+      if (!el) {
+        el = document.createElement("meta");
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute("content", val);
+    };
+    const absImg = /^https?:\/\//i.test(art.img)
+      ? art.img
+      : `https://himydream.github.io/NewZealand/${String(art.img || "").replace(/^\.?\//, "")}`;
+    const canonicalHref = `https://himydream.github.io/NewZealand/article.html?slug=${encodeURIComponent(art.slug)}`;
+    setMeta("name", "description", geoFact);
+    setMeta("property", "og:title", `${title} | NEXT STOP: NEW ZEALAND`);
+    setMeta("property", "og:description", geoFact);
+    setMeta("property", "og:image", absImg);
+    setMeta("property", "og:url", canonicalHref);
+    let canon = document.querySelector('link[rel="canonical"]');
+    if (!canon) {
+      canon = document.createElement("link");
+      canon.setAttribute("rel", "canonical");
+      document.head.appendChild(canon);
+    }
+    canon.setAttribute("href", canonicalHref);
 
     // Bind Flight Tab switcher
     mount.querySelectorAll("button[data-flight-tab]").forEach((btn) => {

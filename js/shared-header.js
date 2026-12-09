@@ -956,7 +956,6 @@
                     ? `<a href="${window.NSNZ_SOCIAL_CONFIG.instagramUrl}" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>`
                     : `<span>Instagram</span>`
                 }</li>
-                <li class="whitespace-nowrap">Aotearoa / New Zealand</li>
               </ul>
             </div>
           </div>

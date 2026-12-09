@@ -897,8 +897,7 @@
           col1Title: "EXPLORE & ROUTES",
           col2Title: "FEATURES & PRACTICAL",
           col3Title: "EDITORIAL & CONNECT",
-          copyright: "© 2026 NEXT STOP: NEW ZEALAND. All rights reserved.",
-          updateNote: "Field notes, highway conditions, and seasonal schedules are updated periodically for real-world trip planning."
+          copyright: "© 2026 NEXT STOP: NEW ZEALAND. All rights reserved."
         }
       : {
           about:
@@ -906,8 +905,7 @@
           col1Title: "探索與路線",
           col2Title: "專題與實用資訊",
           col3Title: "聯繫我們",
-          copyright: "© 2026 下一站，紐西蘭（NEXT STOP: NEW ZEALAND）. All rights reserved.",
-          updateNote: "全站路線實況、季節資訊與行前筆記皆依現地觀察持續修訂，出發前請同步核對官方最新公告。"
+          copyright: "© 2026 下一站，紐西蘭（NEXT STOP: NEW ZEALAND）. All rights reserved."
         };
 
     const col1Items = NAV_ITEMS.slice(0, 4);
@@ -997,7 +995,6 @@
                 isEn ? "Privacy & Terms" : "隱私權與使用條款"
               }</a>
             </div>
-            <p class="sm:text-right">${copy.updateNote}</p>
           </div>
         </div>
       </footer>`;

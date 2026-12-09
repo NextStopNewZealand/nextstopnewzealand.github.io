@@ -425,25 +425,35 @@
               const liveImg = liveBtn && (liveBtn.parentElement?.querySelector("img") || liveBtn.closest("article, div")?.querySelector("img"));
               if (liveImg) thumb = liveImg.getAttribute("src") || "";
             }
+            if (!thumb) {
+              const catText = `${it.categoryZh || ""} ${it.categoryEn || ""} ${it.titleZh || ""} ${it.titleEn || ""}`.toLowerCase();
+              if (/溫泉|sauna|hot|pool|geothermal|聚會|身心靈/.test(catText)) {
+                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/North Island Geothermal/banner.jpg");
+              } else if (/咖啡|餐|酒|cafe|coffee|dining|bakery|winer/.test(catText)) {
+                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Auckland & Wellington Dining, Seafood &/banner.jpg");
+              } else if (/飯店|旅宿|hotel|lodge|stay|resort/.test(catText)) {
+                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/7-Day South Island/banner.jpg");
+              } else {
+                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/West Coast Glaciers &/banner.jpg");
+              }
+            }
             const mapQ = encodeURIComponent(`${it.titleEn || it.titleZh || "New Zealand"} New Zealand`);
             const mapHref = `https://www.google.com/maps/search/?api=1&query=${mapQ}`;
             return `
-            <div class="py-3.5 border-b border-[#E2E4E3] flex items-start gap-3.5">
-              ${
-                thumb
-                  ? `<a href="${it.pageUrl || "./index.html"}" class="w-20 h-16 shrink-0 overflow-hidden bg-[#F5F6F5] rounded-none block">
-                      <img src="${thumb}" alt="${escapeAttr(it.titleEn || it.titleZh)}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
-                    </a>`
-                  : ""
-              }
-              <div class="min-w-0 flex-1">
-                <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-0.5">${isZh ? it.categoryZh : it.categoryEn}</p>
-                <a href="${it.pageUrl || "./index.html"}" class="font-serif-editorial text-base font-semibold text-[#141514] hover:underline underline-offset-4 block leading-snug">
-                  ${isZh ? it.titleZh : it.titleEn}
-                </a>
-                <div class="mt-2 flex items-center gap-4">
-                  <a href="${mapHref}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0">MAP</a>
-                  <button type="button" data-nsnz-remove-saved="${escapeAttr(it.id)}" class="text-[11px] text-[#5E6260] hover:text-[#141514] underline underline-offset-2 shrink-0 cursor-pointer">
+            <div class="py-5 border-b border-[#E2E4E3] flex items-stretch gap-5 group">
+              <a href="${it.pageUrl || "./index.html"}" class="w-32 h-24 sm:w-36 sm:h-28 shrink-0 overflow-hidden bg-[#F5F6F5] border border-[#E2E4E3] rounded-none block">
+                <img src="${thumb}" alt="${escapeAttr(it.titleEn || it.titleZh)}" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 rounded-none" loading="lazy" />
+              </a>
+              <div class="min-w-0 flex-1 flex flex-col justify-between py-0.5">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#5E6260] mb-1.5">${isZh ? it.categoryZh : it.categoryEn}</p>
+                  <a href="${it.pageUrl || "./index.html"}" class="font-serif-editorial text-lg sm:text-xl font-semibold text-[#141514] hover:underline underline-offset-4 block leading-snug">
+                    ${isZh ? it.titleZh : it.titleEn}
+                  </a>
+                </div>
+                <div class="mt-3 pt-2 flex items-center gap-5">
+                  <a href="${mapHref}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0">MAP</a>
+                  <button type="button" data-nsnz-remove-saved="${escapeAttr(it.id)}" class="text-xs text-[#5E6260] hover:text-[#141514] underline underline-offset-4 shrink-0 cursor-pointer">
                     ${isZh ? "移除" : "Remove"}
                   </button>
                 </div>
@@ -506,16 +516,16 @@
       "beforeend",
       `<div id="global-saved-drawer" class="fixed inset-0 z-50 hidden">
         <div id="global-saved-backdrop" class="absolute inset-0 bg-[#141514]/45"></div>
-        <aside class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#FFFFFF] border-l border-[#E2E4E3] flex flex-col rounded-none">
-          <div class="px-6 py-5 border-b border-[#E2E4E3] flex items-center justify-between">
-            <h2 id="global-saved-drawer-title" class="font-serif-editorial text-xl font-semibold text-[#141514]">${
+        <aside class="absolute right-0 top-0 bottom-0 w-full max-w-xl bg-[#FFFFFF] border-l border-[#E2E4E3] flex flex-col rounded-none shadow-2xl">
+          <div class="px-7 py-6 border-b border-[#E2E4E3] flex items-center justify-between">
+            <h2 id="global-saved-drawer-title" class="font-serif-editorial text-2xl font-semibold text-[#141514] tracking-[0.04em]">${
               isZh ? "我的收藏" : "Saved Places"
             }</h2>
-            <button id="global-saved-close" type="button" class="text-xs font-medium text-[#5E6260] hover:text-[#141514] cursor-pointer">${
+            <button id="global-saved-close" type="button" class="text-xs font-medium tracking-[0.14em] uppercase text-[#5E6260] hover:text-[#141514] cursor-pointer">${
               isZh ? "關閉" : "Close"
             }</button>
           </div>
-          <div id="global-saved-drawer-list" class="flex-1 overflow-y-auto px-6 py-2"></div>
+          <div id="global-saved-drawer-list" class="flex-1 overflow-y-auto px-7 py-3"></div>
         </aside>
       </div>`
     );

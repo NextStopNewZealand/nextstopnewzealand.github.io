@@ -909,16 +909,10 @@
           const sc = buildSmartShowcase();
           return sc && Array.isArray(sc.items) && sc.items.length
             ? `<section class="max-w-7xl mx-auto px-6 sm:px-8 py-14 border-t border-[#141514]/15">
-                <div class="mb-10 max-w-2xl">
-                  <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#0F4C5C] mb-2">${sc.eyebrow || "CURATED DIRECTORY"}</p>
-                  <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">
-                    ${isZh ? sc.titleZh : sc.titleEn}
+                <div class="text-center mb-10">
+                  <h2 class="font-serif-editorial text-2xl sm:text-3xl font-normal tracking-[0.18em] uppercase text-[#141514]">
+                    RECOMMENDED EXPERIENCES
                   </h2>
-                  ${
-                    (isZh ? sc.introZh : sc.introEn)
-                      ? `<p class="mt-2.5 text-sm text-[#5E6260] leading-relaxed">${isZh ? sc.introZh : sc.introEn}</p>`
-                      : ""
-                  }
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 ${sc.cols === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"} gap-6">
                   ${sc.items

@@ -148,7 +148,7 @@
 
     root.innerHTML = `
       <!-- HERO -->
-      <section class="max-w-5xl mx-auto px-6 sm:px-8 pt-6 pb-14 text-center">
+      <section class="max-w-5xl mx-auto px-6 sm:px-8 pt-6 pb-12 text-center">
         <p class="text-[10px] font-semibold uppercase tracking-[0.26em] text-[#0F4C5C] mb-4">
           NEXT STOP: NEW ZEALAND · EDITORIAL DESK
         </p>
@@ -160,27 +160,6 @@
             邀約合作與多元商業模式
           </span>
         </h1>
-        <p class="mt-6 max-w-2xl mx-auto text-sm sm:text-base text-[#5E6260] leading-relaxed">
-          ${
-            isZh
-              ? "「下一站，紐西蘭」以深度實地紀錄、雙語雜誌排版與真實旅人視角為核心。歡迎品牌、觀光單位、教育機構與跨界團隊來信洽談長期且具質感的合作專案。"
-              : "Next Stop: New Zealand is built on field-tested storytelling, minimalist bilingual design, and authentic travel reporting. We welcome brands, regional boards, schools, and creative teams to collaborate."
-          }
-        </p>
-
-        <!-- FILTER BAR -->
-        <div class="mt-10 flex flex-wrap items-center justify-center gap-2.5">
-          ${filters
-            .map((f) => {
-              const active = f.id === activeFilter;
-              return `<button type="button" data-collab-filter="${f.id}" class="px-4 py-2 text-xs tracking-wider rounded-none border transition-colors whitespace-nowrap inline-flex items-center shrink-0 cursor-pointer ${
-                active
-                  ? "bg-[#141514] text-white border-[#141514]"
-                  : "bg-[#FFFFFF] text-[#141514] border-[#E2E5E3] hover:border-[#141514]"
-              }">${isZh ? f.labelZh : f.labelEn}</button>`;
-            })
-            .join("")}
-        </div>
       </section>
 
       <!-- 4 COLLABORATION PILLARS -->

@@ -146,39 +146,38 @@
 
     const visiblePillars = activeFilter === "all" ? PILLARS : PILLARS.filter((p) => p.id === activeFilter);
 
-    const heroBanner = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/banner.jpg");
-    const bottomBanner = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/West Coast Glaciers &/banner.jpg");
+    const heroBanner = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/West Coast Glaciers &/banner.jpg");
+    const bottomBanner = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/banner.jpg");
 
     root.innerHTML = `
       <!-- LUXURY DARK HERO BANNER + OFFICIAL BRAND LOGO MASTHEAD -->
       <section class="relative w-full min-h-[540px] sm:min-h-[620px] flex items-center justify-center overflow-hidden bg-[#0D0E0D] border-b border-white/10 rounded-none">
         <img
           src="${heroBanner}"
-          alt="Next Stop: New Zealand Official Brand Collaborations"
+          alt="New Zealand Glacier & Southern Alps — Next Stop: New Zealand Official Brand Collaborations"
           class="absolute inset-0 w-full h-full object-cover object-center opacity-55 scale-[1.01] rounded-none"
         />
-        <div class="absolute inset-0 bg-gradient-to-b from-[#0D0E0D]/80 via-[#0D0E0D]/60 to-[#0D0E0D]"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-[#0D0E0D]/80 via-[#0D0E0D]/55 to-[#0D0E0D]"></div>
 
         <div class="relative z-10 max-w-5xl mx-auto px-6 sm:px-8 py-20 text-center">
           <!-- OFFICIAL BRAND LOGO MARK -->
           <div class="inline-flex flex-col items-center justify-center mb-10 pb-8 border-b border-[#D4C4A8]/35">
-            <div class="w-12 h-12 border border-[#D4C4A8]/70 flex items-center justify-center mb-4 rounded-none bg-[#0D0E0D]/60">
-              <span class="font-serif-editorial text-lg tracking-[0.18em] text-[#D4C4A8]">NZ</span>
-            </div>
+            <img
+              src="./assets/nz-logo.png"
+              alt="NEXT STOP: NEW ZEALAND Official Logo"
+              class="h-16 sm:h-20 w-auto object-contain mb-5 rounded-none drop-shadow-[0_4px_20px_rgba(0,0,0,0.6)]"
+            />
             <p class="font-serif-editorial text-lg sm:text-2xl tracking-[0.34em] uppercase text-[#F4F1EA]">
               NEXT STOP: NEW ZEALAND
             </p>
-            <p class="mt-1.5 text-[11px] tracking-[0.28em] text-[#D4C4A8]">
-              下一站，紐西蘭 · OFFICIAL EDITORIAL BRAND
+            <p class="mt-1.5 text-[11px] tracking-[0.26em] text-[#D4C4A8]">
+              ${isZh ? "下一站，紐西蘭 · 官方旅遊品牌誌" : "OFFICIAL EDITORIAL BRAND"}
             </p>
           </div>
 
-          <h1 class="text-center space-y-3">
+          <h1 class="text-center">
             <span class="block font-serif-editorial text-3xl sm:text-5xl md:text-6xl font-light tracking-[0.16em] uppercase text-white leading-tight">
               COLLABORATIONS &amp; PARTNERSHIPS
-            </span>
-            <span class="block text-base sm:text-xl font-normal tracking-[0.2em] text-[#D4C4A8]">
-              邀約合作與多元商業模式
             </span>
           </h1>
         </div>
@@ -196,7 +195,7 @@
                   </div>
                   <h2 class="text-center space-y-2 mb-6">
                     <span class="block font-serif-editorial text-xl sm:text-2xl font-normal tracking-[0.12em] uppercase text-[#F4F1EA] leading-snug">${p.titleEn}</span>
-                    <span class="block text-sm sm:text-base font-normal tracking-[0.14em] text-[#D4C4A8]/90">${p.titleZh}</span>
+                    ${isZh ? `<span class="block text-sm sm:text-base font-normal tracking-[0.14em] text-[#D4C4A8]/90">${p.titleZh}</span>` : ""}
                   </h2>
                   <p class="text-sm text-[#D6DAD7] leading-relaxed mb-6">${isZh ? p.leadZh : p.leadEn}</p>
                   <ul class="space-y-3 text-xs sm:text-sm text-[#9FA6A2] leading-relaxed flex-1">
@@ -214,21 +213,21 @@
       <section class="relative w-full min-h-[380px] sm:min-h-[440px] flex items-center justify-center overflow-hidden bg-[#0D0E0D] border-y border-white/10 rounded-none">
         <img
           src="${bottomBanner}"
-          alt="New Zealand Southern Alps and Glaciers Editorial Banner"
+          alt="New Zealand Southern Skies Editorial Banner"
           class="absolute inset-0 w-full h-full object-cover object-center opacity-50 rounded-none"
           loading="lazy" decoding="async"
         />
         <div class="absolute inset-0 bg-gradient-to-t from-[#0D0E0D] via-[#0D0E0D]/55 to-[#0D0E0D]/80"></div>
         <div class="relative z-10 max-w-4xl mx-auto px-6 py-16 text-center space-y-4">
           <p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D4C4A8]">
-            AOTEAROA FIELD PRODUCTION &amp; BRAND EDITIONS
+            ${isZh ? "NEW ZEALAND FIELD PRODUCTION & BRAND EDITIONS" : "NEW ZEALAND FIELD PRODUCTION & BRAND EDITIONS"}
           </p>
           <h2 class="text-center space-y-2">
             <span class="block font-serif-editorial text-2xl sm:text-4xl font-light tracking-[0.14em] uppercase text-white">
               CRAFTED FOR LASTING PRESENCE
             </span>
-            <span class="block text-sm sm:text-lg tracking-[0.18em] text-[#D4C4A8]">
-              以真實現場與雙語美學，打造具長尾價值的品牌紀錄
+            <span class="block text-sm sm:text-lg tracking-[0.16em] text-[#D4C4A8]">
+              ${isZh ? "以真實現場與雙語美學，打造具長尾價值的品牌紀錄" : "Field-documented storytelling built for enduring bilingual brand presence"}
             </span>
           </h2>
         </div>
@@ -241,7 +240,7 @@
             START A CONVERSATION
           </span>
           <span class="block text-sm sm:text-base tracking-[0.16em] text-[#D4C4A8]">
-            聯絡洽談與專案來信
+            ${isZh ? "聯絡洽談與專案來信" : "Editorial & Partnership Inquiries"}
           </span>
         </h2>
 

@@ -1,6 +1,10 @@
-// Auto-generated photo manifest for FIELD JOURNAL & BLOG folders (all compressed to <=1600px JPG)
+// Auto-generated photo manifest for FIELD JOURNAL & BLOG folders (banner prioritized first, all <=1600px JPG)
 window.NSNZ_BLOG_FOLDER_PHOTOS = {
   "family-south-10-days": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/10-Day%20South%20Island/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/10-Day%20South%20Island/10-Day%20South%20Island2.jpg",
       "file": "10-Day South Island2.jpg"
@@ -48,10 +52,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/10-Day%20South%20Island/The%20Greedy%20Cow%20Cafe.jpg",
       "file": "The Greedy Cow Cafe.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/10-Day%20South%20Island/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "family-south-island-10-day-mackenzie-mount-cook": [
@@ -364,6 +364,10 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
   ],
   "aurora-australis-new-zealand-viewing-notes": [
     {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Aurora%20Australis%20in%20New/banner.jpg",
+      "file": "banner.jpg"
+    },
+    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Aurora%20Australis%20in%20New/Aurora%20Australis%20in%20New%20Zealand%202026-12-03%20%E4%B8%8B%E5%8D%882.02.07.jpg",
       "file": "Aurora Australis in New Zealand 2026-12-03 下午2.02.07.jpg"
     },
@@ -394,13 +398,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Aurora%20Australis%20in%20New/DETBpbgtS0d.jpg",
       "file": "DETBpbgtS0d.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Aurora%20Australis%20in%20New/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "nz-classic-road-snacks-pies-fish-chips-hokey-pokey": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Classic%20New%20Zealand%20Road%20Snacks/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Classic%20New%20Zealand%20Road%20Snacks/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8A%E5%8D%8811.15.28.jpg",
       "file": "截圖 2026-12-08 上午11.15.28.jpg"
@@ -422,10 +426,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "file": "截圖 2026-12-08 上午11.16.10.jpg"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Classic%20New%20Zealand%20Road%20Snacks/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8A%E5%8D%8811.16.33.jpg",
-      "file": "截圖 2026-12-08 上午11.16.33.jpg"
-    },
-    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Classic%20New%20Zealand%20Road%20Snacks/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8A%E5%8D%8811.16.43.jpg",
       "file": "截圖 2026-12-08 上午11.16.43.jpg"
     },
@@ -443,6 +443,10 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     }
   ],
   "cook-strait-ferry-pacing": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Crossing%20Cook%20Strait%20by/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Crossing%20Cook%20Strait%20by/2Old%20St%20Paul%27s.jpg",
       "file": "2Old St Paul's.jpg"
@@ -490,13 +494,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Crossing%20Cook%20Strait%20by/Wellington.jpg",
       "file": "Wellington.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Crossing%20Cook%20Strait%20by/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "doc-campsites-vs-holiday-parks": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/DOC%20Campsites%20vs./Deer%20Flat%20Campsite%20%28DOC%29.jpg",
+      "file": "Deer Flat Campsite (DOC).jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/DOC%20Campsites%20vs./DOC%20Campsites.jpg",
       "file": "DOC Campsites.jpg"
@@ -504,10 +508,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/DOC%20Campsites%20vs./DOC%20Campsites1.jpg",
       "file": "DOC Campsites1.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/DOC%20Campsites%20vs./Deer%20Flat%20Campsite%20%28DOC%29.jpg",
-      "file": "Deer Flat Campsite (DOC).jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/DOC%20Campsites%20vs./Lake%20Okareka%20Campsite.jpg",
@@ -536,6 +536,10 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
   ],
   "tekapo-mt-cook-stargazing-stay": [
     {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Driving%20in%20Fog%2C%20Strong/banner.jpg",
+      "file": "banner.jpg"
+    },
+    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Driving%20in%20Fog%2C%20Strong/Driving%20in%20Fog%202026-12-07%20%E4%B8%8B%E5%8D%883.05.12.jpg",
       "file": "Driving in Fog 2026-12-07 下午3.05.12.jpg"
     },
@@ -558,13 +562,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Driving%20in%20Fog%2C%20Strong/Driving%20in%20Fog%202026-12-07%20%E4%B8%8B%E5%8D%883.09.08.jpg",
       "file": "Driving in Fog 2026-12-07 下午3.09.08.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Driving%20in%20Fog%2C%20Strong/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "family-campervan-self-drive-campsites-supplies": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Family%20Campervan/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Family%20Campervan/Boyes%20Beach%20Reserve.jpg",
       "file": "Boyes Beach Reserve.jpg"
@@ -576,10 +580,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Family%20Campervan/DOC%20Campsites1.jpg",
       "file": "DOC Campsites1.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Family%20Campervan/Deer%20Flat%20Campsite%20%28DOC%29.jpg",
-      "file": "Deer Flat Campsite (DOC).jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Family%20Campervan/Lake%20Okareka%20Campsite.jpg",
@@ -596,20 +596,8 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
   ],
   "hooker-valley-track-alternatives": [
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Hooker%20Valley%20Track.jpg",
-      "file": "Hooker Valley Track.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Tasman%20Glacier%20View.jpg",
-      "file": "Tasman Glacier View.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Tasman%20Glacier%20View2.jpg",
-      "file": "Tasman Glacier View2.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Tasman%20Glacier%20View6.jpg",
-      "file": "Tasman Glacier View6.jpg"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/banner.jpg",
+      "file": "banner.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/asman%20Glacier%20View%20Track%202026-12-04%20%E4%B8%8A%E5%8D%8810.11.12.jpg",
@@ -632,11 +620,27 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "file": "asman Glacier View Track.jpg"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/banner.jpg",
-      "file": "banner.jpg"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Hooker%20Valley%20Track.jpg",
+      "file": "Hooker Valley Track.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Tasman%20Glacier%20View.jpg",
+      "file": "Tasman Glacier View.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Tasman%20Glacier%20View2.jpg",
+      "file": "Tasman Glacier View2.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Hooker%20Valley%20Track/Tasman%20Glacier%20View6.jpg",
+      "file": "Tasman Glacier View6.jpg"
     }
   ],
   "transit-showers-lounges-sin-hkg-akl": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/2.jpg",
       "file": "2.jpg"
@@ -658,6 +662,14 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "file": "Hong Kong Airport Transit Dining.jpg"
     },
     {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/ibis%20budget%20Auckland%20Airport.jpg",
+      "file": "ibis budget Auckland Airport.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/ibis%20budget%20Auckland%20Airport3.jpg",
+      "file": "ibis budget Auckland Airport3.jpg"
+    },
+    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/Novotel%20Auckland%20Airport.jpg",
       "file": "Novotel Auckland Airport.jpg"
     },
@@ -668,21 +680,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/Singapore%20Changi%20Transit%20Dining.jpg",
       "file": "Singapore Changi Transit Dining.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/banner.jpg",
-      "file": "banner.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/ibis%20budget%20Auckland%20Airport.jpg",
-      "file": "ibis budget Auckland Airport.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Long-Haul%20Transit%20Notes/ibis%20budget%20Auckland%20Airport3.jpg",
-      "file": "ibis budget Auckland Airport3.jpg"
     }
   ],
   "rotorua-geothermal-redwoods-culture": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/1855%20lookout.jpg",
       "file": "1855 lookout.jpg"
@@ -690,38 +694,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/1855%20lookout2.jpg",
       "file": "1855 lookout2.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Homer%20Tunnel.jpg",
-      "file": "Homer Tunnel.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Hundred%20Falls.jpg",
-      "file": "Hundred Falls.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge.jpg",
-      "file": "Tūtoko River Bridge.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge5.jpg",
-      "file": "Tūtoko River Bridge5.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge6.jpg",
-      "file": "Tūtoko River Bridge6.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.16.05.jpg",
-      "file": "截圖 2026-12-09 上午10.16.05.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.18.09.jpg",
-      "file": "截圖 2026-12-09 上午10.18.09.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.18.54.jpg",
-      "file": "截圖 2026-12-09 上午10.18.54.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road%20%28SH94%29/Alpine%20Centre.jpg",
@@ -738,6 +710,14 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road%20%28SH94%29/Eglinton%20Valley2.jpg",
       "file": "Eglinton Valley2.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Homer%20Tunnel.jpg",
+      "file": "Homer Tunnel.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Hundred%20Falls.jpg",
+      "file": "Hundred Falls.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road%20%28SH94%29/Lake%20Te%20Anau.jpg",
@@ -758,9 +738,33 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road%20%28SH94%29/Saturn%20%28Parearau%29%20-%20Solar%20System%20Walk.jpg",
       "file": "Saturn (Parearau) - Solar System Walk.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge.jpg",
+      "file": "Tūtoko River Bridge.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge5.jpg",
+      "file": "Tūtoko River Bridge5.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.16.05.jpg",
+      "file": "截圖 2026-12-09 上午10.16.05.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.18.09.jpg",
+      "file": "截圖 2026-12-09 上午10.18.09.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.18.54.jpg",
+      "file": "截圖 2026-12-09 上午10.18.54.jpg"
     }
   ],
   "new-zealand-seasons-daylight-weather-flexibility": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Sound%20Day%20Trip%20vs.%20Staying%20in%20Te%20Anau/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Sound%20Day%20Trip%20vs.%20Staying%20in%20Te%20Anau/Bowen%20Falls.jpg",
       "file": "Bowen Falls.jpg"
@@ -768,10 +772,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Sound%20Day%20Trip%20vs.%20Staying%20in%20Te%20Anau/Milford%20Road%20Merchant.jpg",
       "file": "Milford Road Merchant.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Sound%20Day%20Trip%20vs.%20Staying%20in%20Te%20Anau/Milford%20Sound%20Breakwater%20Walkway%20Lookout.jpg",
-      "file": "Milford Sound Breakwater Walkway Lookout.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Sound%20Day%20Trip%20vs.%20Staying%20in%20Te%20Anau/Milford%20Sound%20Lodg.jpg",
@@ -820,6 +820,10 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
   ],
   "milford-sound-fatigue-check": [
     {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Car%20Hire/banner.jpg",
+      "file": "banner.jpg"
+    },
+    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Car%20Hire/New%20Zealand%20Car%20Hire%202026-12-07%20%E4%B8%8B%E5%8D%883.12.57.jpg",
       "file": "New Zealand Car Hire 2026-12-07 下午3.12.57.jpg"
     },
@@ -834,40 +838,20 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Car%20Hire/New%20Zealand%20Car%20Hire%202026-12-07%20%E4%B8%8B%E5%8D%883.13.59.jpg",
       "file": "New Zealand Car Hire 2026-12-07 下午3.13.59.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Car%20Hire/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "new-zealand-trip-closing-notes-weather-rhythm": [
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.07.jpg",
-      "file": "截圖 2026-12-09 上午10.20.07.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.14.jpg",
-      "file": "截圖 2026-12-09 上午10.20.14.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.35.jpg",
-      "file": "截圖 2026-12-09 上午10.20.35.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.51.jpg",
-      "file": "截圖 2026-12-09 上午10.20.51.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.21.03.jpg",
-      "file": "截圖 2026-12-09 上午10.21.03.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing%20Notes/Wellington.jpg",
-      "file": "Wellington.jpg"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/banner.jpg",
+      "file": "banner.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing%20Notes/banner.jpg",
       "file": "banner.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing%20Notes/Wellington.jpg",
+      "file": "Wellington.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing%20Notes/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8A%E5%8D%8810.43.18.jpg",
@@ -884,9 +868,29 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing%20Notes/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8A%E5%8D%8810.48.47.jpg",
       "file": "截圖 2026-12-08 上午10.48.47.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.07.jpg",
+      "file": "截圖 2026-12-09 上午10.20.07.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.14.jpg",
+      "file": "截圖 2026-12-09 上午10.20.14.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.20.51.jpg",
+      "file": "截圖 2026-12-09 上午10.20.51.jpg"
+    },
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Closing/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.21.03.jpg",
+      "file": "截圖 2026-12-09 上午10.21.03.jpg"
     }
   ],
   "green-warrant-campervan-2026": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Self-Contained%20Campervan/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Self-Contained%20Campervan/Active%20Pop%20Top%20Select%202026-12-04%20%E4%B8%8A%E5%8D%8810.23.52.jpg",
       "file": "Active Pop Top Select 2026-12-04 上午10.23.52.jpg"
@@ -942,13 +946,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Self-Contained%20Campervan/New%20Zealand%20Self-Contained%20Campervan%202026-12-04%20%E4%B8%8A%E5%8D%8810.17.37.jpg",
       "file": "New Zealand Self-Contained Campervan 2026-12-04 上午10.17.37.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Self-Contained%20Campervan/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "nz-right-hand-drive-one-lane-bridges-gravel": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Wine%20%26%20Slow/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Wine%20%26%20Slow/ANZAC%20War%20.jpg",
       "file": "ANZAC War .jpg"
@@ -968,10 +972,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Wine%20%26%20Slow/Art%20Deco5.jpg",
       "file": "Art Deco5.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Wine%20%26%20Slow/Askerne%20Estate%20Winery.jpg",
-      "file": "Askerne Estate Winery.jpg"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/New%20Zealand%20Wine%20%26%20Slow/Askerne%20Estate%20Winery5.jpg",
@@ -1020,6 +1020,10 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
   ],
   "family-slow-travel-lakeside-supermarket-rhythm": [
     {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/banner.jpg",
+      "file": "banner.jpg"
+    },
+    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Hilton%20Lake%20Taupo.jpg",
       "file": "Hilton Lake Taupo.jpg"
     },
@@ -1066,13 +1070,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84.jpg",
       "file": "Taupō.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "otago-central-rail-trail-ebike": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pairing%20DOC%20Campsites/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pairing%20DOC%20Campsites/Orange%20Sheep%20Campervan.jpg",
       "file": "Orange Sheep Campervan.jpg"
@@ -1104,13 +1108,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pairing%20DOC%20Campsites/Orange%20Sheep%20Campervan2.jpg",
       "file": "Orange Sheep Campervan2.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pairing%20DOC%20Campsites/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "new-zealand-supermarket-20-essentials": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World%202026-12-07%20%E4%B8%8B%E5%8D%881.55.13.jpg",
       "file": "Pak'nSAVE、Woolworths 與 New World 2026-12-07 下午1.55.13.jpg"
@@ -1134,13 +1138,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World%202026-12-07%20%E4%B8%8B%E5%8D%881.59.09.jpg",
       "file": "Pak'nSAVE、Woolworths 與 New World 2026-12-07 下午1.59.09.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Pak%27nSAVE%E3%80%81Woolworths%20%E8%88%87%20New%20World/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "new-zealand-without-a-car-trains-buses-tours": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Queenstown%20Pacing/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Queenstown%20Pacing/2Skyline%20Gondola.jpg",
       "file": "2Skyline Gondola.jpg"
@@ -1196,13 +1200,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Queenstown%20Pacing/Wilkin%20River%20Jets2.jpg",
       "file": "Wilkin River Jets2.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Queenstown%20Pacing/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "kaikoura-whale-watching-seals-family": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Remote%20Working%20in%20New%20Zealand/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Remote%20Working%20in%20New%20Zealand/Atrium%20Cafe%20%26%20Eatery.jpg",
       "file": "Atrium Cafe & Eatery.jpg"
@@ -1222,13 +1226,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Remote%20Working%20in%20New%20Zealand/Remote%20Working%20in%20New%20Zealand.jpg",
       "file": "Remote Working in New Zealand.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Remote%20Working%20in%20New%20Zealand/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "west-coast-glaciers-fox-franz-josef": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Right-Hand%20Drive/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Right-Hand%20Drive/Right-Hand%20Drive%202026-12-07%20%E4%B8%8B%E5%8D%882.59.37.jpg",
       "file": "Right-Hand Drive 2026-12-07 下午2.59.37.jpg"
@@ -1248,13 +1252,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Right-Hand%20Drive/Right-Hand%20Drive%202026-12-07%20%E4%B8%8B%E5%8D%883.02.25.jpg",
       "file": "Right-Hand Drive 2026-12-07 下午3.02.25.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Right-Hand%20Drive/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "wellington-auckland-remote-2weeks": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two%20Weeks%20Working/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two%20Weeks%20Working/Extra%20Extra%20Cafe.jpg",
       "file": "Extra Extra Cafe.jpg"
@@ -1288,10 +1292,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "file": "Wellington.jpg"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two%20Weeks%20Working/banner.jpg",
-      "file": "banner.jpg"
-    },
-    {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two%20Weeks%20Working/%E6%88%AA%E5%9C%96%202026-12-04%20%E4%B8%8A%E5%8D%889.46.31.jpg",
       "file": "截圖 2026-12-04 上午9.46.31.jpg"
     },
@@ -1305,6 +1305,10 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     }
   ],
   "milford-sound-te-anau-overnight": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two-Berth%20vs.%20Large/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two-Berth%20vs.%20Large/Active%20Pop%20Top%20Select%202026-12-04%20%E4%B8%8A%E5%8D%8810.24.05%202026-12-04%20%E4%B8%8A%E5%8D%8810.26.40.jpg",
       "file": "Active Pop Top Select 2026-12-04 上午10.24.05 2026-12-04 上午10.26.40.jpg"
@@ -1340,13 +1344,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two-Berth%20vs.%20Large/Orange%20Sheep%20Campervan2.jpg",
       "file": "Orange Sheep Campervan2.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Two-Berth%20vs.%20Large/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "how-many-days-new-zealand-7-10-14-tradeoffs": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/West%20Coast%20Glaciers%20%26/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/West%20Coast%20Glaciers%20%26/Fox%20Glacier2.jpg",
       "file": "Fox Glacier2.jpg"
@@ -1382,13 +1386,13 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/West%20Coast%20Glaciers%20%26/Franz%20Josef.jpg",
       "file": "Franz Josef.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/West%20Coast%20Glaciers%20%26/banner.jpg",
-      "file": "banner.jpg"
     }
   ],
   "auckland-cafes-slow-living-solo-remote": [
+    {
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/banner.jpg",
+      "file": "banner.jpg"
+    },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/1Remedy%20Coffee.jpg",
       "file": "1Remedy Coffee.jpg"
@@ -1464,10 +1468,6 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/Remedy%20Coffee.jpg",
       "file": "Remedy Coffee.jpg"
-    },
-    {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/banner.jpg",
-      "file": "banner.jpg"
     }
   ]
 };
@@ -1487,6 +1487,10 @@ window.NSNZ_CAFE_PHOTOS = [
   {
     "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/Atomic%20Coffee%20Roasters5.jpg",
     "file": "Atomic Coffee Roasters5.jpg"
+  },
+  {
+    "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/banner.jpg",
+    "file": "banner.jpg"
   },
   {
     "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/Bestie%20Cafe.jpg",
@@ -1547,9 +1551,5 @@ window.NSNZ_CAFE_PHOTOS = [
   {
     "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/Remedy%20Coffee.jpg",
     "file": "Remedy Coffee.jpg"
-  },
-  {
-    "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/cafe/banner.jpg",
-    "file": "banner.jpg"
   }
 ];

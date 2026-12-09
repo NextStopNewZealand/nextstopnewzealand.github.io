@@ -351,8 +351,10 @@
       if (category === "flight") return PL.trip;
       if (category === "stay") return PL.booking;
       if (category === "esim") return PL.klookEsim || "https://klook.tpk.lu/3Ih3N5Fl";
-      if (clean && !/getyourguide|trip\.com|expedia|booking/i.test(clean)) return buildTripExpUrl(clean);
-      return PL.getyourguide;
+      const gygKw = clean && !/getyourguide|trip\.com|expedia|booking/i.test(clean) ? clean : "New Zealand";
+      return typeof window.buildGygSearchUrl === "function"
+        ? window.buildGygSearchUrl(gygKw)
+        : `https://www.getyourguide.com/s/?q=${encodeURIComponent(gygKw + " New Zealand")}&partner_id=0P5GPUI&utm_medium=online_publisher`;
     };
     window.NZ_ATTRACTION_LINKS = NZ_ATTRACTION_LINKS;
     window.resolveAttractionLink = resolveAttractionLink;
@@ -396,17 +398,27 @@
     const enrichBody = (raw) => {
       if (!raw) return "";
       const rules = isZh ? zhRules : enRules;
-      // 1. Upgrade generic GetYourGuide links to dynamic partner_id=0P5GPUI search deep links
-      let upgraded = String(raw).replace(
-        /<a\b([^>]*?)href="https:\/\/getyourguide\.tpk\.lu\/6HupJNot"([^>]*)>([\s\S]*?)<\/a>/gi,
-        (full, pre, post, label) => {
-          const cleanLabel = label.replace(/<[^>]+>/g, "").replace(/GetYourGuide/gi, "").trim() || art.titleEn || "New Zealand";
-          const gygUrl = typeof window.buildGygSearchUrl === "function"
-            ? window.buildGygSearchUrl(cleanLabel)
-            : `https://www.getyourguide.com/s/?q=${encodeURIComponent(cleanLabel + " New Zealand")}&partner_id=0P5GPUI&utm_medium=online_publisher`;
-          return `<a${pre}href="${gygUrl}"${post}>${label}</a>`;
-        }
-      );
+      // 1. Upgrade generic GetYourGuide links and inline Trip.com Things-to-Do search links to prioritize GetYourGuide dynamic search deep links (partner_id=0P5GPUI)
+      const toGygDeep = (kw) =>
+        typeof window.buildGygSearchUrl === "function"
+          ? window.buildGygSearchUrl(kw)
+          : `https://www.getyourguide.com/s/?q=${encodeURIComponent(String(kw || "New Zealand").trim() + " New Zealand")}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+      let upgraded = String(raw)
+        .replace(
+          /<a\b([^>]*?)href="https:\/\/getyourguide\.tpk\.lu\/6HupJNot"([^>]*)>([\s\S]*?)<\/a>/gi,
+          (full, pre, post, label) => {
+            const cleanLabel = label.replace(/<[^>]+>/g, "").replace(/GetYourGuide/gi, "").trim() || art.titleEn || "New Zealand";
+            return `<a${pre}href="${toGygDeep(cleanLabel)}"${post}>${label}</a>`;
+          }
+        )
+        .replace(
+          /<a\b([^>]*?)href="https:\/\/www\.trip\.com\/things-to-do\/list\?keyword=([^"&]+)[^"]*"([^>]*)>([\s\S]*?)<\/a>/gi,
+          (full, pre, encodedKw, post, label) => {
+            let kw = "";
+            try { kw = decodeURIComponent(encodedKw); } catch (_) { kw = encodedKw; }
+            return `<a${pre}href="${toGygDeep(kw || label.replace(/<[^>]+>/g, "").trim())}"${post}>${label}</a>`;
+          }
+        );
       // 2. Ensure every external <a> tag has whitespace-nowrap inline-flex items-center shrink-0
       upgraded = upgraded.replace(/<a\b([^>]*?)class="([^"]*)"([^>]*)>/gi, (m, pre, cls, post) => {
         if (cls.includes("whitespace-nowrap")) return m;
@@ -936,7 +948,14 @@
                             <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapQuery)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#141514] hover:text-[#0F4C5C] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0 transition-colors">MAP</a>
                             ${
                               item.expUrl
-                                ? `<a href="${item.expUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0F4C5C] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0 transition-colors">${isZh ? "探索行程" : "TOURS"}</a>`
+                                ? (() => {
+                                    const finalExpUrl = /trip\.com\/things-to-do\/list/i.test(item.expUrl)
+                                      ? (typeof window.buildGygSearchUrl === "function"
+                                          ? window.buildGygSearchUrl(item.nameEn)
+                                          : `https://www.getyourguide.com/s/?q=${encodeURIComponent(item.nameEn + " New Zealand")}&partner_id=0P5GPUI&utm_medium=online_publisher`)
+                                      : item.expUrl;
+                                    return `<a href="${finalExpUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0F4C5C] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0 transition-colors">${isZh ? "探索行程" : "TOURS"}</a>`;
+                                  })()
                                 : ""
                             }
                           </div>

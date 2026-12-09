@@ -909,8 +909,28 @@ const FEATURED_5_OVERRIDES = [
         headingEn: "How Well Do Campervans Sleep? Beds, Warmth, Airflow & Level Ground",
         bodyZh: "· <strong>固定床 vs. 拼裝床</strong>：固定床（車尾橫床／縱床或車頂升降床）不用每天拆組餐桌椅與收棉被，睡感最穩定；拼裝床白天座位多，但每天拆組較花時間且接縫平整度因車而異。<br>· <strong>床墊與尺寸</strong>：訂車前先看清床鋪長寬與泡棉／記憶棉配置，身高較高者才不會睡得拘束。<br>· <strong>保暖、暖氣與通風</strong>：山區早晚溫差大，善用洋蔥式睡衣與保暖襪，搭配暖氣與通風口微調，能降低濕氣與窗戶起霧。<br>· <strong>車身水平與避風位置</strong>：停車盡量找平坦、有樹林或地形稍微擋風的位置，能減少車身傾斜、晃動與風切聲；連續多日車宿後也可穿插入住 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Booking.com 湖區旅宿</a> 徹底放鬆。",
         bodyEn: "· <strong>Fixed vs. convertible beds</strong>: Fixed rear or drop-down beds skip nightly dinette assembly and feel more consistent.<br>· <strong>Dimensions & mattresses</strong>: Check exact bed length before booking if you are tall.<br>· <strong>Warmth & airflow</strong>: Pair merino sleepwear with moderate heating and a cracked vent to prevent condensation.<br>· <strong>Level, sheltered parking</strong>: Flat, wind-sheltered spots stop rolling and wind shake—and mixing in a <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">lakefront hotel night</a> keeps energy high."
+      },
+      {
+        headingZh: "跟著照片過一天：把露營車開成移動的南島餐桌與起居室",
+        headingEn: "A Day in Pictures: Turning Your Campervan into a Moving Alpine Home",
+        bodyZh: "<p class=\"mb-4\">真正讓人愛上紐西蘭露營車的，從來不是「省下多少飯店錢」，而是每一張照片背後那種把家搬到風景第一排的自由感：</p><p class=\"mb-4\">清晨七點在 <strong>Holiday Park</strong> 醒來，拔掉 240V 外接電源線、拉開側門就是清冽山風；把 <strong>Active Pop Top</strong> 的升降車頂收妥，順路開到 <strong>Lakefront Bakery & Cafe</strong> 買兩杯熱騰騰的 Flat White 與剛出爐的酸種可頌，直接把湖岸當作晨間餐桌。</p><p>午後沿著普卡基湖開往雪峰，在 <strong>Mt Cook Alpine Salmon Shop</strong> 帶走一盒冰川冷水養殖的鮮甜帝王鮭生魚片，轉個彎停在合法觀景台拉開車尾門，眼前就是冰川與南阿爾卑斯山稜線——不需要趕著 Check-in，也不怕餐廳提早打烊，這才是露營車在紐西蘭最真實的日常節奏。</p>",
+        bodyEn: "<p class=\"mb-4\">What makes campervanning in New Zealand unforgettable isn't saving hotel money—it's waking up with the landscape right outside your sliding door:</p><p class=\"mb-4\">Unplug your 240V lead at a crisp morning <strong>Holiday Park</strong>, lower the <strong>Active Pop Top</strong> roof, and roll down to <strong>Lakefront Bakery & Cafe</strong> for Flat Whites and warm sourdough pastries by the water.</p><p>By afternoon, follow turquoise Lake Pukaki to <strong>Mt Cook Alpine Salmon Shop</strong> for glacier-fed King Salmon sashimi, then pull into a legal alpine lookout and open the rear doors to snow-dusted peaks—no rush for hotel check-in, no worrying about early rural kitchen closures.</p>"
       }
     ],
+    editorialShowcase: {
+      cols: 4,
+      eyebrow: "ON THE ROAD · PHOTO STORY STOPS",
+      titleZh: "露營車實景故事線：從車款起居到公路餐桌",
+      titleEn: "Campervan Field Story: Cabin Flow & Road-Side Stops",
+      introZh: "結合本文實景照片，呈現紐西蘭露營車從車內空間、假日公園水電營位到湖畔烘焙與冰川鮭魚的真實日常。",
+      introEn: "Four real scenes from our campervan photo roll—from pop-top cabin space and powered Holiday Parks to lakeside bakeries and glacial salmon.",
+      items: [
+        { nameEn: "Active Pop Top Select", regionZh: "車款起居", regionEn: "Campervan", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/New Zealand Self-Contained Campervan/Active Pop Top Select 2026-12-04 上午10.23.52.jpg"), descZh: "兼顧山路靈活度與車內站立高度的升降頂配置，雙人或小家庭進出城鎮與單線橋最輕鬆。", descEn: "Nimble pop-top layout balancing standing headroom with effortless handling on winding alpine roads.", mapQuery: "Christchurch Airport Campervan Rental New Zealand", expUrl: "https://expedia.tpk.lu/wUUxd1BI" },
+        { nameEn: "Holiday Park Powered Site", regionZh: "水電營位", regionEn: "Holiday Park", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/New Zealand Self-Contained Campervan/Holiday Park.jpg"), descZh: "接上 240V 岸電讓暖氣與冰箱穩定運作，同時享有熱水淋浴、共用大廚房與洗烘衣機能。", descEn: "Plug into 240V shore power for steady heating and refrigeration, plus hot showers, kitchens, and laundry.", mapQuery: "TOP 10 Holiday Park New Zealand", expUrl: "https://booking.tpk.lu/lxERA9sG" },
+        { nameEn: "Mt Cook Alpine Salmon Shop", regionZh: "普卡基湖畔", regionEn: "Lake Pukaki", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/New Zealand Self-Contained Campervan/Mt Cook Alpine Salmon Shop.jpg"), descZh: "露營車必停的冰川冷水帝王鮭直營小木屋，現買生魚片配湖山景致就是最奢華的公路午餐。", descEn: "Must-stop glacial King Salmon shop facing Lake Pukaki—fresh sashimi right out of your campervan.", mapQuery: "Mt Cook Alpine Salmon Shop Lake Pukaki New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Mount%20Cook%20Tasman%20Glacier%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_van" },
+        { nameEn: "Lakefront Bakery & Cafe", regionZh: "清晨烘焙", regionEn: "Wānaka", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/New Zealand Self-Contained Campervan/Lakefront Bakery & Cafe.jpg"), descZh: "清晨離開營地後的第一站，買杯 Flat White 與現烤麵包，把湖畔草地變成最從容的早餐桌。", descEn: "First stop after leaving camp—grab Flat Whites and fresh pastries for an unhurried lakeside breakfast.", mapQuery: "Lakefront Bakery Cafe Wanaka New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Wanaka%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_van" }
+      ]
+    },
     faqs: [
       {
         qZh: "第一次開露營車，什麼時候最適合搭配住一般飯店或 Holiday Park？",

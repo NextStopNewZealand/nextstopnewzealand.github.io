@@ -146,41 +146,62 @@
 
     const visiblePillars = activeFilter === "all" ? PILLARS : PILLARS.filter((p) => p.id === activeFilter);
 
+    const heroBanner = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/banner.jpg");
+    const bottomBanner = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/West Coast Glaciers &/banner.jpg");
+
     root.innerHTML = `
-      <!-- HERO -->
-      <section class="max-w-5xl mx-auto px-6 sm:px-8 pt-6 pb-12 text-center">
-        <p class="text-[10px] font-semibold uppercase tracking-[0.26em] text-[#0F4C5C] mb-4">
-          NEXT STOP: NEW ZEALAND · EDITORIAL DESK
-        </p>
-        <h1 class="text-center space-y-3">
-          <span class="block font-serif-editorial text-3xl sm:text-5xl font-normal tracking-[0.14em] uppercase text-[#141514] leading-tight">
-            COLLABORATIONS &amp; PARTNERSHIPS
-          </span>
-          <span class="block text-base sm:text-xl font-normal tracking-[0.16em] text-[#5E6260]">
-            邀約合作與多元商業模式
-          </span>
-        </h1>
+      <!-- LUXURY DARK HERO BANNER + OFFICIAL BRAND LOGO MASTHEAD -->
+      <section class="relative w-full min-h-[540px] sm:min-h-[620px] flex items-center justify-center overflow-hidden bg-[#0D0E0D] border-b border-white/10 rounded-none">
+        <img
+          src="${heroBanner}"
+          alt="Next Stop: New Zealand Official Brand Collaborations"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-55 scale-[1.01] rounded-none"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-[#0D0E0D]/80 via-[#0D0E0D]/60 to-[#0D0E0D]"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 sm:px-8 py-20 text-center">
+          <!-- OFFICIAL BRAND LOGO MARK -->
+          <div class="inline-flex flex-col items-center justify-center mb-10 pb-8 border-b border-[#D4C4A8]/35">
+            <div class="w-12 h-12 border border-[#D4C4A8]/70 flex items-center justify-center mb-4 rounded-none bg-[#0D0E0D]/60">
+              <span class="font-serif-editorial text-lg tracking-[0.18em] text-[#D4C4A8]">NZ</span>
+            </div>
+            <p class="font-serif-editorial text-lg sm:text-2xl tracking-[0.34em] uppercase text-[#F4F1EA]">
+              NEXT STOP: NEW ZEALAND
+            </p>
+            <p class="mt-1.5 text-[11px] tracking-[0.28em] text-[#D4C4A8]">
+              下一站，紐西蘭 · OFFICIAL EDITORIAL BRAND
+            </p>
+          </div>
+
+          <h1 class="text-center space-y-3">
+            <span class="block font-serif-editorial text-3xl sm:text-5xl md:text-6xl font-light tracking-[0.16em] uppercase text-white leading-tight">
+              COLLABORATIONS &amp; PARTNERSHIPS
+            </span>
+            <span class="block text-base sm:text-xl font-normal tracking-[0.2em] text-[#D4C4A8]">
+              邀約合作與多元商業模式
+            </span>
+          </h1>
+        </div>
       </section>
 
-      <!-- 4 COLLABORATION PILLARS -->
-      <section class="max-w-6xl mx-auto px-6 sm:px-8 pb-20">
+      <!-- 4 COLLABORATION PILLARS (DARK OBSIDIAN GALLERY CARDS) -->
+      <section class="max-w-6xl mx-auto px-6 sm:px-8 py-20">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
           ${visiblePillars
             .map((p) => {
-              const mailHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(isZh ? p.subjectZh : p.subjectEn)}`;
               return `
-                <article id="pillar-${p.id}" class="flex flex-col bg-[#F5F6F5] border border-[#E2E5E3] p-7 sm:p-9 rounded-none">
-                  <div class="flex items-center justify-between gap-4 border-b border-[#141514]/15 pb-4 mb-6">
-                    <span class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#0F4C5C]">${p.no} · ${isZh ? p.tagZh : p.tagEn}</span>
+                <article id="pillar-${p.id}" class="flex flex-col bg-[#141615] border border-white/10 hover:border-[#D4C4A8]/50 p-8 sm:p-10 rounded-none transition-colors">
+                  <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-4 mb-6">
+                    <span class="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#D4C4A8]">${p.no} · ${isZh ? p.tagZh : p.tagEn}</span>
                   </div>
-                  <h2 class="text-center space-y-1.5 mb-5">
-                    <span class="block font-serif-editorial text-xl sm:text-2xl font-normal tracking-[0.1em] uppercase text-[#141514] leading-snug">${p.titleEn}</span>
-                    <span class="block text-sm sm:text-base font-medium tracking-[0.1em] text-[#5E6260]">${p.titleZh}</span>
+                  <h2 class="text-center space-y-2 mb-6">
+                    <span class="block font-serif-editorial text-xl sm:text-2xl font-normal tracking-[0.12em] uppercase text-[#F4F1EA] leading-snug">${p.titleEn}</span>
+                    <span class="block text-sm sm:text-base font-normal tracking-[0.14em] text-[#D4C4A8]/90">${p.titleZh}</span>
                   </h2>
-                  <p class="text-sm text-[#2B2F2D] leading-relaxed mb-5">${isZh ? p.leadZh : p.leadEn}</p>
-                  <ul class="space-y-2.5 text-xs sm:text-sm text-[#5E6260] leading-relaxed flex-1">
+                  <p class="text-sm text-[#D6DAD7] leading-relaxed mb-6">${isZh ? p.leadZh : p.leadEn}</p>
+                  <ul class="space-y-3 text-xs sm:text-sm text-[#9FA6A2] leading-relaxed flex-1">
                     ${(isZh ? p.bulletsZh : p.bulletsEn)
-                      .map((b) => `<li class="pl-3 border-l-2 border-[#0F4C5C]">${b}</li>`)
+                      .map((b) => `<li class="pl-3.5 border-l border-[#D4C4A8]/60">${b}</li>`)
                       .join("")}
                   </ul>
                 </article>`;
@@ -189,50 +210,74 @@
         </div>
       </section>
 
-      <!-- CONTACT & QUICK INQUIRY -->
+      <!-- FULL-BLEED CINEMATIC LUXURY BANNER -->
+      <section class="relative w-full min-h-[380px] sm:min-h-[440px] flex items-center justify-center overflow-hidden bg-[#0D0E0D] border-y border-white/10 rounded-none">
+        <img
+          src="${bottomBanner}"
+          alt="New Zealand Southern Alps and Glaciers Editorial Banner"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-50 rounded-none"
+          loading="lazy" decoding="async"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0D0E0D] via-[#0D0E0D]/55 to-[#0D0E0D]/80"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-6 py-16 text-center space-y-4">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D4C4A8]">
+            AOTEAROA FIELD PRODUCTION &amp; BRAND EDITIONS
+          </p>
+          <h2 class="text-center space-y-2">
+            <span class="block font-serif-editorial text-2xl sm:text-4xl font-light tracking-[0.14em] uppercase text-white">
+              CRAFTED FOR LASTING PRESENCE
+            </span>
+            <span class="block text-sm sm:text-lg tracking-[0.18em] text-[#D4C4A8]">
+              以真實現場與雙語美學，打造具長尾價值的品牌紀錄
+            </span>
+          </h2>
+        </div>
+      </section>
+
+      <!-- CONTACT & QUICK INQUIRY (DARK LUXURY DESK) -->
       <section id="contact-desk" class="max-w-4xl mx-auto px-6 sm:px-8 pt-20">
-        <h2 class="text-center space-y-2 mb-10">
-          <span class="block font-serif-editorial text-2xl sm:text-4xl font-normal tracking-[0.14em] uppercase text-[#141514]">
+        <h2 class="text-center space-y-2 mb-12">
+          <span class="block font-serif-editorial text-2xl sm:text-4xl font-light tracking-[0.16em] uppercase text-[#F4F1EA]">
             START A CONVERSATION
           </span>
-          <span class="block text-sm sm:text-base tracking-[0.14em] text-[#5E6260]">
+          <span class="block text-sm sm:text-base tracking-[0.16em] text-[#D4C4A8]">
             聯絡洽談與專案來信
           </span>
         </h2>
 
-        <div class="bg-[#FFFFFF] border border-[#141514]/20 p-7 sm:p-10 rounded-none space-y-6">
+        <div class="bg-[#141615] border border-white/15 p-7 sm:p-10 rounded-none space-y-6">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div>
-              <label for="collab-type" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-2">
+              <label for="collab-type" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4C4A8] mb-2">
                 ${isZh ? "合作類型" : "Partnership Type"}
               </label>
-              <select id="collab-type" class="w-full px-3.5 py-2.5 text-sm bg-[#F5F6F5] border border-[#E2E5E3] text-[#141514] rounded-none focus:outline-none focus:border-[#141514]">
+              <select id="collab-type" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] rounded-none focus:outline-none focus:border-[#D4C4A8]">
                 ${PILLARS.map((p) => `<option value="${isZh ? p.subjectZh : p.subjectEn}">${isZh ? p.tagZh : p.tagEn}</option>`).join("")}
               </select>
             </div>
             <div>
-              <label for="collab-org" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-2">
+              <label for="collab-org" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4C4A8] mb-2">
                 ${isZh ? "品牌／單位名稱" : "Brand / Organization"}
               </label>
-              <input id="collab-org" type="text" placeholder="${isZh ? "例如：紐西蘭旅宿品牌、戶外裝備或教育機構" : "e.g. Boutique Lodge, Outdoor Brand, School"}" class="w-full px-3.5 py-2.5 text-sm bg-[#F5F6F5] border border-[#E2E5E3] text-[#141514] rounded-none focus:outline-none focus:border-[#141514]" />
+              <input id="collab-org" type="text" placeholder="${isZh ? "例如：紐西蘭旅宿品牌、戶外裝備或教育機構" : "e.g. Boutique Lodge, Outdoor Brand, School"}" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] placeholder-[#707773] rounded-none focus:outline-none focus:border-[#D4C4A8]" />
             </div>
           </div>
           <div>
-            <label for="collab-notes" class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-2">
+            <label for="collab-notes" class="block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4C4A8] mb-2">
               ${isZh ? "合作簡述與預計時程" : "Project Brief & Timeline"}
             </label>
-            <textarea id="collab-notes" rows="4" placeholder="${isZh ? "請簡述合作內容、拍攝／體驗需求、預期時程與聯絡方式。" : "Share your concept, filming or study scope, preferred dates, and contact details."}" class="w-full px-3.5 py-2.5 text-sm bg-[#F5F6F5] border border-[#E2E5E3] text-[#141514] rounded-none focus:outline-none focus:border-[#141514]"></textarea>
+            <textarea id="collab-notes" rows="4" placeholder="${isZh ? "請簡述合作內容、拍攝／體驗需求、預期時程與聯絡方式。" : "Share your concept, filming or study scope, preferred dates, and contact details."}" class="w-full px-3.5 py-3 text-sm bg-[#0D0E0D] border border-white/15 text-[#F4F1EA] placeholder-[#707773] rounded-none focus:outline-none focus:border-[#D4C4A8]"></textarea>
           </div>
-          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-3">
             <div class="flex flex-wrap items-center gap-3">
-              <button type="button" id="collab-send-btn" class="px-6 py-3 bg-[#141514] hover:bg-[#0F4C5C] text-white text-xs font-medium tracking-[0.16em] uppercase rounded-none whitespace-nowrap inline-flex items-center shrink-0 cursor-pointer transition-colors">
+              <button type="button" id="collab-send-btn" class="px-6 py-3 bg-[#D4C4A8] hover:bg-[#F4F1EA] text-[#0D0E0D] text-xs font-semibold tracking-[0.18em] uppercase rounded-none whitespace-nowrap inline-flex items-center shrink-0 cursor-pointer transition-colors">
                 ${isZh ? "開啟信件寄送提案" : "Compose Email Proposal"}
               </button>
-              <a href="mailto:${CONTACT_EMAIL}" class="px-5 py-3 bg-[#FFFFFF] border border-[#141514] text-[#141514] hover:bg-[#F5F6F5] text-xs font-medium tracking-wider rounded-none whitespace-nowrap inline-flex items-center shrink-0 transition-colors">
+              <a href="mailto:${CONTACT_EMAIL}" class="px-5 py-3 bg-transparent border border-white/30 text-[#F4F1EA] hover:border-[#D4C4A8] hover:text-[#D4C4A8] text-xs font-medium tracking-wider rounded-none whitespace-nowrap inline-flex items-center shrink-0 transition-colors">
                 ${isZh ? "直接寄信聯繫我們" : "Email Contact Desk"}
               </a>
             </div>
-            <a href="./index.html" class="text-xs font-medium tracking-wider text-[#5E6260] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0">
+            <a href="./index.html" class="text-xs font-medium tracking-wider text-[#9FA6A2] hover:text-[#F4F1EA] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0">
               ${isZh ? "返回首頁" : "Back to Home"}
             </a>
           </div>

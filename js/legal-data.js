@@ -90,9 +90,24 @@ window.LEGAL_ARTICLES = [
     ]
   },
   {
+    id: "reader-submissions",
+    enTitle: "ARTICLE VI · READER SUBMISSIONS & IMAGE LICENSING TERMS",
+    zhTitle: "第六條｜讀者投稿圖片與內容同步使用授權條款",
+    bodyZh: [
+      "授權範圍與同步使用同意：當讀者主動透過電子郵件、表單或官方聯繫管道向「下一站，紐西蘭（NEXT STOP: NEW ZEALAND）」投稿攝影照片、影像或旅途文字紀錄時，即視為同意授予本網站一項非專屬、無償、全球性且得於官方網站同步使用之授權，允許本網站於各專題頁面、文章配圖、雙語版面、社群預覽縮圖及官方延伸內容中進行刊登、重製、尺寸裁切、畫質壓縮最佳化、排版編輯與公開傳輸。",
+      "著作權歸屬與無侵權保證：投稿作品之原始著作權仍歸投稿人所有。投稿人聲明並保證所提交之圖片與內容均為本人原創拍攝或已取得完整合法授權，且不侵害任何第三方之著作權、肖像權、商標權或隱私權；如因投稿素材引發任何第三方權利主張或爭議，應由投稿人自行處理並承擔相應責任。",
+      "署名方式與授權撤回機制：本網站於刊登投稿照片時，將依投稿人指定之名稱或社群帳號標註署名（若未指定則依地點紀錄呈現）。若投稿人日後希望更新署名或申請下架該圖片，請隨時來信至官方聯繫信箱（himydream.studio0220@gmail.com），我們將於收到確認後 48 小時內完成移除。"
+    ],
+    bodyEn: [
+      "Grant of License for Official Website Use: By voluntarily submitting photographs, imagery, or travel notes to Next Stop: New Zealand via email or official channels, you grant us a non-exclusive, royalty-free, worldwide license to publish, display, reproduce, crop, optimize for web performance, format, and distribute your submitted images and content synchronously across our official website, bilingual editorial articles, and related official showcases.",
+      "Ownership & Warranty of Originality: You retain full copyright ownership of your original work. By submitting, you represent and warrant that you own the rights or hold all necessary permissions for the submitted materials and that they do not infringe any third-party copyright, portrait right, trademark, or privacy right.",
+      "Credit & Takedown Requests: Where requested, we will credit your chosen name or handle alongside published images. You may request a credit update or removal of your submitted image at any time by emailing himydream.studio0220@gmail.com, and we will remove it within 48 hours of confirmation."
+    ]
+  },
+  {
     id: "governing-contact",
-    enTitle: "ARTICLE VI · GOVERNING LAW, AMENDMENTS & CONTACT",
-    zhTitle: "第六條｜準據法、條款修訂與權利聯繫窗口",
+    enTitle: "ARTICLE VII · GOVERNING LAW, AMENDMENTS & CONTACT",
+    zhTitle: "第七條｜準據法、條款修訂與權利聯繫窗口",
     bodyZh: [
       "本網站保留隨時依營運需求與法規變動修訂本政策與使用條款之權利，修訂後之條文將於本頁公布並標註最新更新日期，不另行個別通知。若您於條款修訂後繼續使用本網站，即視為同意接受更新後之內容。",
       "如對本網站之隱私權保護、著作權授權、圖片權利通報或合作事宜有任何疑問，請直接來信至網站營運聯繫信箱，我們將盡速檢視並回覆。"

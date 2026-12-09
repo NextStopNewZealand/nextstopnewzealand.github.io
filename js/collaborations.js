@@ -210,27 +210,14 @@
       </section>
 
       <!-- FULL-BLEED CINEMATIC LUXURY BANNER -->
-      <section class="relative w-full min-h-[380px] sm:min-h-[440px] flex items-center justify-center overflow-hidden bg-[#0D0E0D] border-y border-white/10 rounded-none">
+      <section class="relative w-full h-[320px] sm:h-[420px] overflow-hidden bg-[#0D0E0D] border-y border-white/10 rounded-none">
         <img
           src="${bottomBanner}"
           alt="New Zealand Southern Skies Editorial Banner"
-          class="absolute inset-0 w-full h-full object-cover object-center opacity-50 rounded-none"
+          class="w-full h-full object-cover object-center opacity-75 rounded-none"
           loading="lazy" decoding="async"
         />
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0D0E0D] via-[#0D0E0D]/55 to-[#0D0E0D]/80"></div>
-        <div class="relative z-10 max-w-4xl mx-auto px-6 py-16 text-center space-y-4">
-          <p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#D4C4A8]">
-            ${isZh ? "NEW ZEALAND FIELD PRODUCTION & BRAND EDITIONS" : "NEW ZEALAND FIELD PRODUCTION & BRAND EDITIONS"}
-          </p>
-          <h2 class="text-center space-y-2">
-            <span class="block font-serif-editorial text-2xl sm:text-4xl font-light tracking-[0.14em] uppercase text-white">
-              CRAFTED FOR LASTING PRESENCE
-            </span>
-            <span class="block text-sm sm:text-lg tracking-[0.16em] text-[#D4C4A8]">
-              ${isZh ? "以真實現場與雙語美學，打造具長尾價值的品牌紀錄" : "Field-documented storytelling built for enduring bilingual brand presence"}
-            </span>
-          </h2>
-        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0D0E0D] via-transparent to-[#0D0E0D]/70 pointer-events-none"></div>
       </section>
 
       <!-- CONTACT & QUICK INQUIRY (DARK LUXURY DESK) -->

@@ -859,8 +859,13 @@
                           <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] mb-1">0${idx + 1} · ${isZh ? item.regionZh : item.regionEn}</p>
                           <h3 class="font-serif-editorial text-base font-semibold text-[#141514] leading-snug mb-1.5">${item.nameEn}</h3>
                           <p class="text-xs text-[#5E6260] leading-relaxed flex-1">${isZh ? item.descZh : item.descEn}</p>
-                          <div class="mt-4 pt-3 border-t border-[#E2E5E3]/80">
+                          <div class="mt-4 pt-3 border-t border-[#E2E5E3]/80 flex items-center justify-between gap-3">
                             <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapQuery)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#141514] hover:text-[#0F4C5C] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0 transition-colors">MAP</a>
+                            ${
+                              item.expUrl
+                                ? `<a href="${item.expUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0F4C5C] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0 transition-colors">${isZh ? "探索行程" : "TOURS"}</a>`
+                                : ""
+                            }
                           </div>
                         </div>
                       </article>`

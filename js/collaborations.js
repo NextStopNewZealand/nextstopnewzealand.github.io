@@ -163,9 +163,9 @@
           <!-- OFFICIAL BRAND LOGO MARK -->
           <div class="inline-flex flex-col items-center justify-center mb-10 pb-8 border-b border-[#D4C4A8]/35">
             <img
-              src="./assets/nz-logo.png"
+              src="./assets/nz-collab-logo.png"
               alt="NEXT STOP: NEW ZEALAND Official Logo"
-              class="h-16 sm:h-20 w-auto object-contain mb-5 rounded-none drop-shadow-[0_4px_20px_rgba(0,0,0,0.6)]"
+              class="h-24 sm:h-28 w-auto object-contain mb-5 rounded-none drop-shadow-[0_6px_24px_rgba(0,0,0,0.65)]"
             />
             <p class="font-serif-editorial text-lg sm:text-2xl tracking-[0.34em] uppercase text-[#F4F1EA]">
               NEXT STOP: NEW ZEALAND

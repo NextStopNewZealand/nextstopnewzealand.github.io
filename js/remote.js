@@ -89,24 +89,33 @@
     if (show("esim")) {
       const es = window.REMOTE_ESIM;
       const nzPortals = window.NZ_ESIM_CONFIG && window.NZ_ESIM_CONFIG.portals ? window.NZ_ESIM_CONFIG.portals.slice(0, 4) : [];
+      const shortNotes = {
+        trip: { zh: "中英文介面、多天數彈性方案", en: "Bilingual app & flexible day passes" },
+        klook: { zh: "繁中操作直覺、落地即開通", en: "Fast setup for Asia-Pacific travellers" },
+        airalo: { zh: "多國介面、隨時線上加購流量", en: "Global app with instant data top-ups" },
+        saily: { zh: "資安團隊打造、安裝簡潔穩定", en: "Security-first eSIM with clean setup" }
+      };
       const providersHtml = nzPortals
         .map((p) => {
           const href = window.resolveNzEsimUrl ? window.resolveNzEsimUrl(p) : p.fallbackUrl;
+          const sn = shortNotes[p.id] || { zh: p.noteZh, en: p.noteEn };
           return `
-            <div class="pt-5 border-t border-[#E2E4E3] flex flex-col h-full">
+            <div class="bg-[#FFFFFF]/92 backdrop-blur-sm border border-[#E2E4E3] p-6 flex flex-col justify-between h-full rounded-none hover:border-[#141514] transition-colors">
               <div>
-                <p class="font-serif-editorial italic text-xs text-[#5E6260] mb-1">${isZh ? p.audienceZh : p.audienceEn}</p>
-                <h3 class="font-serif-editorial text-2xl font-semibold text-[#141514]">${p.name}</h3>
-                <p class="mt-2 text-xs text-[#5E6260] leading-relaxed">${isZh ? p.noteZh : p.noteEn}</p>
+                <p class="font-serif-editorial italic text-[11px] text-[#5E6260] mb-1">${isZh ? p.audienceZh : p.audienceEn}</p>
+                <h3 class="font-serif-editorial text-xl font-semibold text-[#141514]">${p.name}</h3>
+                <p class="mt-2 text-xs text-[#5E6260] leading-relaxed">${isZh ? sn.zh : sn.en}</p>
               </div>
-              <div class="mt-auto pt-4">
-                <a href="${href}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center whitespace-nowrap rounded-none editorial-link text-xs font-medium tracking-wider text-[#141514]">
+              <div class="mt-5 pt-3 border-t border-[#E2E4E3]">
+                <a href="${href}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center whitespace-nowrap rounded-none editorial-link text-xs font-medium tracking-wider text-[#141514] shrink-0">
                   ${isZh ? p.ctaZh : p.ctaEn}
                 </a>
               </div>
             </div>`;
         })
         .join("");
+
+      const esimBgImg = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/10-Day South Island/banner.jpg");
 
       sections.push(`
         <article class="w-full bg-[#F5F6F5] py-16 sm:py-24">
@@ -118,7 +127,7 @@
               </h2>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-14">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-12">
               <div class="lg:col-span-7 w-full h-[260px] sm:h-[360px] overflow-hidden bg-[#FFFFFF]">
                 <img src="${es.img}" alt="${isZh ? es.titleZh : es.titleEn}" class="w-full h-full object-cover object-center rounded-none hover:scale-[1.02] transition-transform duration-700" loading="lazy" />
               </div>
@@ -132,8 +141,12 @@
               </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8">
-              ${providersHtml}
+            <div class="relative overflow-hidden rounded-none p-6 sm:p-8 border border-[#E2E4E3]">
+              <img src="${esimBgImg}" alt="New Zealand South Island highway" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 rounded-none pointer-events-none select-none" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-b from-[#FFFFFF]/65 via-[#F5F6F5]/55 to-[#FFFFFF]/70 pointer-events-none"></div>
+              <div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                ${providersHtml}
+              </div>
             </div>
           </div>
         </article>`);

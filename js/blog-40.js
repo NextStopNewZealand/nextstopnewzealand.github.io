@@ -316,27 +316,61 @@
       }</figcaption>`;
     };
 
-    // Auto-enrich unlinked high-intent keywords across all 47 articles (max 1 per keyword per article, never nesting inside existing <a>)
+    // Centralized NZ Attraction & Experience Link Resolver (strictly NZ links, zero Iceland links, zero date params)
     const PL = window.NSNZ_PARTNER_LINKS || {
       booking: "https://booking.tpk.lu/lxERA9sG",
       trip: "https://trip.tpk.lu/5lJiJcRC",
+      tripAlt: "https://trip.tpk.lu/RTRN16G6",
+      tripTasmanBoat: "https://trip.tpk.lu/7JR6Agwo",
       expedia: "https://expedia.tpk.lu/wUUxd1BI",
       getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
+      klookEsim: "https://klook.tpk.lu/3Ih3N5Fl",
+      tripEsim: "https://trip.tpk.lu/CiMpUGPJ",
       airalo: "https://airalo.tpk.lu/6vcPZlFF",
       saily: "https://saily.tpk.lu/u9oYyzqx",
       yesim: "https://yesim.tpk.lu/avP6PK4b"
     };
+    const buildTripExpUrl = (kw) =>
+      `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent(String(kw || "New Zealand").trim() + " New Zealand")}&allianceid=1094387&SID=2209817&trip_sub1=blog_exp`;
+
+    const NZ_ATTRACTION_LINKS = {
+      tasmanBoat: { re: /(塔斯曼冰川湖遊船|塔斯曼冰川船|Tasman Glacier Boat|Tasman Glacier Explorer)/i, customUrl: PL.tripTasmanBoat || "https://trip.tpk.lu/7JR6Agwo" },
+      glacier: { re: /(塔斯曼冰川|法蘭茲約瑟夫冰川|福斯冰川|直升機冰川|冰川健行|冰川直升機|Franz Josef|Fox Glacier|Tasman Glacier|heli-hike|glacier flight)/i, category: "exp" },
+      ferry: { re: /(Interislander|Bluebridge|庫克海峽渡輪|跨海渡輪|米佛峽灣遊船|峽灣遊船|Cook Strait ferry|Milford Sound cruise)/i, category: "exp" },
+      thrill: { re: /(高空彈跳|高空鞦韆|高空跳傘|噴射快艇|卡瓦勞大橋|沙特歐瓦河|bungy|skydive|jet boat|Shotover Jet)/i, category: "exp" },
+      geothermal: { re: /(羅托魯瓦地熱|地熱公園|懷奧塔普|地獄之門|私人溫泉|峽谷私人溫泉|湖畔湯屋|溫泉|geothermal|Wai-O-Tapu|Onsen Hot Pools|hot pools)/i, category: "exp" },
+      stargazing: { re: /(南極光|觀星體驗|暗空觀星|暗空保護區|約翰山天文台|Aurora Australis|stargazing|Dark Sky)/i, category: "exp" },
+      winery: { re: /(馬爾堡酒莊|中奧塔哥酒莊|霍克斯灣酒莊|酒莊品酒|winery tour|wine tasting)/i, category: "exp" },
+      car: { re: /(綠標露營車|露營車|自駕租車|租車|包車|campervan|sleepervan|rental car|car hire)/i, category: "car" }
+    };
+    const resolveAttractionLink = (label, category, customUrl) => {
+      if (customUrl && /^https:\/\//i.test(customUrl)) return customUrl;
+      const clean = String(label || "").replace(/<[^>]+>/g, "").trim();
+      if (NZ_ATTRACTION_LINKS.tasmanBoat.re.test(clean)) return NZ_ATTRACTION_LINKS.tasmanBoat.customUrl;
+      if (category === "car") return PL.expedia;
+      if (category === "flight") return PL.trip;
+      if (category === "stay") return PL.booking;
+      if (category === "esim") return PL.klookEsim || "https://klook.tpk.lu/3Ih3N5Fl";
+      if (clean && !/getyourguide|trip\.com|expedia|booking/i.test(clean)) return buildTripExpUrl(clean);
+      return PL.getyourguide;
+    };
+    window.NZ_ATTRACTION_LINKS = NZ_ATTRACTION_LINKS;
+    window.resolveAttractionLink = resolveAttractionLink;
+
     const linkCls = "underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0";
     const zhRules = [
       { key: "airalo", re: /Airalo/, url: PL.airalo },
       { key: "saily", re: /Saily/, url: PL.saily },
       { key: "yesim", re: /Yesim/, url: PL.yesim },
-      { key: "esim", re: /eSIM/, url: PL.airalo },
-      { key: "glacier", re: /(塔斯曼冰川|法蘭茲約瑟夫冰川|福斯冰川|直升機冰川|冰川健行|冰川直升機)/, url: PL.getyourguide },
+      { key: "esim", re: /eSIM/, url: PL.klookEsim || "https://klook.tpk.lu/3Ih3N5Fl" },
+      { key: "tasmanBoat", re: /(塔斯曼冰川湖遊船|塔斯曼冰川船)/, url: PL.tripTasmanBoat || "https://trip.tpk.lu/7JR6Agwo" },
+      { key: "glacier", re: /(塔斯曼冰川|法蘭茲約瑟夫冰川|福斯冰川|直升機冰川|冰川健行|冰川直升機|景觀直升機)/, url: PL.getyourguide },
+      { key: "ferry", re: /(Interislander|Bluebridge|庫克海峽渡輪|跨海渡輪)/, url: PL.trip },
       { key: "thrill", re: /(高空彈跳|高空鞦韆|高空跳傘|噴射快艇)/, url: PL.getyourguide },
       { key: "fjord", re: /(米佛峽灣|神奇峽灣)/, url: PL.getyourguide },
-      { key: "attractions", re: /(螢火蟲洞|哈比屯|天空纜車|觀星體驗|暗空觀星|賞鯨|海豚巡航)/, url: PL.getyourguide },
-      { key: "onsen", re: /(私人溫泉|峽谷私人溫泉|湖畔湯屋|溫泉)/, url: PL.getyourguide },
+      { key: "attractions", re: /(螢火蟲洞|哈比屯|天空纜車|天際纜車|觀星體驗|暗空觀星|南極光|賞鯨|海豚巡航)/, url: PL.getyourguide },
+      { key: "geothermal", re: /(羅托魯瓦地熱|地熱公園|私人溫泉|峽谷私人溫泉|湖畔湯屋|溫泉)/, url: PL.getyourguide },
+      { key: "winery", re: /(酒莊品酒|酒莊巡禮)/, url: PL.getyourguide },
       { key: "campervan", re: /(綠標露營車|露營車)/, url: PL.expedia },
       { key: "car", re: /(自駕租車|租車|包車)/, url: PL.expedia },
       { key: "flights", re: /(聯程機票|機場貴賓室|機票)/, url: PL.trip }
@@ -345,31 +379,37 @@
       { key: "airalo", re: /\bAiralo\b/, url: PL.airalo },
       { key: "saily", re: /\bSaily\b/, url: PL.saily },
       { key: "yesim", re: /\bYesim\b/, url: PL.yesim },
-      { key: "esim", re: /\beSIM\b/, url: PL.airalo },
-      { key: "glacier", re: /\b(Tasman Glacier|Franz Josef Glacier|Fox Glacier|glacier heli-hike|glacier flight)\b/i, url: PL.getyourguide },
+      { key: "esim", re: /\beSIM\b/, url: PL.klookEsim || "https://klook.tpk.lu/3Ih3N5Fl" },
+      { key: "tasmanBoat", re: /\b(Tasman Glacier Boat|Tasman Glacier Explorer)\b/i, url: PL.tripTasmanBoat || "https://trip.tpk.lu/7JR6Agwo" },
+      { key: "glacier", re: /\b(Tasman Glacier|Franz Josef Glacier|Fox Glacier|glacier heli-hike|glacier flight|scenic helicopter)\b/i, url: PL.getyourguide },
+      { key: "ferry", re: /\b(Interislander|Bluebridge|Cook Strait ferry)\b/i, url: PL.trip },
       { key: "thrill", re: /\b(bungy|skydive|jet boat)\b/i, url: PL.getyourguide },
       { key: "fjord", re: /\b(Milford Sound|Doubtful Sound)\b/i, url: PL.getyourguide },
-      { key: "attractions", re: /\b(Hobbiton|Skyline Gondola|stargazing|whale watching)\b/i, url: PL.getyourguide },
-      { key: "onsen", re: /\b(hot pools|Onsen Hot Pools)\b/i, url: PL.getyourguide },
+      { key: "attractions", re: /\b(Hobbiton|Skyline Gondola|stargazing|Aurora Australis|whale watching)\b/i, url: PL.getyourguide },
+      { key: "geothermal", re: /\b(geothermal park|hot pools|Onsen Hot Pools)\b/i, url: PL.getyourguide },
+      { key: "winery", re: /\b(winery tour|wine tasting)\b/i, url: PL.getyourguide },
       { key: "campervan", re: /\b(campervan|sleepervan)\b/i, url: PL.expedia },
       { key: "car", re: /\b(rental car|car hire)\b/i, url: PL.expedia },
       { key: "flights", re: /\b(airport lounge|domestic flights)\b/i, url: PL.trip }
     ];
-    const buildTripExpUrl = (kw) =>
-      `https://www.trip.com/things-to-do/list?keyword=${encodeURIComponent(String(kw || "New Zealand").trim() + " New Zealand")}&allianceid=1094387&SID=2209817&trip_sub1=blog_exp`;
     const linkedKeys = new Set();
     const enrichBody = (raw) => {
       if (!raw) return "";
       const rules = isZh ? zhRules : enRules;
-      // Upgrade generic GetYourGuide homepage links on specific attractions to exact per-experience Trip.com affiliate search URLs
-      const upgraded = String(raw).replace(
+      // 1. Upgrade generic GetYourGuide homepage links on specific attractions to exact per-experience URLs (including Tasman Boat customUrl)
+      let upgraded = String(raw).replace(
         /<a\b([^>]*?)href="https:\/\/getyourguide\.tpk\.lu\/6HupJNot"([^>]*)>([\s\S]*?)<\/a>/gi,
         (full, pre, post, label) => {
           const cleanLabel = label.replace(/<[^>]+>/g, "").trim();
           if (!cleanLabel || /getyourguide/i.test(cleanLabel)) return full;
-          return `<a${pre}href="${buildTripExpUrl(cleanLabel)}"${post}>${label}</a>`;
+          return `<a${pre}href="${resolveAttractionLink(cleanLabel, "exp")}"${post}>${label}</a>`;
         }
       );
+      // 2. Ensure every external <a> tag has whitespace-nowrap inline-flex items-center shrink-0
+      upgraded = upgraded.replace(/<a\b([^>]*?)class="([^"]*)"([^>]*)>/gi, (m, pre, cls, post) => {
+        if (cls.includes("whitespace-nowrap")) return m;
+        return `<a${pre}class="${cls} whitespace-nowrap inline-flex items-center shrink-0"${post}>`;
+      });
       const parts = upgraded.split(/(<a\b[^>]*>[\s\S]*?<\/a>|<[^>]+>)/gi);
       return parts
         .map((chunk) => {
@@ -379,11 +419,13 @@
             if (linkedKeys.has(r.key)) continue;
             if (r.re.test(out)) {
               linkedKeys.add(r.key);
-              const isExpRule = ["glacier", "thrill", "fjord", "attractions", "onsen"].includes(r.key);
+              const isExpRule = ["glacier", "ferry", "thrill", "fjord", "attractions", "geothermal", "winery"].includes(r.key);
               out = out.replace(
                 r.re,
                 (m) => {
-                  const targetUrl = isExpRule ? buildTripExpUrl(m) : r.url;
+                  const targetUrl = r.key === "tasmanBoat"
+                    ? r.url
+                    : (isExpRule ? resolveAttractionLink(m, "exp") : r.url);
                   return `<a href="${targetUrl}" target="_blank" rel="noopener noreferrer" class="${linkCls}">${m}</a>`;
                 }
               );

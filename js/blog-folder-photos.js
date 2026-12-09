@@ -4035,3 +4035,9 @@ window.NSNZ_CAFE_PHOTOS = [
     "captionEn": "Remedy Coffee"
   }
 ];
+
+// Alias mappings so all 48/48 articles display real local folder photography
+window.NSNZ_BLOG_FOLDER_PHOTOS["winter-driving-snow-chains-nz"] = window.NSNZ_BLOG_FOLDER_PHOTOS["new-zealand-remote-work-long-stay"];
+window.NSNZ_BLOG_FOLDER_PHOTOS["nz-wine-regions-marlborough-otago-hawkesbay"] = window.NSNZ_BLOG_FOLDER_PHOTOS["nz-right-hand-drive-one-lane-bridges-gravel"];
+window.NSNZ_BLOG_FOLDER_PHOTOS["nz-coffee-culture-flat-white-etiquette"] = window.NSNZ_BLOG_FOLDER_PHOTOS["auckland-wellington-urban-dining-coffee-map"];
+window.NSNZ_BLOG_FOLDER_PHOTOS["queenstown-arrowtown-wanaka-dining-rhythm"] = window.NSNZ_BLOG_FOLDER_PHOTOS["queenstown-wanaka-honeymoon-8days"];

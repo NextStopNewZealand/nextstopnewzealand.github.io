@@ -418,20 +418,38 @@
         }</p>`;
       } else {
         listWrap.innerHTML = items
-          .map(
-            (it) => `
-            <div class="py-3.5 border-b border-[#E2E4E3] flex items-start justify-between gap-3">
-              <div class="min-w-0">
+          .map((it) => {
+            let thumb = it.img || "";
+            if (!thumb) {
+              const liveBtn = document.querySelector(`button[data-nsnz-fav-id="${it.id}"]`);
+              const liveImg = liveBtn && (liveBtn.parentElement?.querySelector("img") || liveBtn.closest("article, div")?.querySelector("img"));
+              if (liveImg) thumb = liveImg.getAttribute("src") || "";
+            }
+            const mapQ = encodeURIComponent(`${it.titleEn || it.titleZh || "New Zealand"} New Zealand`);
+            const mapHref = `https://www.google.com/maps/search/?api=1&query=${mapQ}`;
+            return `
+            <div class="py-3.5 border-b border-[#E2E4E3] flex items-start gap-3.5">
+              ${
+                thumb
+                  ? `<a href="${it.pageUrl || "./index.html"}" class="w-20 h-16 shrink-0 overflow-hidden bg-[#F5F6F5] rounded-none block">
+                      <img src="${thumb}" alt="${escapeAttr(it.titleEn || it.titleZh)}" class="w-full h-full object-cover object-center rounded-none" loading="lazy" />
+                    </a>`
+                  : ""
+              }
+              <div class="min-w-0 flex-1">
                 <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-0.5">${isZh ? it.categoryZh : it.categoryEn}</p>
                 <a href="${it.pageUrl || "./index.html"}" class="font-serif-editorial text-base font-semibold text-[#141514] hover:underline underline-offset-4 block leading-snug">
                   ${isZh ? it.titleZh : it.titleEn}
                 </a>
+                <div class="mt-2 flex items-center gap-4">
+                  <a href="${mapHref}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] hover:text-[#141514] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0">MAP</a>
+                  <button type="button" data-nsnz-remove-saved="${escapeAttr(it.id)}" class="text-[11px] text-[#5E6260] hover:text-[#141514] underline underline-offset-2 shrink-0 cursor-pointer">
+                    ${isZh ? "移除" : "Remove"}
+                  </button>
+                </div>
               </div>
-              <button type="button" data-nsnz-remove-saved="${escapeAttr(it.id)}" class="text-[11px] text-[#5E6260] hover:text-[#141514] underline underline-offset-2 shrink-0 cursor-pointer">
-                ${isZh ? "移除" : "Remove"}
-              </button>
-            </div>`
-          )
+            </div>`;
+          })
           .join("");
       }
     }
@@ -516,13 +534,15 @@
       if (favBtn) {
         e.preventDefault();
         e.stopPropagation();
+        const cardImg = favBtn.parentElement?.querySelector("img") || favBtn.closest("article, div")?.querySelector("img");
         window.NSNZ_SAVED.toggle({
           id: favBtn.getAttribute("data-nsnz-fav-id"),
           titleZh: favBtn.getAttribute("data-fav-zh") || "",
           titleEn: favBtn.getAttribute("data-fav-en") || "",
           categoryZh: favBtn.getAttribute("data-fav-cat-zh") || "",
           categoryEn: favBtn.getAttribute("data-fav-cat-en") || "",
-          pageUrl: favBtn.getAttribute("data-fav-url") || "./index.html"
+          pageUrl: favBtn.getAttribute("data-fav-url") || "./index.html",
+          img: cardImg ? cardImg.getAttribute("src") || "" : ""
         });
         return;
       }

@@ -2918,6 +2918,19 @@ const FEATURED_11_15_MAP = {
         bodyEn: "· <strong>Holiday Parks</strong>: Several Rotorua and Taupō parks include natural thermal pools, 240V Powered Sites, laundry, and dump stations—ideal for recharging.<br>· <strong>DOC & lakeside rules</strong>: Confirm your van holds a 2026 Green Warrant before parking at self-contained sites, and keep <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo</a>, <a href=\"https://saily.tpk.lu/u9oYyzqx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Saily</a>, or <a href=\"https://yesim.tpk.lu/avP6PK4b\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Yesim</a> eSIMs ready to check camp availability."
       }
     ],
+    editorialShowcase: {
+      cols: 3,
+      eyebrow: "NORTH ISLAND GEOTHERMAL · 3 SIGNATURE STOPS",
+      titleZh: "羅托魯瓦與陶波湖 3 大火山地熱核心地標",
+      titleEn: "3 Signature Rotorua & Lake Taupō Volcanic Stops",
+      introZh: "精選不重複的北島三大火山與地熱亮點，結合地圖定位與對應門票／遊船體驗入口。",
+      introEn: "Three distinct North Island geothermal and volcanic highlights with Google Maps pins and direct tour links.",
+      items: [
+        { nameEn: "Wai-O-Tapu & Rotorua Geothermal", regionZh: "羅托魯瓦 · 地熱奇觀", regionEn: "Rotorua · Geothermal", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/North Island Geothermal /banner.jpg"), descZh: "北島最具視覺張力的彩色地熱奇觀，香檳池（Champagne Pool）礦物結晶與間歇泉展現地球原始能量。", descEn: "Vivid mineral terraces, steaming Champagne Pool, and active geysers showcasing Rotorua's volcanic core.", mapQuery: "Wai-O-Tapu Thermal Wonderland Rotorua New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Wai-O-Tapu%20Rotorua%20Geothermal%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_geothermal" },
+        { nameEn: "Huka Falls", regionZh: "陶波 · 冰藍急流瀑布", regionEn: "Taupō · Waterfall", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/North Island Geothermal /Huka Falls 2026-12-04 上午10.53.34.jpg"), descZh: "懷卡托河水收束進狹窄火山岩峽谷，每秒逾 22 萬公升冰藍色急流奔騰傾瀉，免費步道即可近距離感受震撼水氣。", descEn: "Over 220,000 litres of electric-blue Waikato River water per second thundering through a narrow volcanic gorge.", mapQuery: "Huka Falls Taupo New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Huka%20Falls%20Jet%20Boat%20Taupo%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_geothermal" },
+        { nameEn: "Lake Taupō & Māori Rock Carvings", regionZh: "陶波湖 · 火山湖遊船", regionEn: "Lake Taupō · Cruise", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/North Island Geothermal /Taupō.jpg"), descZh: "紐西蘭最大火山口湖，乘帆船或遊船前往只能從水上抵達的礦灣毛利岩雕（Mine Bay），遠眺湯加里羅雪峰。", descEn: "Sail New Zealand's largest volcanic caldera lake to the boat-only Mine Bay Māori Rock Carvings.", mapQuery: "Lake Taupo Mine Bay Maori Rock Carvings New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Lake%20Taupo%20Maori%20Rock%20Carvings%20Cruise%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_geothermal" }
+      ]
+    },
     faqs: [
       {
         qZh: "羅托魯瓦到陶波湖開車要多久？",

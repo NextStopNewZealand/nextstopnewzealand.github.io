@@ -779,8 +779,14 @@ const FEATURED_5_OVERRIDES = [
       {
         headingZh: "落地奧克蘭後的入境、生物安全與轉機時間",
         headingEn: "Auckland Arrival, Biosecurity & 3-Hour Buffer",
-        bodyZh: "抵達奧克蘭國際機場後，所有旅客都必須經過入境查驗、領取托運行李，以及紐西蘭相當嚴格的生物安全檢查（包含行李 X 光掃描與人工檢查）。如果隨身或托運行李中有登山鞋、露營裝備、蜂蜜、堅果、種子或藥品，務必誠實申報，避免因未申報而延誤通關或受罰。<br><br>如果是國際線銜接紐西蘭國內線前往基督城、皇后鎮、威靈頓等地，即使透過 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Expedia 紐西蘭機票</a> 開在同一張票號下，也常需要在國際航廈完成清關並前往國內航廈重新托運行李。預留 3 小時左右會從容許多；出發前也可先備好 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Airalo 紐西蘭 eSIM</a>，落地就能即時查詢登機門與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">奧克蘭機場周邊過境飯店</a>。",
-        bodyEn: "Every international arrival at Auckland clears immigration, baggage claim, and strict biosecurity X-ray—always declare hiking boots, outdoor gear, food, or medicine. Even on one ticket via <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Expedia</a>, allow 3 hours to re-check for domestic flights, and activate an <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Airalo eSIM</a> before landing to check gates or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">airport hotels</a>."
+        bodyZh: "抵達奧克蘭國際機場後，所有旅客都必須經過入境查驗、領取托運行李，以及紐西蘭相當嚴格的生物安全檢查（包含行李 X 光掃描與人工檢查）。如果隨身或托運行李中有登山鞋、露營裝備、蜂蜜、堅果、種子或藥品，務必誠實申報，避免因未申報而延誤通關或受罰。<br><br>如果是國際線銜接紐西蘭國內線前往基督城、皇后鎮、威靈頓等地，即使透過 <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia 紐西蘭機票</a> 開在同一張票號下，也常需要在國際航廈完成清關並前往國內航廈重新托運行李。預留 3 小時左右會從容許多；出發前也可先備好 <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>、<a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a> 或 <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo 紐西蘭 eSIM</a>，落地就能即時查詢登機門與 <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">奧克蘭機場周邊過境飯店</a>。",
+        bodyEn: "Every international arrival at Auckland clears immigration, baggage claim, and strict biosecurity X-ray—always declare hiking boots, outdoor gear, food, or medicine. Even on one ticket via <a href=\"https://expedia.tpk.lu/wUUxd1BI\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Expedia</a>, allow 3 hours to re-check for domestic flights, and activate <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a>, <a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a>, or <a href=\"https://airalo.tpk.lu/6vcPZlFF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Airalo eSIM</a> before landing to check gates or <a href=\"https://booking.tpk.lu/lxERA9sG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">airport hotels</a>."
+      },
+      {
+        headingZh: "落地第一天不要立刻長途自駕：機場過夜與時差緩衝取捨",
+        headingEn: "Skip Long Drives on Arrival Day: Airport Overnight vs. City Rest",
+        bodyZh: "許多旅人搭完 11 至 15 小時跨夜航班落地奧克蘭或基督城，就急著去領車直接開 3 小時進山區或湖區，其實是整趟紐西蘭自駕最容易疲勞分心的時段。若抵達時間已近傍晚，或同行有孩童與長輩，建議第一晚先住在機場周邊或市中心靜養一晚，隔天睡飽、神智清醒再取車上路，右駕靠左與圓環判斷都會穩妥許多。",
+        bodyEn: "Picking up a rental car and driving 3 hours immediately after an overnight long-haul flight is the highest-fatigue moment of any New Zealand trip. If you land late afternoon or travel with kids, spend the first night near the airport or city centre and start driving fresh the next morning."
       }
     ],
     faqs: [
@@ -789,6 +795,12 @@ const FEATURED_5_OVERRIDES = [
         qEn: "How do I get from Auckland International to the Domestic Terminal?",
         aZh: "兩座航廈之間有清楚的地面標示與步行通道，步行約需 10 至 12 分鐘；若推著大型行李或同行有長輩、小孩，也可搭乘航廈間的免費接駁巴士，較省力。",
         aEn: "Follow the painted green walkway for a 10–12 minute walk, or take the free inter-terminal shuttle bus if you have heavy luggage, seniors, or young children."
+      },
+      {
+        qZh: "出發前需要線上填寫紐西蘭旅客聲明（NZTD）嗎？",
+        qEn: "Should I complete the New Zealand Traveller Declaration (NZTD) before flying?",
+        aZh: "建議於起飛前 24 小時內完成線上填寫並截圖留存，抵達奧克蘭或基督城機場時能更順暢地通過海關與生物安全查驗。",
+        aEn: "Yes—submit your digital NZTD within 24 hours before departure and save a screenshot for smoother customs and biosecurity clearance."
       }
     ],
     dining: [
@@ -825,8 +837,14 @@ const FEATURED_5_OVERRIDES = [
       {
         headingZh: "出發時間與山區天氣突變的備案",
         headingEn: "Morning Timing & Tasman Glacier Backup",
-        bodyZh: "在庫克山走步道，早上出發通常比中午更有機會看到較清楚的山峰線條，也能避開日間人潮最集中的時段。山區氣溫即使在夏季也可能因為起風或雲遮而迅速下降，背包裡帶齊防風防水外套、保暖層、毛帽、飲水與防曬用品，比只穿一件薄外套上路安心得多。<br><br>如果遇到胡克谷步道局部管制或風勢過大，可以轉往附近的塔斯曼冰川步道（Tasman Glacier View Track），爬升一段階梯就能俯瞰冰川湖與冰河景致，或搭配預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">塔斯曼冰川船與庫克山直升機健行體驗</a>，依舊能感受到高海拔冰川地貌的壯闊。",
-        bodyEn: "Morning starts bring clearer peaks and fewer tour buses; always carry a windproof shell, warm layer, beanie, water, and sunscreen. If Hooker Valley is partially closed, pivot to Tasman Glacier View Track or a <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium\">Tasman Glacier boat or heli-hike</a>."
+        bodyZh: "在庫克山走步道，早上出發通常比中午更有機會看到較清楚的山峰線條，也能避開日間人潮最集中的時段。山區氣溫即使在夏季也可能因為起風或雲遮而迅速下降，背包裡帶齊防風防水外套、保暖層、毛帽、飲水與防曬用品，比只穿一件薄外套上路安心得多。<br><br>如果遇到胡克谷步道局部管制或風勢過大，可以轉往附近的塔斯曼冰川步道（Tasman Glacier View Track），爬升一段階梯就能俯瞰冰川湖與冰河景致，或搭配預約 <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">塔斯曼冰川船與庫克山直升機健行體驗</a>，依舊能感受到高海拔冰川地貌的壯闊。",
+        bodyEn: "Morning starts bring clearer peaks and fewer tour buses; always carry a windproof shell, warm layer, beanie, water, and sunscreen. If Hooker Valley is partially closed, pivot to Tasman Glacier View Track or a <a href=\"https://getyourguide.tpk.lu/6HupJNot\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Tasman Glacier boat or heli-hike</a>."
+      },
+      {
+        headingZh: "庫克山村補給、離線地圖與留宿兩晚的取捨",
+        headingEn: "Aoraki Village Supplies, Offline Maps & Staying Two Nights",
+        bodyZh: "庫克山村內沒有大型連鎖超市，僅有少數餐館與基本補給，進山前務必在蒂卡波湖或特威澤爾（Twizel）加滿油並備齊飲水與隔天早餐。山谷內部分路段行動訊號較弱，建議出發前備妥 <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a> 與 <a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a> 並下載離線地圖；若行程允許，在庫克山或普卡基湖周邊連住兩晚，遇到第一天雲霧遮山時，隔天清晨還有機會等到放晴窗口。",
+        bodyEn: "Aoraki Village has no full-scale supermarket—fuel up and buy groceries in Tekapo or Twizel before turning onto SH80. Keep <a href=\"https://klook.tpk.lu/3Ih3N5Fl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Klook eSIM</a> and <a href=\"https://trip.tpk.lu/CiMpUGPJ\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium whitespace-nowrap inline-flex items-center shrink-0\">Trip.com eSIM</a> plus offline maps ready, and stay two nights if possible so a cloudy first day still leaves a clear next-morning window."
       }
     ],
     faqs: [
@@ -835,6 +853,12 @@ const FEATURED_5_OVERRIDES = [
         qEn: "Do I need heavy mountaineering boots for Aoraki trails?",
         aZh: "一般健行路線穿著抓地力良好、鞋底不易打滑的健行鞋或運動鞋即可，但若計畫走坡度較陡或碎石較多的路線，中筒健行鞋對腳踝支撐會更好，也記得留意腳下濕滑與碎石。",
         aEn: "Grippy hiking shoes or trail sneakers are fine for flat valley tracks; choose mid-cut boots for ankle support on steeper, loose-gravel climbs."
+      },
+      {
+        qZh: "如果胡克谷步道遇到吊橋維護或封閉，還有哪些替代步道？",
+        qEn: "What backup trails work if Hooker Valley bridges are closed for maintenance?",
+        aZh: "可改走塔斯曼冰川觀景步道（Tasman Glacier View Track）、藍湖（Blue Lakes）短程階梯，或凱亞角步道（Kea Point Track），同樣能近距離欣賞冰川河谷與雪峰地貌。",
+        aEn: "Switch to Tasman Glacier View Track, Blue Lakes, or Kea Point Track—all offer dramatic glacier valley and alpine peak views without needing the closed bridge sections."
       }
     ],
     dining: [

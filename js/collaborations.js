@@ -167,7 +167,7 @@
               alt="NEXT STOP: NEW ZEALAND Official Logo"
               class="h-28 sm:h-36 w-auto object-contain rounded-none drop-shadow-[0_10px_28px_rgba(0,0,0,0.65)]"
             />
-            <p class="mt-2 font-serif-editorial text-[11px] sm:text-xs font-normal tracking-[0.42em] uppercase text-[#F4F1EA]/90 pl-[0.42em]">
+            <p class="-mt-5 sm:-mt-7 font-serif-editorial text-sm sm:text-base font-normal tracking-[0.36em] uppercase text-[#F4F1EA] pl-[0.36em]">
               NEXT STOP: NEW ZEALAND
             </p>
           </div>

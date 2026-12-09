@@ -14,20 +14,10 @@
       no: "01",
       tagZh: "商業與品牌合作",
       tagEn: "Brand & Commercial",
-      titleEn: "BRAND & COMMERCIAL COLLABORATIONS",
+      titleEn: "BRAND & COMMERCIAL",
       titleZh: "商業與品牌合作",
-      leadZh: "以真實現場感與中英雙語深度紀錄，為重視質感的旅遊、旅宿、戶外裝備、交通與生活風格品牌打造長期可閱讀的專題內容。",
-      leadEn: "Editorial field storytelling in Traditional Chinese and English for hospitality, outdoor gear, mobility, and lifestyle brands that value substance over noise.",
-      bulletsZh: [
-        "品牌專題企劃與實地體驗紀錄（飯店、露營車、航空、戶外服飾與攝影裝備）",
-        "繁體中文與英文雙語原創長文、高解析實景影像與結構化搜尋呈現",
-        "結合站內主題路線、自駕筆記與在地角落專欄之自然整合露出"
-      ],
-      bulletsEn: [
-        "On-location brand features for stays, campervans, aviation, outdoor apparel, and camera gear",
-        "Original bilingual long-form essays, high-resolution field photography, and structured discovery",
-        "Natural integration across thematic routes, self-drive field notes, and regional showcases"
-      ],
+      leadZh: "旅宿、露營車、航空與戶外品牌之雙語實地專題企劃。",
+      leadEn: "Bilingual editorial features for stays, campervans, aviation & outdoor brands.",
       subjectZh: "【商業與品牌合作邀約】NEXT STOP: NEW ZEALAND",
       subjectEn: "[Brand Collaboration Inquiry] NEXT STOP: NEW ZEALAND"
     },
@@ -36,20 +26,10 @@
       no: "02",
       tagZh: "旅遊分享與內容共創",
       tagEn: "Storytelling & Co-Creation",
-      titleEn: "TRAVEL STORYTELLING & CO-CREATION",
+      titleEn: "STORYTELLING & CO-CREATION",
       titleZh: "旅遊分享與內容共創",
-      leadZh: "與旅遊局、區域觀光單位、藝文空間、講座主辦方及獨立媒體合作，透過主題路線策展與現場分享，傳遞紐西蘭四季與小鎮的真實節奏。",
-      leadEn: "Co-creating regional route curations, seasonal features, and live talks with tourism boards, cultural spaces, and independent publications.",
-      bulletsZh: [
-        "紐西蘭南北島主題路線策展、在地人物與小鎮餐桌深度觀察",
-        "線下旅遊分享會、品牌沙龍講座、對談與影音專題共創",
-        "跨平台圖文紀錄與雙語讀者社群交流企劃"
-      ],
-      bulletsEn: [
-        "North and South Island thematic route curations, local profiles, and regional dining notes",
-        "Live travel talks, brand salons, panel conversations, and co-produced editorial series",
-        "Cross-channel visual storytelling tailored for bilingual independent travellers"
-      ],
+      leadZh: "觀光單位、藝文空間與獨立媒體之主題路線策展與講座分享。",
+      leadEn: "Route curations, live travel talks & co-produced stories with tourism boards.",
       subjectZh: "【旅遊分享與內容共創邀約】NEXT STOP: NEW ZEALAND",
       subjectEn: "[Travel Storytelling & Co-Creation] NEXT STOP: NEW ZEALAND"
     },
@@ -58,20 +38,10 @@
       no: "03",
       tagZh: "紐西蘭拍攝與遊學贊助",
       tagEn: "Filming & Study Sponsorship",
-      titleEn: "NEW ZEALAND FILMING & STUDY SPONSORSHIP",
+      titleEn: "FILMING & STUDY SPONSORSHIP",
       titleZh: "紐西蘭拍攝與遊學贊助",
-      leadZh: "開放企業、教育機構或品牌贊助團隊赴紐西蘭進行實地影像拍攝、公路自然紀錄，或中長期遊學、語言進修與親子旅居體驗紀錄。",
-      leadEn: "Structured sponsorships supporting on-location New Zealand filming, highway and nature documentaries, or study-abroad and family remote-stay chronicles.",
-      bulletsZh: [
-        "赴紐西蘭實地公路、雪山、冰川、峽灣與星空影像拍攝專案贊助",
-        "紐西蘭語言學校、短期遊學、親子共學與中長期旅居真實生活紀錄",
-        "完整授權實景素材、品牌冠名專題與多篇系列連載呈現"
-      ],
-      bulletsEn: [
-        "Sponsored New Zealand field production across alpine passes, glaciers, fiords, and dark skies",
-        "Authentic documentation of language schools, short-term study programs, and family stays",
-        "Licensed field visual assets, titled editorial series, and multi-part bilingual dispatches"
-      ],
+      leadZh: "贊助團隊赴紐西蘭進行冰川公路影像拍攝，或語言遊學與旅居紀錄。",
+      leadEn: "Sponsored on-location New Zealand filming, alpine production & study stays.",
       subjectZh: "【紐西蘭拍攝／遊學贊助洽談】NEXT STOP: NEW ZEALAND",
       subjectEn: "[New Zealand Filming / Study Sponsorship] NEXT STOP: NEW ZEALAND"
     },
@@ -79,21 +49,11 @@
       id: "bespoke",
       no: "04",
       tagZh: "客製化商業模式",
-      tagEn: "Bespoke Models",
-      titleEn: "BESPOKE PARTNERSHIP MODELS",
+      tagEn: "Bespoke Partnerships",
+      titleEn: "BESPOKE PARTNERSHIPS",
       titleZh: "客製化商業模式",
-      leadZh: "除既有專題與贊助架構外，亦歡迎跨界聯名、年度內容顧問、私有包團路線策劃與其他具長期價值的多元商業合作提案。",
-      leadEn: "Open to cross-industry editions, annual editorial advisory, private route curation, and flexible commercial structures built around shared quality standards.",
-      bulletsZh: [
-        "年度品牌內容顧問、雙語網站視覺與敘事企劃合作",
-        "企業獎勵旅遊或小眾質感路線之行程策展與實況手冊製作",
-        "跨界選物聯名、出版合作與其他客製化專案洽談"
-      ],
-      bulletsEn: [
-        "Annual bilingual editorial advisory, visual direction, and narrative consulting",
-        "Curated field handbooks and route design for boutique group or retreat travel",
-        "Cross-brand editions, print or digital publications, and custom commercial ventures"
-      ],
+      leadZh: "年度內容顧問、跨界聯名、出版與彈性商業專案洽談。",
+      leadEn: "Annual editorial advisory, cross-brand editions & custom commercial ventures.",
       subjectZh: "【客製化商業合作洽談】NEXT STOP: NEW ZEALAND",
       subjectEn: "[Bespoke Partnership Inquiry] NEXT STOP: NEW ZEALAND"
     }
@@ -186,20 +146,14 @@
           ${visiblePillars
             .map((p) => {
               return `
-                <article id="pillar-${p.id}" class="flex flex-col bg-[#141615] border border-white/10 hover:border-[#D4C4A8]/50 p-8 sm:p-10 rounded-none transition-colors">
-                  <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-4 mb-6">
-                    <span class="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#D4C4A8]">${p.no} · ${isZh ? p.tagZh : p.tagEn}</span>
-                  </div>
-                  <h2 class="text-center space-y-2 mb-6">
-                    <span class="block font-serif-editorial text-xl sm:text-2xl font-normal tracking-[0.12em] uppercase text-[#F4F1EA] leading-snug">${p.titleEn}</span>
-                    ${isZh ? `<span class="block text-sm sm:text-base font-normal tracking-[0.14em] text-[#D4C4A8]/90">${p.titleZh}</span>` : ""}
+                <article id="pillar-${p.id}" class="flex flex-col items-center text-center bg-[#141615] border border-white/10 hover:border-[#D4C4A8]/50 px-8 py-10 sm:px-10 sm:py-12 rounded-none transition-colors">
+                  <span class="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D4C4A8] mb-5">${p.no}</span>
+                  <h2 class="space-y-2 mb-5">
+                    <span class="block font-serif-editorial text-xl sm:text-2xl font-normal tracking-[0.14em] uppercase text-[#F4F1EA] leading-snug">${p.titleEn}</span>
+                    <span class="block text-sm sm:text-base font-normal tracking-[0.16em] text-[#D4C4A8]">${p.titleZh}</span>
                   </h2>
-                  <p class="text-sm text-[#D6DAD7] leading-relaxed mb-6">${isZh ? p.leadZh : p.leadEn}</p>
-                  <ul class="space-y-3 text-xs sm:text-sm text-[#9FA6A2] leading-relaxed flex-1">
-                    ${(isZh ? p.bulletsZh : p.bulletsEn)
-                      .map((b) => `<li class="pl-3.5 border-l border-[#D4C4A8]/60">${b}</li>`)
-                      .join("")}
-                  </ul>
+                  <p class="text-sm text-[#D6DAD7] leading-relaxed">${p.leadZh}</p>
+                  <p class="mt-2 text-xs text-[#9FA6A2] leading-relaxed tracking-[0.02em]">${p.leadEn}</p>
                 </article>`;
             })
             .join("")}

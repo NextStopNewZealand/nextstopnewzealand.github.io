@@ -209,17 +209,6 @@
         </div>
       </section>
 
-      <!-- FULL-BLEED CINEMATIC LUXURY BANNER -->
-      <section class="relative w-full h-[320px] sm:h-[420px] overflow-hidden bg-[#0D0E0D] border-y border-white/10 rounded-none">
-        <img
-          src="${bottomBanner}"
-          alt="New Zealand Southern Skies Editorial Banner"
-          class="w-full h-full object-cover object-center opacity-75 rounded-none"
-          loading="lazy" decoding="async"
-        />
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0D0E0D] via-transparent to-[#0D0E0D]/70 pointer-events-none"></div>
-      </section>
-
       <!-- CONTACT & QUICK INQUIRY (DARK LUXURY DESK) -->
       <section id="contact-desk" class="max-w-4xl mx-auto px-6 sm:px-8 pt-20">
         <h2 class="text-center space-y-2 mb-12">

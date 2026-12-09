@@ -951,6 +951,7 @@
               <h3 class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A1A6A3]">${copy.col3Title}</h3>
               <ul class="space-y-2.5 text-xs text-[#F5F6F5]/70">
                 <li class="whitespace-nowrap"><a href="mailto:himydream.studio0220@gmail.com" class="hover:text-white transition-colors">himydream.studio0220@gmail.com</a></li>
+                <li class="whitespace-nowrap"><a href="./collaborations.html" class="hover:text-white transition-colors whitespace-nowrap inline-flex items-center shrink-0">${lang === "zh" ? "邀約合作" : "Collaborations"}</a></li>
                 <li class="whitespace-nowrap">${
                   window.NSNZ_SOCIAL_CONFIG && window.NSNZ_SOCIAL_CONFIG.instagramUrl
                     ? `<a href="${window.NSNZ_SOCIAL_CONFIG.instagramUrl}" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>`

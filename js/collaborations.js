@@ -216,30 +216,6 @@
         </div>
       </section>
 
-      <!-- PROCESS -->
-      <section class="bg-[#F5F6F5] border-y border-[#E2E5E3] py-20">
-        <div class="max-w-6xl mx-auto px-6 sm:px-8">
-          <h2 class="text-center space-y-2 mb-12">
-            <span class="block font-serif-editorial text-2xl sm:text-4xl font-normal tracking-[0.14em] uppercase text-[#141514]">
-              COLLABORATION PROCESS
-            </span>
-            <span class="block text-sm sm:text-base tracking-[0.14em] text-[#5E6260]">
-              合作洽談與執行流程
-            </span>
-          </h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            ${STEPS.map(
-              (s) => `
-              <div class="bg-[#FFFFFF] border border-[#E2E5E3] p-6 rounded-none">
-                <p class="text-xs font-semibold tracking-[0.22em] text-[#0F4C5C] mb-3">${s.no}</p>
-                <h3 class="font-serif-editorial text-lg font-semibold text-[#141514] mb-2">${isZh ? s.titleZh : s.titleEn}</h3>
-                <p class="text-xs sm:text-sm text-[#5E6260] leading-relaxed">${isZh ? s.descZh : s.descEn}</p>
-              </div>`
-            ).join("")}
-          </div>
-        </div>
-      </section>
-
       <!-- CONTACT & QUICK INQUIRY -->
       <section id="contact-desk" class="max-w-4xl mx-auto px-6 sm:px-8 pt-20">
         <h2 class="text-center space-y-2 mb-10">

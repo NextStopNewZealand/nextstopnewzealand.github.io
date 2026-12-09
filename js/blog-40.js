@@ -441,12 +441,17 @@
     const formatEditorialBody = (raw) => {
       if (!raw) return "";
       const enriched = enrichBody(raw);
-      // If already structured with block HTML, ensure tables never squish first columns
+      // If already structured with block HTML, ensure tables never squish first columns and add subtle mobile swipe hint
       if (/<(p|ul|ol|div|table)\b/i.test(enriched)) {
-        return enriched.replace(
-          /<(th|td) class="([^"]*)"/gi,
-          (m, tag, cls) => `<${tag} class="${cls} align-top"`
-        );
+        const swipeHint = isZh
+          ? '<p class="md:hidden text-[10px] tracking-[0.16em] text-[#5E6260] mb-1.5">左右滑動查看完整表格</p>'
+          : '<p class="md:hidden text-[10px] uppercase tracking-[0.16em] text-[#5E6260] mb-1.5">SWIPE HORIZONTALLY TO VIEW FULL TABLE</p>';
+        return enriched
+          .replace(/<div class="overflow-x-auto/gi, `${swipeHint}<div class="overflow-x-auto`)
+          .replace(
+            /<(th|td) class="([^"]*)"/gi,
+            (m, tag, cls) => `<${tag} class="${cls} align-top"`
+          );
       }
 
       // Highlight short lead-in phrases before full-width colon (：) outside HTML tags

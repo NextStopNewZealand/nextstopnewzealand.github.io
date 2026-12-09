@@ -3657,6 +3657,22 @@ const EXTRA_FAMILY_41_45 = [
         captionEn: "09 · Still southern water reflecting the night sky — a quiet finale"
       }
     ],
+    editorialShowcase: {
+      cols: 3,
+      eyebrow: "AURORA AUSTRALIS · 6 DARK-SKY VIEWING SPOTS",
+      titleZh: "紐西蘭 6 大南極光觀測地標（地圖定位與觀星行程）",
+      titleEn: "6 Prime Aurora Australis Viewing Spots in New Zealand",
+      introZh: "從國際暗空保護區核心到南島最南端高緯度海岸，挑好南方地平線無遮擋的據點，配合地磁預報與無雲夜空靜候極光。",
+      introEn: "Six high-latitude and dark-sky locations with clear southern horizons—paired with Google Maps pins and stargazing tours.",
+      items: [
+        { nameEn: "Lake Tekapo & Church of the Good Shepherd", regionZh: "麥肯奇暗空保護區", regionEn: "Lake Tekapo", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/banner.jpg"), descZh: "國際暗空保護區核心據點，晴朗率高且交通便利，可結合約翰山天文台夜間觀星導覽與湖畔極光守候。", descEn: "Heart of the Aoraki Mackenzie Dark Sky Reserve with high clear-sky rates and Mt John observatory tours.", mapQuery: "Church of the Good Shepherd Lake Tekapo New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Lake%20Tekapo%20Stargazing%20Tour%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_aurora" },
+        { nameEn: "Aoraki / Mount Cook National Park", regionZh: "高山暗空核心", regionEn: "Mount Cook", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/Aurora Australis in New Zealand 2026-12-03 下午2.02.07.jpg"), descZh: "光害趨近於零的冰川山谷，雪峰稜線襯托粉紫極光光柱極具張力，適合住在庫克山村或普卡基湖畔夜間守候。", descEn: "Near-zero light pollution beneath snow-capped peaks—stay in Aoraki Village or Lake Pukaki for quiet midnight watches.", mapQuery: "Aoraki Mount Cook Village New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Mount%20Cook%20Stargazing%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_aurora" },
+        { nameEn: "Stewart Island / Rakiura", regionZh: "高緯度離島", regionEn: "Stewart Island", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/Aurora Australis in New Zealand 2026-12-03 下午2.02.33.jpg"), descZh: "毛利語意為「發光天空之地」，緯度最南、肉眼看見極光機率最高，且全島獲國際暗空庇護所認證。", descEn: "Literally 'Land of Glowing Skies' in Māori—New Zealand's southernmost dark-sky sanctuary with top aurora odds.", mapQuery: "Stewart Island Rakiura New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Stewart%20Island%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_aurora" },
+        { nameEn: "Nugget Point & The Catlins", regionZh: "東南海岸地標", regionEn: "The Catlins", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/Aurora Australis in New Zealand 2026-12-03 下午2.02.44.jpg"), descZh: "面對開闊南太平洋地平線完全無遮擋，燈塔與海中礁石是攝影師最愛的南極光前景構圖。", descEn: "Unobstructed southern ocean horizon where the iconic lighthouse and sea stacks frame rising aurora curtains.", mapQuery: "Nugget Point Lighthouse The Catlins New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Dunedin%20Catlins%20Tour%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_aurora" },
+        { nameEn: "Otago Peninsula & Hoopers Inlet", regionZh: "但尼丁半島", regionEn: "Dunedin", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/Aurora Australis in New Zealand 2026-12-03 下午2.03.16.jpg"), descZh: "距離但尼丁市區僅 30 分鐘車程，背對城市光害、面朝南方平靜海灣，輕鬆拍出極光與水面雙重倒影。", descEn: "Just 30 minutes from Dunedin facing south over calm tidal waters for crisp aurora reflections.", mapQuery: "Hoopers Inlet Otago Peninsula Dunedin New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Dunedin%20Otago%20Peninsula%20Tour%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_aurora" },
+        { nameEn: "Lake Wānaka & Glenorchy", regionZh: "湖區高山倒影", regionEn: "Wānaka & Queenstown", img: encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/Aurora Australis in New Zealand 2026-12-03 下午2.19.17.jpg"), descZh: "遠離皇后鎮市區燈火，沿瓦卡蒂普湖北岸往格林諾奇或瓦納卡湖岸取景，地磁活躍夜常能捕捉到湖面粉紅光帶。", descEn: "Escape Queenstown's glow along the Glenorchy road or Lake Wānaka's shore on strong geomagnetic nights.", mapQuery: "Glenorchy Wharf New Zealand", expUrl: "https://www.trip.com/things-to-do/list?keyword=Queenstown%20Stargazing%20Tour%20New%20Zealand&allianceid=1094387&SID=2209817&trip_sub1=blog_aurora" }
+      ]
+    },
     titleZh: "紐西蘭南極光（Aurora Australis）觀測筆記：最佳月份、南島低光害地點與現場條件取捨",
     titleEn: "Aurora Australis in New Zealand: Best Months, Dark-Sky Spots & Realistic Field Expectations",
     summaryZh: "3 月至 9 月長夜期為南極光觀測窗口，解析蒂卡波湖、庫克山、斯圖爾特島與卡特林斯海岸的真實肉眼與長曝體感，以及雲量與低溫保暖取捨。",

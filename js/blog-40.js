@@ -878,8 +878,8 @@
               ? (() => {
                   const lCfg = window.BLOG_LOUNGE_CONFIG || {};
                   const loungeHref = isZh
-                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/5lJiJcRC"
-                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/5lJiJcRC";
+                    ? (lCfg.loungeUrlZh && lCfg.loungeUrlZh.trim()) || lCfg.fallbackZh || "https://trip.tpk.lu/V5hcHgPF"
+                    : (lCfg.loungeUrlEn && lCfg.loungeUrlEn.trim()) || lCfg.fallbackEn || "https://trip.tpk.lu/V5hcHgPF";
                   return `
                   <section class="bg-[#F5F6F5] border border-[#E2E4E3] p-6 sm:p-8 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                     <div class="space-y-1.5 max-w-xl">

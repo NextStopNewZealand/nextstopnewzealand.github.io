@@ -415,8 +415,8 @@ const RAW_40 = [
 ];
 
 window.BLOG_LOUNGE_CONFIG = {
-  loungeUrlZh: "https://trip.tpk.lu/5lJiJcRC",
-  loungeUrlEn: "https://trip.tpk.lu/5lJiJcRC",
+  loungeUrlZh: "https://trip.tpk.lu/V5hcHgPF",
+  loungeUrlEn: "https://trip.tpk.lu/V5hcHgPF",
   fallbackZh: "https://trip.tpk.lu/5lJiJcRC",
   fallbackEn: "https://trip.tpk.lu/5lJiJcRC"
 };

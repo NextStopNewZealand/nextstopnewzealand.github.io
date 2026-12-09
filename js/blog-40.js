@@ -396,13 +396,15 @@
     const enrichBody = (raw) => {
       if (!raw) return "";
       const rules = isZh ? zhRules : enRules;
-      // 1. Upgrade generic GetYourGuide homepage links on specific attractions to exact per-experience URLs (including Tasman Boat customUrl)
+      // 1. Upgrade generic GetYourGuide links to dynamic partner_id=0P5GPUI search deep links
       let upgraded = String(raw).replace(
         /<a\b([^>]*?)href="https:\/\/getyourguide\.tpk\.lu\/6HupJNot"([^>]*)>([\s\S]*?)<\/a>/gi,
         (full, pre, post, label) => {
-          const cleanLabel = label.replace(/<[^>]+>/g, "").trim();
-          if (!cleanLabel || /getyourguide/i.test(cleanLabel)) return full;
-          return `<a${pre}href="${resolveAttractionLink(cleanLabel, "exp")}"${post}>${label}</a>`;
+          const cleanLabel = label.replace(/<[^>]+>/g, "").replace(/GetYourGuide/gi, "").trim() || art.titleEn || "New Zealand";
+          const gygUrl = typeof window.buildGygSearchUrl === "function"
+            ? window.buildGygSearchUrl(cleanLabel)
+            : `https://www.getyourguide.com/s/?q=${encodeURIComponent(cleanLabel + " New Zealand")}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+          return `<a${pre}href="${gygUrl}"${post}>${label}</a>`;
         }
       );
       // 2. Ensure every external <a> tag has whitespace-nowrap inline-flex items-center shrink-0

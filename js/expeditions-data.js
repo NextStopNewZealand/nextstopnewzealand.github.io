@@ -104,17 +104,23 @@ window.EXPEDITIONS_PARTNER_CONFIG = {
 window.resolveExpeditionUrl = function (item, platform, lang) {
   const cfg = window.EXPEDITIONS_PARTNER_CONFIG || {};
   const custom = (cfg.customLinks && cfg.customLinks[item.id]) || {};
-  const direct = platform === "gyg" ? custom.gygUrl || item.gygUrl : custom.kkdayUrl || item.kkdayUrl;
+  if (platform === "gyg") {
+    const specific = custom.gygSpecificUrl || item.gygSpecificUrl || custom.gygUrl || item.gygUrl;
+    if (specific && typeof specific === "string" && specific.startsWith("http")) {
+      return specific;
+    }
+    const kw = item.gygKeyword || item.titleEn || "New Zealand";
+    if (typeof window.buildGygSearchUrl === "function") {
+      return window.buildGygSearchUrl(kw);
+    }
+    const qEn = encodeURIComponent(/new zealand/i.test(kw) ? kw : `${kw} New Zealand`);
+    return `https://www.getyourguide.com/s/?q=${qEn}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+  }
+  const direct = custom.kkdayUrl || item.kkdayUrl;
   if (direct && typeof direct === "string" && direct.startsWith("http")) {
     return direct;
   }
-
   const subid = encodeURIComponent(`${cfg.subidPrefix || "nsnz_exp_"}${item.id}_${platform}`);
-  if (platform === "gyg") {
-    const cleanTitle = String(item.titleEn || "New Zealand").trim();
-    const qEn = encodeURIComponent(/new zealand/i.test(cleanTitle) ? cleanTitle : `${cleanTitle} New Zealand`);
-    return `https://getyourguide.tpk.lu/6HupJNot?q=${qEn}&subid=${subid}`;
-  }
   const cleanTitle = String(item.titleEn || "New Zealand").trim();
   const qExp = encodeURIComponent(/new zealand/i.test(cleanTitle) ? cleanTitle : `${cleanTitle} New Zealand`);
   return `https://www.trip.com/things-to-do/list?keyword=${qExp}&allianceid=1094387&SID=2209817&trip_sub1=${subid}`;

@@ -8,11 +8,21 @@
   const SAVED_KEY = "nsnz_saved_items_v1";
 
   // Centralized New Zealand Partner Short Links (Strictly isolated from Iceland)
+  window.GYG_PARTNER_ID = "0P5GPUI";
+  window.buildGygSearchUrl = function (keyword, specificUrl) {
+    if (specificUrl && typeof specificUrl === "string" && /^https:\/\//i.test(specificUrl.trim())) {
+      return specificUrl.trim();
+    }
+    const clean = String(keyword || "New Zealand").replace(/<[^>]+>/g, "").trim();
+    const q = !clean || /new zealand/i.test(clean) ? (clean || "New Zealand") : `${clean} New Zealand`;
+    return `https://www.getyourguide.com/s/?q=${encodeURIComponent(q)}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+  };
+
   window.NSNZ_PARTNER_LINKS = {
     booking: "https://booking.tpk.lu/lxERA9sG",
     trip: "https://trip.tpk.lu/5lJiJcRC",
     expedia: "https://expedia.tpk.lu/wUUxd1BI",
-    getyourguide: "https://getyourguide.tpk.lu/6HupJNot",
+    getyourguide: window.buildGygSearchUrl("New Zealand"),
     airalo: "https://airalo.tpk.lu/6vcPZlFF",
     saily: "https://saily.tpk.lu/u9oYyzqx",
     yesim: "https://yesim.tpk.lu/avP6PK4b",

@@ -199,17 +199,11 @@
                     <span class="block text-sm sm:text-base font-medium tracking-[0.1em] text-[#5E6260]">${p.titleZh}</span>
                   </h2>
                   <p class="text-sm text-[#2B2F2D] leading-relaxed mb-5">${isZh ? p.leadZh : p.leadEn}</p>
-                  <ul class="space-y-2.5 text-xs sm:text-sm text-[#5E6260] leading-relaxed flex-1 mb-7">
+                  <ul class="space-y-2.5 text-xs sm:text-sm text-[#5E6260] leading-relaxed flex-1">
                     ${(isZh ? p.bulletsZh : p.bulletsEn)
                       .map((b) => `<li class="pl-3 border-l-2 border-[#0F4C5C]">${b}</li>`)
                       .join("")}
                   </ul>
-                  <div class="pt-4 border-t border-[#141514]/10 flex flex-wrap items-center justify-between gap-3">
-                    <a href="${mailHref}" class="px-5 py-2.5 bg-[#141514] hover:bg-[#0F4C5C] text-white text-xs font-medium tracking-wider rounded-none whitespace-nowrap inline-flex items-center shrink-0 transition-colors">
-                      ${isZh ? "寄送此類合作提案" : "Inquire About This Model"}
-                    </a>
-                    <span class="text-[11px] font-mono text-[#5E6260]">${CONTACT_EMAIL}</span>
-                  </div>
                 </article>`;
             })
             .join("")}

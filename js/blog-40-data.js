@@ -3281,6 +3281,7 @@ window.BLOG_40_ARTICLES = RAW_40.map((r, idx) => {
     geoFactZh,
     geoFactEn,
     sections: ov ? ov.sections : buildReporterSections(perspective, cat, geoFactZh, geoFactEn),
+    editorialShowcase: ov && ov.editorialShowcase ? ov.editorialShowcase : null,
     faqs: ov
       ? ov.faqs
       : [

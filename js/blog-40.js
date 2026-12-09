@@ -833,6 +833,44 @@
 
         ${editorialBodyHtml}
 
+        ${
+          art.editorialShowcase && Array.isArray(art.editorialShowcase.items) && art.editorialShowcase.items.length
+            ? `<section class="max-w-7xl mx-auto px-6 sm:px-8 py-14 border-t border-[#141514]/15">
+                <div class="mb-10 max-w-2xl">
+                  <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#0F4C5C] mb-2">${art.editorialShowcase.eyebrow || "CURATED DIRECTORY"}</p>
+                  <h2 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug">
+                    ${isZh ? art.editorialShowcase.titleZh : art.editorialShowcase.titleEn}
+                  </h2>
+                  ${
+                    (isZh ? art.editorialShowcase.introZh : art.editorialShowcase.introEn)
+                      ? `<p class="mt-2.5 text-sm text-[#5E6260] leading-relaxed">${isZh ? art.editorialShowcase.introZh : art.editorialShowcase.introEn}</p>`
+                      : ""
+                  }
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                  ${art.editorialShowcase.items
+                    .map(
+                      (item, idx) => `
+                      <article class="flex flex-col bg-[#FFFFFF] border border-[#E2E5E3] rounded-none group">
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
+                          <img src="${item.img}" alt="${item.nameEn} — ${item.regionEn}, New Zealand" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
+                        </div>
+                        <div class="p-4 flex-1 flex flex-col">
+                          <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] mb-1">0${idx + 1} · ${isZh ? item.regionZh : item.regionEn}</p>
+                          <h3 class="font-serif-editorial text-base font-semibold text-[#141514] leading-snug mb-1.5">${item.nameEn}</h3>
+                          <p class="text-xs text-[#5E6260] leading-relaxed flex-1">${isZh ? item.descZh : item.descEn}</p>
+                          <div class="mt-4 pt-3 border-t border-[#E2E5E3]/80">
+                            <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapQuery)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#141514] hover:text-[#0F4C5C] underline underline-offset-4 whitespace-nowrap inline-flex items-center shrink-0 transition-colors">MAP</a>
+                          </div>
+                        </div>
+                      </article>`
+                    )
+                    .join("")}
+                </div>
+              </section>`
+            : ""
+        }
+
         <div class="max-w-4xl mx-auto px-6 sm:px-8 pb-16 space-y-14">
 
           ${

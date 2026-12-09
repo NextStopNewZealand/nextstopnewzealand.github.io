@@ -149,7 +149,7 @@
 
     const HOME_JOURNAL_SLUGS = [
       "new-zealand-supermarket-20-essentials",
-      "aurora-australis-south-island-viewing",
+      "aurora-australis-new-zealand-viewing-notes",
       "green-warrant-campervan-2026"
     ];
     document.querySelectorAll("[data-journal-open]").forEach((trigger) => {

@@ -1133,17 +1133,43 @@
     ldScript.textContent = JSON.stringify(jsonLd);
   }
 
+  // Site-wide GetYourGuide Deep-Link Upgrader (partner_id=0P5GPUI) across ALL pages:
+  // Expeditions, Journeys, Self-Drive, Sports, Locals' Corners, Home & Blog
+  function upgradeGygLinksInDom(root) {
+    const scope = root || document;
+    scope.querySelectorAll('a[href*="getyourguide.tpk.lu/6HupJNot"]').forEach((a) => {
+      const rawText = (a.textContent || "").replace(/GetYourGuide/gi, "").trim();
+      let kw = rawText && rawText.length >= 2 && !/^(tours|book|explore|體驗|行程|預訂|查看)$/i.test(rawText) ? rawText : "";
+      if (!kw) {
+        const card = a.closest("article, section, li, tr, div.border");
+        const heading = card && card.querySelector("h2, h3, h4");
+        if (heading) kw = (heading.textContent || "").trim();
+      }
+      a.href = window.buildGygSearchUrl(kw || "New Zealand");
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     renderHeader();
     renderFooter();
     syncSeoAndGeo();
     bindGlobalSavedEvents();
     updateSavedBadgeAndDrawer();
+    upgradeGygLinksInDom(document);
+    let gygTimer = null;
+    const obs = new MutationObserver(() => {
+      if (gygTimer) clearTimeout(gygTimer);
+      gygTimer = setTimeout(() => upgradeGygLinksInDom(document), 120);
+    });
+    if (document.body) obs.observe(document.body, { childList: true, subtree: true });
     document.addEventListener("nsnz:langchange", () => {
       renderFooter();
       syncSeoAndGeo();
       syncAllFavButtons();
       updateSavedBadgeAndDrawer();
+      setTimeout(() => upgradeGygLinksInDom(document), 80);
     });
   });
 })();

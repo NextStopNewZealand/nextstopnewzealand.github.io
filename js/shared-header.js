@@ -885,7 +885,7 @@
             "發現 Aotearoa 的美麗，在於用心感受每一陣風與山光；以旅誌的溫度記錄路線、自駕、旅宿與行前，陪你走向下一站。",
           col1Title: "探索與路線",
           col2Title: "專題與實用資訊",
-          col3Title: "編輯部與社群",
+          col3Title: "聯繫我們",
           copyright: "© 2026 下一站，紐西蘭（NEXT STOP: NEW ZEALAND）. All rights reserved.",
           updateNote: "全站路線實況、季節資訊與行前筆記皆依現地觀察持續修訂，出發前請同步核對官方最新公告。"
         };

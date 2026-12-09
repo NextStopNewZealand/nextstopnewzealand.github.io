@@ -257,7 +257,7 @@ window.TRANSLATIONS = {
       about: "NEXT STOP: NEW ZEALAND 獨立製作的紐西蘭自由行與探險資源誌，專注路線規劃、自然地貌與現場紀錄。",
       linksTitle: "站內核心資源",
       checklist: "行前清單",
-      socialTitle: "編輯部與社群",
+      socialTitle: "聯繫我們",
       faqTitle: "常見問題 FAQ",
       faqs: [
         {

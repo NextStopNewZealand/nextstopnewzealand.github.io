@@ -160,18 +160,15 @@
         <div class="absolute inset-0 bg-gradient-to-b from-[#0D0E0D]/80 via-[#0D0E0D]/55 to-[#0D0E0D]"></div>
 
         <div class="relative z-10 max-w-5xl mx-auto px-6 sm:px-8 py-20 text-center">
-          <!-- OFFICIAL BRAND LOGO MARK -->
-          <div class="inline-flex flex-col items-center justify-center mb-10 pb-8 border-b border-[#D4C4A8]/35">
+          <!-- OFFICIAL BRAND LOGO LOCKUP -->
+          <div class="inline-flex flex-col items-center justify-center mb-10 pb-8 border-b border-[#D4C4A8]/30">
             <img
               src="./assets/nz-collab-logo.png"
               alt="NEXT STOP: NEW ZEALAND Official Logo"
-              class="h-24 sm:h-28 w-auto object-contain mb-5 rounded-none drop-shadow-[0_6px_24px_rgba(0,0,0,0.65)]"
+              class="h-28 sm:h-36 w-auto object-contain rounded-none drop-shadow-[0_10px_28px_rgba(0,0,0,0.65)]"
             />
-            <p class="font-serif-editorial text-lg sm:text-2xl tracking-[0.34em] uppercase text-[#F4F1EA]">
+            <p class="mt-2 font-serif-editorial text-[11px] sm:text-xs font-normal tracking-[0.42em] uppercase text-[#F4F1EA]/90 pl-[0.42em]">
               NEXT STOP: NEW ZEALAND
-            </p>
-            <p class="mt-1.5 text-[11px] tracking-[0.26em] text-[#D4C4A8]">
-              ${isZh ? "下一站，紐西蘭 · 官方旅遊品牌誌" : "OFFICIAL EDITORIAL BRAND"}
             </p>
           </div>
 

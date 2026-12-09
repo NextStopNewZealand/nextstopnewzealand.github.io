@@ -135,7 +135,7 @@
       <section class="pb-16 border-b border-[#E2E4E3]">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-8 border-b border-[#E2E4E3] text-[10px] font-semibold uppercase tracking-[0.24em] text-[#5E6260]">
           <span>ISSUE 01 — COVER FEATURE</span>
-          <span>${getCatLabel(cover.cat, isZh)} · ${cover.date}</span>
+          <span>${getCatLabel(cover.cat, isZh)}</span>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
           <a href="${coverHref}" class="lg:col-span-7 group block">
@@ -177,7 +177,7 @@
                           <img src="${picks[0].img}" alt="${isZh ? picks[0].altZh : picks[0].altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                           ${favBtn(picks[0])}
                         </div>
-                        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E6260] mb-2">${getCatLabel(picks[0].cat, isZh)} · ${picks[0].date}</p>
+                        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#5E6260] mb-2">${getCatLabel(picks[0].cat, isZh)}</p>
                         <h3 class="font-serif-editorial text-2xl sm:text-3xl font-semibold text-[#141514] leading-snug group-hover:underline underline-offset-4">${isZh ? picks[0].titleZh : picks[0].titleEn}</h3>
                         <p class="mt-3 text-sm text-[#5E6260] leading-relaxed">${isZh ? picks[0].summaryZh : picks[0].summaryEn}</p>
                       </a>
@@ -195,7 +195,7 @@
                         <img src="${p.img}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                         ${favBtn(p)}
                       </div>
-                      <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-1">${getCatLabel(p.cat, isZh)} · ${p.date}</p>
+                      <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-1">${getCatLabel(p.cat, isZh)}</p>
                       <h3 class="font-serif-editorial text-xl font-semibold text-[#141514] leading-snug group-hover:underline underline-offset-4">${isZh ? p.titleZh : p.titleEn}</h3>
                       <p class="mt-1.5 text-xs text-[#5E6260] leading-relaxed">${isZh ? p.summaryZh : p.summaryEn}</p>
                     </a>
@@ -223,7 +223,6 @@
                     </div>
                     <div class="flex items-center justify-between gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260] mb-1.5">
                       <span>${getCatLabel(a.cat, isZh)}</span>
-                      <span>${a.date}</span>
                     </div>
                     <h3 class="font-serif-editorial text-xl font-semibold text-[#141514] leading-snug group-hover:underline underline-offset-4">
                       ${isZh ? a.titleZh : a.titleEn}
@@ -841,7 +840,7 @@
             <span>/</span>
             <span>${isZh ? art.perspectiveZh || "現場記者實錄" : art.perspectiveEn || "Field Dispatch"}</span>
             <span>/</span>
-            <span>NO. ${issueNo} · ${art.date}</span>
+            <span>NO. ${issueNo}</span>
           </nav>
 
           <h1 class="bilingual-hero-heading text-[#141514] text-center">
@@ -1151,7 +1150,7 @@
                         <img src="${r.img}" alt="${isZh ? r.titleZh : r.titleEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                       </div>
                       <div class="p-5 flex-1 flex flex-col">
-                        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] mb-1.5">${r.date || ""}</p>
+                        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#0F4C5C] mb-1.5">${getCatLabel(r.cat, isZh)}</p>
                         <h3 class="font-serif-editorial text-base font-semibold text-[#141514] group-hover:text-[#0F4C5C] leading-snug mb-2 transition-colors">${isZh ? r.titleZh : r.titleEn}</h3>
                         <p class="text-xs text-[#5E6260] leading-relaxed line-clamp-2">${isZh ? r.summaryZh : r.summaryEn}</p>
                       </div>

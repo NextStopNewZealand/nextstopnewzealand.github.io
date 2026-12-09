@@ -111,10 +111,11 @@ window.resolveExpeditionUrl = function (item, platform, lang) {
 
   const subid = encodeURIComponent(`${cfg.subidPrefix || "nsnz_exp_"}${item.id}_${platform}`);
   if (platform === "gyg") {
-    const qEn = encodeURIComponent(`${item.titleEn} New Zealand`);
-    return "https://getyourguide.tpk.lu/6HupJNot";
+    const cleanTitle = String(item.titleEn || "New Zealand").trim();
+    const qEn = encodeURIComponent(/new zealand/i.test(cleanTitle) ? cleanTitle : `${cleanTitle} New Zealand`);
+    return `https://getyourguide.tpk.lu/6HupJNot?q=${qEn}&subid=${subid}`;
   }
-  const qKk = encodeURIComponent(lang === "zh" ? `${item.titleZh} 紐西蘭` : `${item.titleEn} New Zealand`);
-  const locale = lang === "zh" ? "zh-tw" : "en";
-  return "https://getyourguide.tpk.lu/6HupJNot";
+  const cleanTitle = String(item.titleEn || "New Zealand").trim();
+  const qExp = encodeURIComponent(/new zealand/i.test(cleanTitle) ? cleanTitle : `${cleanTitle} New Zealand`);
+  return `https://www.trip.com/things-to-do/list?keyword=${qExp}&allianceid=1094387&SID=2209817&trip_sub1=${subid}`;
 };

@@ -419,22 +419,21 @@
       } else {
         listWrap.innerHTML = items
           .map((it) => {
+            const safeDefaultImg = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/West Coast Glaciers &/banner.jpg");
             let thumb = it.img || "";
             if (!thumb) {
               const liveBtn = document.querySelector(`button[data-nsnz-fav-id="${it.id}"]`);
-              const liveImg = liveBtn && (liveBtn.parentElement?.querySelector("img") || liveBtn.closest("article, div")?.querySelector("img"));
-              if (liveImg) thumb = liveImg.getAttribute("src") || "";
+              const liveImg = liveBtn && (liveBtn.parentElement?.querySelector("img") || liveBtn.closest("article, figure, li, .group, div")?.querySelector("img"));
+              if (liveImg) thumb = liveImg.getAttribute("src") || liveImg.currentSrc || "";
             }
             if (!thumb) {
               const catText = `${it.categoryZh || ""} ${it.categoryEn || ""} ${it.titleZh || ""} ${it.titleEn || ""}`.toLowerCase();
-              if (/溫泉|sauna|hot|pool|geothermal|聚會|身心靈/.test(catText)) {
-                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/North Island Geothermal/banner.jpg");
-              } else if (/咖啡|餐|酒|cafe|coffee|dining|bakery|winer/.test(catText)) {
-                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Auckland & Wellington Dining, Seafood &/banner.jpg");
-              } else if (/飯店|旅宿|hotel|lodge|stay|resort/.test(catText)) {
-                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/7-Day South Island/banner.jpg");
+              if (/極光|星空|夜|aurora|star|night|溫泉|sauna|hot|pool|聚會|身心靈/.test(catText)) {
+                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/Aurora Australis in New/banner.jpg");
+              } else if (/飯店|旅宿|hotel|lodge|stay|resort|咖啡|餐|酒|cafe|coffee|dining/.test(catText)) {
+                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/10-Day South Island/banner.jpg");
               } else {
-                thumb = encodeURI("紐西蘭照片/FIELD JOURNAL & BLOG/West Coast Glaciers &/banner.jpg");
+                thumb = safeDefaultImg;
               }
             }
             const mapQ = encodeURIComponent(`${it.titleEn || it.titleZh || "New Zealand"} New Zealand`);
@@ -442,7 +441,7 @@
             return `
             <div class="py-5 border-b border-[#E2E4E3] flex items-stretch gap-5 group">
               <a href="${it.pageUrl || "./index.html"}" class="w-32 h-24 sm:w-36 sm:h-28 shrink-0 overflow-hidden bg-[#F5F6F5] border border-[#E2E4E3] rounded-none block">
-                <img src="${thumb}" alt="${escapeAttr(it.titleEn || it.titleZh)}" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 rounded-none" loading="lazy" />
+                <img src="${thumb}" onerror="this.onerror=null;this.src='${safeDefaultImg}'" alt="${escapeAttr(it.titleEn || it.titleZh)}" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500 rounded-none" loading="lazy" />
               </a>
               <div class="min-w-0 flex-1 flex flex-col justify-between py-0.5">
                 <div>
@@ -505,7 +504,7 @@
       const isZh = getLang() === "zh";
       const isSaved = this.has(item.id);
       const label = isSaved ? (isZh ? "取消收藏" : "Saved") : isZh ? "加入收藏" : "Save";
-      return `<button type="button" data-nsnz-fav-id="${escapeAttr(item.id)}" data-fav-zh="${escapeAttr(item.titleZh)}" data-fav-en="${escapeAttr(item.titleEn || item.titleZh)}" data-fav-cat-zh="${escapeAttr(item.categoryZh || "精選")}" data-fav-cat-en="${escapeAttr(item.categoryEn || "Featured")}" data-fav-url="${escapeAttr(item.pageUrl || window.location.pathname)}" aria-pressed="${isSaved}" aria-label="${label}" title="${label}" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-none bg-white/90 hover:bg-white border border-[#141514]/25 flex items-center justify-center transition-colors cursor-pointer">${heartSvg(isSaved)}</button>`;
+      return `<button type="button" data-nsnz-fav-id="${escapeAttr(item.id)}" data-fav-zh="${escapeAttr(item.titleZh)}" data-fav-en="${escapeAttr(item.titleEn || item.titleZh)}" data-fav-cat-zh="${escapeAttr(item.categoryZh || "精選")}" data-fav-cat-en="${escapeAttr(item.categoryEn || "Featured")}" data-fav-url="${escapeAttr(item.pageUrl || window.location.pathname)}" data-fav-img="${escapeAttr(item.img || "")}" aria-pressed="${isSaved}" aria-label="${label}" title="${label}" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-none bg-white/90 hover:bg-white border border-[#141514]/25 flex items-center justify-center transition-colors cursor-pointer">${heartSvg(isSaved)}</button>`;
     }
   };
 
@@ -544,7 +543,9 @@
       if (favBtn) {
         e.preventDefault();
         e.stopPropagation();
-        const cardImg = favBtn.parentElement?.querySelector("img") || favBtn.closest("article, div")?.querySelector("img");
+        const explicitImg = favBtn.getAttribute("data-fav-img") || "";
+        const cardImg = favBtn.parentElement?.querySelector("img") || favBtn.closest("article, figure, li, .group, div")?.querySelector("img");
+        const resolvedImg = explicitImg || (cardImg ? cardImg.getAttribute("src") || cardImg.currentSrc || "" : "");
         window.NSNZ_SAVED.toggle({
           id: favBtn.getAttribute("data-nsnz-fav-id"),
           titleZh: favBtn.getAttribute("data-fav-zh") || "",
@@ -552,7 +553,7 @@
           categoryZh: favBtn.getAttribute("data-fav-cat-zh") || "",
           categoryEn: favBtn.getAttribute("data-fav-cat-en") || "",
           pageUrl: favBtn.getAttribute("data-fav-url") || "./index.html",
-          img: cardImg ? cardImg.getAttribute("src") || "" : ""
+          img: resolvedImg
         });
         return;
       }

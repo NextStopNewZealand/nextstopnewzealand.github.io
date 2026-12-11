@@ -1174,8 +1174,8 @@
     };
     const absImg = /^https?:\/\//i.test(art.img)
       ? art.img
-      : `https://himydream.github.io/NewZealand/${String(art.img || "").replace(/^\.?\//, "")}`;
-    const canonicalHref = `https://himydream.github.io/NewZealand/article.html?slug=${encodeURIComponent(art.slug)}`;
+      : `https://nextstopnewzealand.github.io/${String(art.img || "").replace(/^\.?\//, "")}`;
+    const canonicalHref = `https://nextstopnewzealand.github.io/article.html?slug=${encodeURIComponent(art.slug)}`;
     setMeta("name", "description", geoFact);
     setMeta("property", "og:title", `${title} | NEXT STOP: NEW ZEALAND`);
     setMeta("property", "og:description", geoFact);

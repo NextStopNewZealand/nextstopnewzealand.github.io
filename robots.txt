@@ -28,4 +28,4 @@ Disallow: /
 User-agent: Google-Extended
 Disallow: /
 
-Sitemap: https://himydream.github.io/NewZealand/sitemap.xml
+Sitemap: https://nextstopnewzealand.github.io/sitemap.xml

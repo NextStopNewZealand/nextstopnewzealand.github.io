@@ -81,12 +81,12 @@ window.LEGAL_ARTICLES = [
     bodyZh: [
       "本網站採輕量靜態架構運作，不要求註冊會員，亦不主動蒐集姓名、身分證字號或金融卡號等敏感個人資料。若您主動透過電子郵件與編輯部聯繫，您的信箱與來信內容僅供回覆與處理該次事項使用，絕不出售、交換或洩露予無關第三方。",
       "為提供流暢的閱讀體驗，本網站使用瀏覽器本地儲存空間（localStorage）記憶您的「繁中 | EN」語系偏好與行前／海關核對清單勾選進度；該資料僅存於您的個人裝置中，您可隨時透過瀏覽器設定清除。",
-      "本網站可能透過匿名化之流量分析工具瞭解頁面閱讀趨勢，以持續優化內容品質，該等統計不包含任何可識別特定個人身分之資訊。"
+      "僅在您允許選用追蹤後，本網站才會載入 Google Tag Manager、Google Analytics 4，以及 GetYourGuide 和 Travelpayouts 的聯盟分析程式，用於衡量網站使用情形、聯盟連結點擊及推薦成效。這些服務可能處理頁面網址、瀏覽器與裝置資訊，以及 Cookie 或其他識別碼。您可隨時透過頁面上的「隱私設定」變更選擇。聯盟網站依各自的隱私政策處理您到站後的資料。"
     ],
     bodyEn: [
       "This website operates without user accounts and does not actively collect sensitive personal or payment data. Any correspondence sent voluntarily via email is used strictly to respond to your inquiry and is never sold or shared with unrelated third parties.",
       "We use browser localStorage solely to remember your language preference (Traditional Chinese / English) and your personal pre-departure checklist progress locally on your device. You may clear this data anytime via your browser settings.",
-      "Aggregated, anonymized analytics may be used to understand readership patterns and improve editorial quality without identifying individual visitors."
+      "With your permission, we load Google Tag Manager, Google Analytics 4, and affiliate scripts from GetYourGuide and Travelpayouts to measure site usage, affiliate clicks, and referrals. These services may process page URLs, browser and device information, and cookies or other identifiers. Use Privacy settings to change your choice at any time. Affiliate sites apply their own privacy policies when you visit them."
     ]
   },
   {

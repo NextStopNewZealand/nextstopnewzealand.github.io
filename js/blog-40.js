@@ -1,7 +1,7 @@
 /**
  * NEXT STOP: NEW ZEALAND — 40-Article Asymmetric Editorial Directory & Full-Page Reader
  * 1. journal.html：三層高端雜誌不規則排版（封面故事 → 非對稱編輯精選 → 3 欄畫廊網格）＋側邊英文裝飾
- * 2. article.html：全版深度長文閱讀頁＋側邊直排英文裝飾＋文末三組模組（含零圓角 Map 導航確認彈窗與極簡純文字飯店連結）
+ * 2. article-<slug>.html：全版深度長文閱讀頁＋側邊直排英文裝飾＋文末三組模組（含零圓角 Map 導航確認彈窗與極簡純文字飯店連結）
  */
 
 (function () {
@@ -125,12 +125,12 @@
             titleEn: a.titleEn,
             categoryZh: getCatLabel(a.cat, true),
             categoryEn: getCatLabel(a.cat, false),
-            pageUrl: `./article.html?slug=${encodeURIComponent(a.slug)}`
+            pageUrl: `./article-${encodeURIComponent(a.slug)}.html`
           })
         : "";
 
     // TIER 1: COVER STORY (Cereal / Kinfolk Editorial — Clean Horizontal Hairline + Eyebrow)
-    const coverHref = `./article.html?slug=${encodeURIComponent(cover.slug)}`;
+    const coverHref = `./article-${encodeURIComponent(cover.slug)}.html`;
     const tier1Html = `
       <section class="pb-16 border-b border-[#E2E4E3]">
         <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-8 border-b border-[#E2E4E3] text-[10px] font-semibold uppercase tracking-[0.24em] text-[#5E6260]">
@@ -172,7 +172,7 @@
               ${
                 picks[0]
                   ? `<article class="lg:col-span-7 flex flex-col">
-                      <a href="./article.html?slug=${encodeURIComponent(picks[0].slug)}" class="group flex flex-col h-full">
+                      <a href="./article-${encodeURIComponent(picks[0].slug)}.html" class="group flex flex-col h-full">
                         <div class="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] mb-5 rounded-none">
                           <img src="${picks[0].img}" alt="${isZh ? picks[0].altZh : picks[0].altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                           ${favBtn(picks[0])}
@@ -190,7 +190,7 @@
                   .map(
                     (p) => `
                   <article class="flex flex-col w-full">
-                    <a href="./article.html?slug=${encodeURIComponent(p.slug)}" class="group block">
+                    <a href="./article-${encodeURIComponent(p.slug)}.html" class="group block">
                       <div class="relative w-full aspect-[16/9] overflow-hidden bg-[#F5F6F5] mb-3.5 rounded-none">
                         <img src="${p.img}" alt="${isZh ? p.altZh : p.altEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                         ${favBtn(p)}
@@ -213,7 +213,7 @@
         ? `<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
             ${rest
               .map((a) => {
-                const href = `./article.html?slug=${encodeURIComponent(a.slug)}`;
+                const href = `./article-${encodeURIComponent(a.slug)}.html`;
                 return `
                 <article class="flex flex-col h-full rounded-none min-w-0">
                   <a href="${href}" class="group block">
@@ -246,10 +246,7 @@
     if (!mount || !window.BLOG_40_ARTICLES) return;
 
     const isZh = currentLang === "zh";
-    const params = new URLSearchParams(window.location.search);
-    const slug = params.get("slug");
-    const art =
-      window.BLOG_40_ARTICLES.find((a) => a.slug === slug) || window.BLOG_40_ARTICLES[0];
+    const art = window.BLOG_40_ARTICLES.find((a) => a.slug === mount.dataset.articleSlug);
     if (!art) return;
 
     const catLabel = getCatLabel(art.cat, isZh);
@@ -548,7 +545,7 @@
         <figure class="w-full">
           <div class="relative aspect-[16/10] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
             <img src="${photos[0].url}" alt="${isZh ? photos[0].altZh : photos[0].altEn}" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center rounded-none" />
-            ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-${art.slug}`, titleZh: art.titleZh, titleEn: art.titleEn, categoryZh: catLabel, categoryEn: getCatLabel(art.cat, false), pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
+            ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-${art.slug}`, titleZh: art.titleZh, titleEn: art.titleEn, categoryZh: catLabel, categoryEn: getCatLabel(art.cat, false), pageUrl: `./article-${encodeURIComponent(art.slug)}.html` }) : ""}
           </div>
           ${renderPhotoCaption(0, photos[0].creditUrl)}
         </figure>
@@ -759,7 +756,7 @@
           <article class="flex flex-col h-full rounded-none min-w-0">
             <div class="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] mb-3.5 rounded-none">
               <img src="${d.img}" alt="${d.nameEn} (${d.area}, New Zealand)" class="w-full h-full object-cover object-center rounded-none hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
-              ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-dining-${art.slug}-${dIdx}`, titleZh: `${d.nameEn}（${d.nameZh}）`, titleEn: d.nameEn, categoryZh: "餐廳與咖啡", categoryEn: "Dining & Coffee", pageUrl: `./article.html?slug=${encodeURIComponent(art.slug)}` }) : ""}
+              ${window.NSNZ_SAVED ? window.NSNZ_SAVED.buttonHtml({ id: `blog-dining-${art.slug}-${dIdx}`, titleZh: `${d.nameEn}（${d.nameZh}）`, titleEn: d.nameEn, categoryZh: "餐廳與咖啡", categoryEn: "Dining & Coffee", pageUrl: `./article-${encodeURIComponent(art.slug)}.html` }) : ""}
             </div>
             <div class="flex-1 flex flex-col gap-1">
               <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5E6260]">${d.area}</p>
@@ -1145,7 +1142,7 @@
                 ${related
                   .map(
                     (r) => `
-                    <a href="./article.html?slug=${encodeURIComponent(r.slug)}" class="group flex flex-col bg-[#FFFFFF] border border-[#E2E5E3] rounded-none">
+                    <a href="./article-${encodeURIComponent(r.slug)}.html" class="group flex flex-col bg-[#FFFFFF] border border-[#E2E5E3] rounded-none">
                       <div class="aspect-[4/3] w-full overflow-hidden bg-[#F5F6F5] rounded-none">
                         <img src="${r.img}" alt="${isZh ? r.titleZh : r.titleEn}" class="w-full h-full object-cover object-center rounded-none group-hover:scale-[1.03] transition-transform duration-700" loading="lazy" decoding="async" />
                       </div>
@@ -1172,10 +1169,8 @@
       }
       el.setAttribute("content", val);
     };
-    const absImg = /^https?:\/\//i.test(art.img)
-      ? art.img
-      : `https://nextstopnewzealand.github.io/${String(art.img || "").replace(/^\.?\//, "")}`;
-    const canonicalHref = `https://nextstopnewzealand.github.io/article.html?slug=${encodeURIComponent(art.slug)}`;
+    const canonicalHref = `https://nextstopnewzealand.github.io/article-${encodeURIComponent(art.slug)}.html`;
+    const absImg = new URL(art.img, canonicalHref).href;
     setMeta("name", "description", geoFact);
     setMeta("property", "og:title", `${title} | NEXT STOP: NEW ZEALAND`);
     setMeta("property", "og:description", geoFact);
@@ -1221,7 +1216,8 @@
           description: geoFact,
           datePublished: art.date,
           inLanguage: isZh ? "zh-Hant" : "en",
-          image: photos.map((p) => p.url),
+          mainEntityOfPage: canonicalHref,
+          image: photos.map((p) => new URL(p.url, canonicalHref).href),
           publisher: {
             "@type": "Organization",
             name: "NEXT STOP: NEW ZEALAND"
@@ -1230,12 +1226,11 @@
         {
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "blog", item: `${window.location.origin}/journal.html` },
-            { "@type": "ListItem", position: 2, name: catLabel },
-            { "@type": "ListItem", position: 3, name: title }
+            { "@type": "ListItem", position: 1, name: "blog", item: new URL("/journal.html", canonicalHref).href },
+            { "@type": "ListItem", position: 2, name: title, item: canonicalHref }
           ]
         },
-        {
+        ...((art.faqs || []).length ? [{
           "@type": "FAQPage",
           mainEntity: (art.faqs || []).map((f) => ({
             "@type": "Question",
@@ -1245,7 +1240,7 @@
               text: isZh ? f.aZh : f.aEn
             }
           }))
-        }
+        }] : [])
       ]
     });
   }

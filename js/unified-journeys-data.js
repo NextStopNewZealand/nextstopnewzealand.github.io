@@ -43,8 +43,8 @@ window.JOURNEYS_SEASONS = [
     hazardsEn: "Spring brings the strongest westerly gusts across Wellington and southern plains; late snowfalls still occur on Arthur's Pass and Milford Road in Sep–Oct.",
     gearZh: "防風係數高的防水衝鋒衣、輕量羽絨中層、防潑水健行鞋；10 月起紫外線迅速攀升，須配戴墨鏡與防曬。",
     gearEn: "High-windproof rain shell, packable down mid-layer, water-resistant boots, plus UV protection as sun intensity rises from October.",
-    rhythmZh: "雪山背景與魯冰花（11 月）、牧場小羊同框的絕佳時節；9 月春分前後仍處<a href=\"./article.html?slug=aurora-australis-new-zealand-viewing-notes\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">南極光（Aurora Australis）</a>觀測尾段窗口，夜間低溫建議備妥防風保暖層，適合基督城經蒂卡波至瓦納卡的公路慢旅。",
-    rhythmEn: "Snow-dusted ridges meet blooming lupins (Nov) and spring lambs with fewer crowds. Around the September equinox, <a href=\"./article.html?slug=aurora-australis-new-zealand-viewing-notes\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">Aurora Australis</a> remains active—pack warm windproof layers for clear southern nights."
+    rhythmZh: "雪山背景與魯冰花（11 月）、牧場小羊同框的絕佳時節；9 月春分前後仍處<a href=\"./article-aurora-australis-new-zealand-viewing-notes.html\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">南極光（Aurora Australis）</a>觀測尾段窗口，夜間低溫建議備妥防風保暖層，適合基督城經蒂卡波至瓦納卡的公路慢旅。",
+    rhythmEn: "Snow-dusted ridges meet blooming lupins (Nov) and spring lambs with fewer crowds. Around the September equinox, <a href=\"./article-aurora-australis-new-zealand-viewing-notes.html\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">Aurora Australis</a> remains active—pack warm windproof layers for clear southern nights."
   },
   {
     id: "summer",
@@ -81,8 +81,8 @@ window.JOURNEYS_SEASONS = [
     hazardsEn: "Morning valley fog and frost develop from late April; early snow and morning black ice begin appearing on Crown Range and Lindis Pass in May.",
     gearZh: "美麗諾針織中層、防風保暖外套、保暖襪與舒適健行鞋；清晨自駕留意擋風玻璃除霜。",
     gearEn: "Merino knit mid-layers, windproof insulated jacket, warm socks, and morning windscreen defrosting on southern drives.",
-    rhythmZh: "攝影師與自駕旅人公認最迷人的季節：3 月秋分前後即進入<a href=\"./article.html?slug=aurora-australis-new-zealand-viewing-notes\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">南極光（Aurora Australis）</a>觀測窗口，4 月箭鎮與瓦納卡金黃秋葉最盛、5 月長夜更利於南島暗空與極光守候，夜間觀星務必加穿保暖防風層。",
-    rhythmEn: "A favourite for photographers and self-drivers: <a href=\"./article.html?slug=aurora-australis-new-zealand-viewing-notes\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">Aurora Australis</a> windows open around the March equinox, April brings golden foliage in Arrowtown & Wānaka, and May's longer nights suit dark-sky viewing with warm layers."
+    rhythmZh: "攝影師與自駕旅人公認最迷人的季節：3 月秋分前後即進入<a href=\"./article-aurora-australis-new-zealand-viewing-notes.html\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">南極光（Aurora Australis）</a>觀測窗口，4 月箭鎮與瓦納卡金黃秋葉最盛、5 月長夜更利於南島暗空與極光守候，夜間觀星務必加穿保暖防風層。",
+    rhythmEn: "A favourite for photographers and self-drivers: <a href=\"./article-aurora-australis-new-zealand-viewing-notes.html\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">Aurora Australis</a> windows open around the March equinox, April brings golden foliage in Arrowtown & Wānaka, and May's longer nights suit dark-sky viewing with warm layers."
   },
   {
     id: "winter",
@@ -100,8 +100,8 @@ window.JOURNEYS_SEASONS = [
     hazardsEn: "Peak alpine snow season: Milford Road, Lindis Pass, Crown Range, and Arthur's Pass face snow closures, avalanche control, and black ice — avoid night driving.",
     gearZh: "高保暖羽絨大衣、防水防風外套、保暖毛帽手套、防滑防水靴；南島租車務必加選雪鏈（Snow Chains）並練習安裝。",
     gearEn: "Warm down coat, waterproof shell, beanie, gloves, insulated waterproof boots, and mandatory snow chains for South Island alpine routes.",
-    rhythmZh: "白天滑雪、傍晚泡天然地熱溫泉與夜觀清澈冬季銀河；5 至 7 月為全年黑夜最長、<a href=\"./article.html?slug=aurora-australis-new-zealand-viewing-notes\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">南極光（Aurora Australis）</a>機率較高的觀測核心期，夜間氣溫常降至零度以下，出門守候極光務必穿戴羽絨、毛帽、手套與保暖靴，並控制每日車程在 3 至 4 小時內。",
-    rhythmEn: "Pair skiing with geothermal hot pools and crystal-clear winter Milky Way skies. May–July offers the longest dark nights for <a href=\"./article.html?slug=aurora-australis-new-zealand-viewing-notes\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">Aurora Australis</a>—dress for sub-zero lakefront chills with down, beanie, and gloves, and keep drives under 3–4 hours."
+    rhythmZh: "白天滑雪、傍晚泡天然地熱溫泉與夜觀清澈冬季銀河；5 至 7 月為全年黑夜最長、<a href=\"./article-aurora-australis-new-zealand-viewing-notes.html\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">南極光（Aurora Australis）</a>機率較高的觀測核心期，夜間氣溫常降至零度以下，出門守候極光務必穿戴羽絨、毛帽、手套與保暖靴，並控制每日車程在 3 至 4 小時內。",
+    rhythmEn: "Pair skiing with geothermal hot pools and crystal-clear winter Milky Way skies. May–July offers the longest dark nights for <a href=\"./article-aurora-australis-new-zealand-viewing-notes.html\" class=\"underline underline-offset-4 text-[#0F4C5C] hover:text-[#141514] font-medium transition-colors\">Aurora Australis</a>—dress for sub-zero lakefront chills with down, beanie, and gloves, and keep drives under 3–4 hours."
   }
 ];
 

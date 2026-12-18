@@ -1,59 +1,27 @@
-<!DOCTYPE html>
-<html lang="zh-Hant" class="scroll-smooth">
+<!doctype html>
+<html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-563BPKR9');</script>
-  <!-- End Google Tag Manager -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>紐西蘭深度現場旅誌 BLOG｜下一站，紐西蘭 NEXT STOP: NEW ZEALAND</title>
-  <meta name="description" content="下一站，紐西蘭（NEXT STOP: NEW ZEALAND）深度現場旅誌文章閱讀頁。" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="./css/styles.css" />
-  <link rel="icon" type="image/png" href="./assets/nz-logo.png" />
-  <link rel="apple-touch-icon" href="./assets/nz-logo.png" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="NEXT STOP: NEW ZEALAND" />
-  <meta property="og:title" content="紐西蘭深度現場旅誌 BLOG｜下一站，紐西蘭 NEXT STOP: NEW ZEALAND" />
-  <meta property="og:description" content="下一站，紐西蘭（NEXT STOP: NEW ZEALAND）深度現場旅誌文章閱讀頁。" />
-  <meta property="og:image" content="./%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/%E9%A6%96%E9%A0%81/SOUTHERN%20ALPS%20%26%20GLACIAL%20ROADS_banner.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="canonical" href="https://nextstopnewzealand.github.io/article.html" />
-  <!-- GetYourGuide Analytics -->
-  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="0P5GPUI"></script>
-  <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-    (function () {
-      var script = document.createElement("script");
-      script.async = true;
-      script.setAttribute("data-cmp-ab", "2");
-      script.src = "https://tpembars.com/NjE1NDA2.js?t=615406";
-      document.head.appendChild(script);
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>旅誌文章已搬移｜下一站，紐西蘭</title>
+  <script>
+    (() => {
+      const current = new URL(location.href);
+      const slug = current.searchParams.get("slug");
+      const slugs = new Set(["family-south-10-days","wellington-auckland-remote-2weeks","queenstown-wanaka-honeymoon-8days","transit-showers-lounges-sin-hkg-akl","hooker-valley-track-alternatives","green-warrant-campervan-2026","milford-sound-te-anau-overnight","otago-central-rail-trail-ebike","winter-driving-snow-chains-nz","kaikoura-whale-watching-seals-family","family-slow-travel-lakeside-supermarket-rhythm","how-many-days-new-zealand-7-10-14-tradeoffs","new-zealand-seasons-daylight-weather-flexibility","new-zealand-without-a-car-trains-buses-tours","nz-right-hand-drive-one-lane-bridges-gravel","cook-strait-ferry-pacing","west-coast-glaciers-fox-franz-josef","tekapo-mt-cook-stargazing-stay","milford-sound-fatigue-check","rotorua-geothermal-redwoods-culture","doc-campsites-vs-holiday-parks","campervan-water-power-dump-station","new-zealand-remote-work-long-stay","catlins-coast-southern-scenic-route","golden-bay-weekend-markets-local-etiquette","timezone-remote-work-rhythm-new-zealand","coromandel-peninsula-coastal-slow-drive","offshore-sanctuary-islands-biosecurity","nz-supermarkets-paknsave-woolworths-newworld","marlborough-central-otago-wineries-pacing","alpine-tramping-doc-huts-weather","catlins-coast-european-slow-drive","golden-bay-markets-coastal-rhythm","nz-wine-regions-marlborough-otago-hawkesbay","nz-coffee-culture-flat-white-etiquette","queenstown-arrowtown-wanaka-dining-rhythm","christchurch-central-south-island-supply-dining","nz-classic-road-snacks-pies-fish-chips-hokey-pokey","auckland-wellington-urban-dining-coffee-map","new-zealand-trip-closing-notes-weather-rhythm","family-south-island-7-day-queenstown-te-anau-wanaka","family-south-island-10-day-mackenzie-mount-cook","family-north-island-8-day-auckland-rotorua-taupo","family-both-islands-14-day-ferry-domestic-flight","family-campervan-self-drive-campsites-supplies","aurora-australis-new-zealand-viewing-notes","auckland-cafes-slow-living-solo-remote","new-zealand-supermarket-20-essentials"]);
+      const target = new URL(!slug ? "./journal.html" : slugs.has(slug)
+        ? "./article-" + slug + ".html" : "./article-not-found", current);
+      current.searchParams.delete("slug");
+      target.search = current.search;
+      target.hash = current.hash;
+      location.replace(target);
     })();
   </script>
 </head>
-<body class="bg-[#FFFFFF] text-[#141514] antialiased">
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-563BPKR9"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-  <div id="site-header"></div>
-
-  <main id="article-reader-root"></main>
-
-  <footer id="site-footer" class="bg-[#111211] text-[#F5F6F5]/80"></footer>
-
-  <script src="./js/alerts-data.js"></script>
-  <script src="./js/shared-header.js"></script>
-  <script src="./js/nz-esim-config.js"></script>
-  <script src="./js/blog-folder-photos.js?v=20261209d"></script>
-  <script src="./js/blog-40-data.js?v=20261209u"></script>
-  <script src="./js/blog-40.js?v=20261209gyg2"></script>
+<body>
+  <main>
+    <h1>旅誌文章已搬移</h1>
+    <p>請前往<a href="./journal.html">旅誌首頁</a>尋找文章。</p>
+  </main>
 </body>
 </html>

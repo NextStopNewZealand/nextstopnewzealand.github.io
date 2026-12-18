@@ -157,7 +157,7 @@
         const idx = Number(trigger.getAttribute("data-journal-open"));
         const slug = HOME_JOURNAL_SLUGS[idx];
         if (slug) {
-          window.location.href = `./article.html?slug=${encodeURIComponent(slug)}`;
+          window.location.href = `./article-${encodeURIComponent(slug)}.html`;
           return;
         }
         activeArticleIndex = idx;

@@ -1109,6 +1109,7 @@
     const lang = getLang();
     const isZh = lang === "zh";
     const file = getCurrentFile();
+    if (document.getElementById("article-reader-root")) return;
     const meta = PAGE_SEO_MAP[file] || PAGE_SEO_MAP["index.html"];
 
     document.documentElement.lang = isZh ? "zh-Hant" : "en";

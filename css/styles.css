@@ -267,3 +267,39 @@ body {
     display: inline !important;
   }
 }
+
+/* Shared privacy settings */
+#tracking-preferences {
+  position: fixed;
+  z-index: 60;
+  left: .75rem;
+  bottom: .75rem;
+  color: #141514;
+  font: 400 .875rem/1.5 system-ui, sans-serif;
+}
+#tracking-preferences button {
+  border: 1px solid #767a76;
+  background: #fff;
+  color: #141514;
+  padding: .45rem .65rem;
+  cursor: pointer;
+}
+#tracking-preferences button:focus-visible, #tracking-preferences a:focus-visible {
+  outline: 2px solid #0f4c5c;
+  outline-offset: 2px;
+}
+.tracking-options {
+  position: absolute;
+  bottom: calc(100% + .4rem);
+  left: 0;
+  box-sizing: border-box;
+  width: min(25rem, calc(100vw - 1.5rem));
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #767a76;
+  box-shadow: 0 4px 16px #14151422;
+}
+.tracking-options h2 { margin: 0; font-size: 1rem; font-weight: 650; }
+.tracking-options p { margin: .5rem 0; }
+.tracking-options a { text-decoration: underline; }
+.tracking-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }

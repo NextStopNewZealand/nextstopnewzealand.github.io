@@ -1,0 +1,11 @@
+# Keep the local article editor and its working files off GitHub Pages.
+exclude:
+  - admin.py
+  - admin.html
+  - .editorial-drafts/
+  - scripts/
+  - templates/
+  - tests/
+  - SEO_AND_ANALYTICS.md
+  - EDITORIAL.md
+  - AFFILIATE_LINK_GOVERNANCE.md

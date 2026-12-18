@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="editor-token" content="__EDITOR_TOKEN__">
+<title>本站文章編輯器 | NEXT STOP: NEW ZEALAND</title>
+<style>
+:root{color-scheme:dark;--bg:#07121d;--panel:#102130;--text:#e6eff6;--muted:#a8becd;--line:#3a5162;--accent:#72dce4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,sans-serif}
+header{border-bottom:1px solid var(--line);padding:1.25rem 5vw}
+header p{margin:0;color:var(--muted)}
+h1,h2,h3,p{margin-top:0}
+a{color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(13rem,17rem) minmax(0,1fr);max-width:95rem;margin:auto;gap:1.5rem;padding:1.5rem 4vw}
+aside,section,.block{background:var(--panel);padding:1rem;border:1px solid var(--line);border-radius:.6rem}
+aside{align-self:start}
+#articles{max-height:70vh;overflow:auto}
+#articles{display:grid;gap:.5rem;margin:.8rem 0}
+#articles button{text-align:left;overflow-wrap:anywhere}
+#articles button[aria-current=true]{border-color:var(--accent)}
+.status{color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+form{min-width:0}
+label{display:grid;gap:.2rem;margin-bottom:.65rem;font-weight:600}
+input,textarea,select,button{font:inherit;border:1px solid var(--line);border-radius:.4rem;color:var(--text);background:#081822;padding:.45rem .6rem;max-width:100%}
+input,textarea,select{width:100%;min-width:0}
+textarea{resize:vertical;min-height:5rem;font-weight:400}
+button{cursor:pointer;font-weight:600}
+button:disabled{opacity:.5;cursor:wait}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.primary{background:var(--accent);color:#062126;border-color:var(--accent)}
+.tools{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:.75rem 0}
+.block{margin-bottom:.6rem}
+.block summary{cursor:pointer;font-weight:650;overflow-wrap:anywhere}
+.block summary + div{margin-top:.7rem}
+.block img,.cover img{display:block;max-width:min(22rem,100%);max-height:12rem;object-fit:contain;margin:.5rem 0}
+#notice{min-height:1.6rem;margin:0;color:var(--accent)}
+#notice.failure{color:#ffb6b6}
+#actions{position:sticky;bottom:0;background:var(--bg);padding:.25rem .75rem .65rem;border-top:1px solid var(--line);z-index:1}
+#intro{color:var(--muted)}
+#empty{margin:1rem}
+[hidden]{display:none!important}
+@media(max-width:780px){main,.grid{grid-template-columns:1fr} header,main{padding:1rem}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Next Stop: New Zealand 文章後台</h1>
+  <p>草稿只留在本機。產生發布檔後，Git 推送才會更新網站。</p>
+</header>
+<main>
+  <aside>
+    <h2>旅誌文章</h2>
+    <button id="new-article" type="button">＋ 新增文章</button>
+    <label>搜尋 <input id="article-search" type="search" placeholder="標題或網址代號"></label>
+    <p id="article-count" class="status"></p>
+    <div id="articles"></div>
+  </aside>
+  <div>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <section id="empty">從左側選擇文章，或新增一篇旅誌。</section>
+    <form id="editor" hidden>
+      <section>
+        <h2 id="heading"></h2>
+        <p id="intro" class="status"></p>
+        <div class="grid">
+          <label>網址代號 <input id="slug" maxlength="96" placeholder="south-island-road-trip" autocomplete="off"></label>
+          <label>文章分類 <select id="category" data-key="cat"></select></label>
+          <label>發布日期 <input type="date" data-key="date"></label>
+        </div>
+        <div class="grid" id="fields"></div>
+      </section>
+
+      <section class="cover">
+        <h3>封面照片</h3>
+        <label>圖片網址或站內路徑 <input data-key="img"></label>
+        <label>上傳到本機草稿 <input id="upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif"></label>
+        <div class="grid" id="alt-fields"></div>
+        <img id="cover-preview" alt="" hidden>
+      </section>
+
+      <section class="cover">
+        <h3>上傳正文圖片</h3>
+        <p class="status">上傳後可複製站內圖片網址，或把圖片 HTML 貼到下方任一段中文或英文內文。</p>
+        <label>選擇圖片（上限 12 MB） <input id="body-upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif"></label>
+        <div id="upload-result" hidden>
+          <img id="uploaded-image" alt="剛上傳的圖片預覽">
+          <label>圖片網址 <input id="uploaded-url" readonly></label>
+          <div class="tools">
+            <button type="button" id="copy-url">複製網址</button>
+            <button type="button" id="copy-img">複製圖片 HTML</button>
+          </div>
+          <label>圖片 HTML <textarea id="uploaded-html" readonly spellcheck="false"></textarea></label>
+          <p class="status">貼上後可以修改 alt 的圖片說明。圖片會在產生發布檔時一併加入網站。</p>
+          <p id="upload-status" class="status" role="status"></p>
+        </div>
+      </section>
+
+      <div class="tools">
+        <h3>雙語正文</h3>
+        <button id="add-section" type="button">＋ 新增段落</button>
+      </div>
+      <p class="status">內文可編輯文字或原有 HTML。完整頁面由網站模板產生，既有旅宿、餐廳與照片資料會保留。</p>
+      <div id="sections"></div>
+
+      <div class="tools">
+        <h3>常見問答</h3>
+        <button id="add-faq" type="button">＋ 新增問答</button>
+      </div>
+      <div id="faqs"></div>
+
+      <div id="actions">
+        <div class="tools">
+          <button id="save" type="button">儲存草稿</button>
+          <button id="preview" type="button">預覽繁中</button>
+          <button id="preview-en" type="button">預覽英文</button>
+          <button id="publish" type="button" class="primary">產生發布檔</button>
+          <button id="discard" type="button" hidden>捨棄草稿</button>
+          <button id="withdraw" type="button" hidden>暫時下架</button>
+          <a id="preview-link" hidden target="_blank" rel="noopener">開啟預覽</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const token = document.querySelector('meta[name="editor-token"]').content;
+const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const labels = {
+  titleZh: "中文標題", titleEn: "英文標題", summaryZh: "中文摘要", summaryEn: "英文摘要",
+  geoFactZh: "中文導言與搜尋摘要", geoFactEn: "英文導言與搜尋摘要",
+  perspectiveZh: "中文旅遊視角", perspectiveEn: "英文旅遊視角", altZh: "中文替代文字", altEn: "英文替代文字",
+  headingZh: "中文小標題", headingEn: "英文小標題", bodyZh: "中文內文", bodyEn: "英文內文",
+  qZh: "中文提問", qEn: "英文提問", aZh: "中文回答", aEn: "英文回答"
+};
+const groups = { sections: ["headingZh", "headingEn", "bodyZh", "bodyEn"], faqs: ["qZh", "qEn", "aZh", "aEn"] };
+let entries = [], categories = [], state = null, currentSlug = "", blocks = { sections: [], faqs: [] };
+let dirty = false, busy = false;
+
+async function api(path, body, binary = false) {
+  const init = { headers: { "X-Editor-Token": token } };
+  if (body !== undefined) {
+    init.method = "POST";
+    init.headers["Content-Type"] = binary ? "application/octet-stream" : "application/json";
+    init.body = binary ? body : JSON.stringify(body);
+  }
+  const response = await fetch("/api/" + path, init);
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error || "後台請求失敗。");
+  return data;
+}
+function notice(message, error = false) {
+  $("notice").textContent = message;
+  $("notice").classList.toggle("failure", error);
+}
+async function run(task) {
+  if (busy) return;
+  busy = true;
+  const focused = document.activeElement;
+  const controls = [...document.querySelectorAll("button, input, textarea, select")];
+  controls.forEach((control) => { control.disabled = true; });
+  notice("");
+  try { await task(); } catch (error) { notice(error.message, true); }
+  finally {
+    busy = false;
+    controls.forEach((control) => { control.disabled = false; });
+    if (focused?.isConnected && !focused.hidden) focused.focus();
+  }
+}
+function markDirty() { dirty = true; $("preview-link").hidden = true; }
+function canLeave() { return !dirty || confirm("要離開目前未儲存的編輯嗎？"); }
+window.addEventListener("beforeunload", (event) => {
+  if (dirty) { event.preventDefault(); event.returnValue = ""; }
+});
+function make(tag, text) {
+  const element = document.createElement(tag);
+  if (text) element.textContent = text;
+  return element;
+}
+function input(key, value) {
+  const label = make("label", labels[key]);
+  const control = make(/^(summary|geoFact|body|a[ZE])/.test(key) ? "textarea" : "input");
+  control.value = value || "";
+  control.dataset.key = key;
+  label.append(control);
+  return label;
+}
+function displayCover() {
+  const url = $("editor").querySelector('[data-key="img"]').value.trim();
+  const image = $("cover-preview");
+  // Remote images are displayed in preview. Keep the editor itself local.
+  image.hidden = !url || /^(?:[a-z]+:|\/\/)/i.test(url);
+  if (!image.hidden) image.src = "/preview/assets/" + url.replace(/^(?:\.\/|\/)/, "");
+  else image.removeAttribute("src");
+}
+function renderList() {
+  const query = $("article-search").value.trim().toLowerCase();
+  const shown = entries.filter((row) => (row.title + " " + row.slug).toLowerCase().includes(query));
+  $("article-count").textContent = `顯示 ${shown.length} 篇，共 ${entries.length} 篇`;
+  $("articles").replaceChildren(...shown.map((row) => {
+    const item = make("button", row.title + (row.withdrawn ? " · 已下架" : "") + (row.draft ? " · 草稿" : ""));
+    item.type = "button";
+    item.setAttribute("aria-current", String(row.slug === currentSlug));
+    item.onclick = () => { if (canLeave()) run(async () => open(row.slug)); };
+    return item;
+  }));
+}
+async function refresh() {
+  const data = await api("articles");
+  entries = data.articles;
+  categories = data.categories;
+  renderList();
+}
+function renderBlocks(group) {
+  const list = $(group);
+  list.replaceChildren(...blocks[group].map((block, index) => {
+    const section = make("details");
+    section.className = "block";
+    section.open = index === 0 || block.newBlock;
+    section.append(make("summary", block[groups[group][0]] || (group === "sections" ? "段落 " : "問答 ") + (index + 1)));
+    const fields = make("div");
+    fields.className = "grid";
+    for (const key of groups[group]) {
+      const label = input(key, block[key]);
+      label.lastElementChild.oninput = (event) => { block[key] = event.target.value; };
+      fields.append(label);
+    }
+    section.append(fields);
+    const tools = make("div");
+    tools.className = "tools";
+    for (const [name, action, disabled] of [
+      ["上移", () => move(group, index, -1), index === 0],
+      ["下移", () => move(group, index, 1), index === blocks[group].length - 1],
+      ["移除", () => {
+        if (confirm("移除這個區塊？")) { blocks[group].splice(index, 1); markDirty(); renderBlocks(group); }
+      }, false]
+    ]) {
+      const button = make("button", name);
+      button.type = "button";
+      if (disabled) { button.setAttribute("aria-disabled", "true"); button.style.opacity = ".5"; }
+      else button.onclick = action;
+      tools.append(button);
+    }
+    section.append(tools);
+    return section;
+  }));
+}
+function move(group, index, step) {
+  const rows = blocks[group];
+  [rows[index], rows[index + step]] = [rows[index + step], rows[index]];
+  markDirty();
+  renderBlocks(group);
+}
+function add(group) {
+  blocks[group].push({ newBlock: true });
+  markDirty();
+  renderBlocks(group);
+  $(group).lastElementChild.querySelector("input").focus();
+}
+function show(doc, slug = "") {
+  currentSlug = slug;
+  state = doc;
+  const article = doc?.article || {};
+  $("empty").hidden = true;
+  $("editor").hidden = false;
+  $("slug").readOnly = Boolean(slug);
+  $("slug").value = slug;
+  $("heading").textContent = article.titleZh || "新增旅誌文章";
+  $("intro").textContent = doc?.withdrawn ? "此文章已下架。產生發布檔可重新上架。" :
+    doc?.published ? "此文章已在本機網站目錄產生發布檔。" : "草稿尚未產生發布檔。";
+  $("category").replaceChildren(...categories.map(({id, zh}) => {
+    const option = make("option", zh); option.value = id; return option;
+  }));
+  $("category").value = article.cat || categories[0]?.id || "";
+  $("editor").querySelector('[data-key="date"]').value = article.date || "";
+  $("editor").querySelector('[data-key="img"]').value = article.img || "";
+  $("fields").replaceChildren(...Object.keys(labels).slice(0, 8).map((key) => input(key, article[key])));
+  $("alt-fields").replaceChildren(...["altZh", "altEn"].map((key) => input(key, article[key])));
+  blocks = {sections: article.sections?.length ? article.sections : [{}], faqs: article.faqs || []};
+  for (const group of Object.keys(groups)) renderBlocks(group);
+  $("discard").hidden = !doc?.draft;
+  $("withdraw").hidden = !doc?.published || doc?.draft;
+  $("preview-link").hidden = true;
+  $("publish").textContent = doc?.withdrawn ? "重新產生發布檔" : "產生發布檔";
+  dirty = false;
+  displayCover();
+  renderList();
+}
+async function open(slug) { show(await api("articles/" + slug), slug); }
+function readFields() {
+  const article = Object.fromEntries([...$("editor").querySelectorAll("[data-key]")].filter((el) => !el.closest(".block"))
+    .map((el) => [el.dataset.key, el.value]));
+  for (const [group, keys] of Object.entries(groups)) {
+    article[group] = blocks[group].map((block) => Object.fromEntries(keys.map((key) => [key, block[key] || ""])));
+  }
+  return article;
+}
+async function change(mode, lang) {
+  const slug = $("slug").value.trim();
+  if (!slugPattern.test(slug)) throw new Error("請輸入有效的網址代號，例如 south-island-road-trip。");
+  const payload = readFields();
+  const before = state || await api("articles/" + slug);
+  if (!state && (before.article || before.withdrawn)) throw new Error("此網址代號已使用，請從列表開啟原文章。");
+  const result = await api("articles/" + slug + "/" + mode, { version: before.version, article: payload });
+  await refresh();
+  if (!result.article) {
+    $("editor").hidden = true;
+    $("empty").hidden = false;
+    state = null; currentSlug = ""; dirty = false;
+    renderList();
+  } else show(result, slug);
+  if (lang) {
+    const link = $("preview-link");
+    link.href = "/preview/" + slug + "?lang=" + lang;
+    link.textContent = lang === "en" ? "開啟英文預覽" : "開啟繁中預覽";
+    link.hidden = false;
+    notice("草稿已儲存，可開啟預覽。");
+  } else notice({save: "草稿已存於本機。", publish: "已更新本機發布檔及 sitemap。正式網站尚未更新。",
+    discard: "已捨棄草稿。", withdraw: "已從本機旅誌目錄與 sitemap 移除，內容已備份。"}[mode]);
+}
+$("editor").onsubmit = (event) => event.preventDefault();
+$("editor").addEventListener("input", (event) => {
+  if (event.target.id === "body-upload") return;
+  markDirty();
+  if (event.target.dataset.key === "img") displayCover();
+});
+$("new-article").onclick = () => { if (canLeave()) { show(null); $("slug").focus(); } };
+$("article-search").oninput = renderList;
+$("add-section").onclick = () => add("sections");
+$("add-faq").onclick = () => add("faqs");
+$("save").onclick = () => run(() => change("save"));
+$("preview").onclick = () => run(() => change("save", "zh"));
+$("preview-en").onclick = () => run(() => change("save", "en"));
+$("publish").onclick = () => { if (confirm("更新本機網站檔案與 sitemap？")) run(() => change("publish")); };
+$("discard").onclick = () => { if (confirm("捨棄本機草稿？")) run(() => change("discard")); };
+$("withdraw").onclick = () => { if (confirm("在本機暫時下架這篇文章？")) run(() => change("withdraw")); };
+async function uploadImage(id) {
+  const picker = $(id);
+  const file = picker.files[0];
+  if (!file) return null;
+  if (file.size > 12 * 1024 * 1024) throw new Error("圖片大小上限是 12 MB。");
+  const { path } = await api("upload", file, true);
+  picker.value = "";
+  return path;
+}
+$("upload").onchange = () => run(async () => {
+  const path = await uploadImage("upload");
+  if (!path) return;
+  $("editor").querySelector('[data-key="img"]').value = path;
+  markDirty();
+  displayCover();
+  notice("封面已存至本機，儲存草稿後會保留圖片路徑。");
+});
+$("body-upload").onchange = () => run(async () => {
+  const path = await uploadImage("body-upload");
+  if (!path) return;
+  const url = "./" + path;
+  $("uploaded-url").value = url;
+  $("uploaded-html").value = `<img src="${url}" alt="" loading="lazy" decoding="async">`;
+  $("uploaded-image").src = "/preview/assets/" + path;
+  $("upload-result").hidden = false;
+  $("upload-status").textContent = "圖片已上傳，可複製網址或圖片 HTML。";
+});
+async function copyImageField(id, label) {
+  const field = $(id);
+  try {
+    await navigator.clipboard.writeText(field.value);
+    $("upload-status").textContent = "已複製" + label + "。";
+  } catch (_) {
+    field.focus();
+    field.select();
+    const copied = document.execCommand("copy");
+    $("upload-status").textContent = copied ? "已複製" + label + "。" : "已選取" + label + "，請按 ⌘C 或 Ctrl+C 複製。";
+  }
+}
+$("copy-url").onclick = () => copyImageField("uploaded-url", "網址");
+$("copy-img").onclick = () => copyImageField("uploaded-html", "圖片 HTML");
+run(refresh);
+</script>
+</body>
+</html>

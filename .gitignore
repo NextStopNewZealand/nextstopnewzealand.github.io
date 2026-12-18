@@ -1,2 +1,6 @@
 .DS_Store
 **/.DS_Store
+
+# Local editorial drafts and Python cache
+.editorial-drafts/
+__pycache__/

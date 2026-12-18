@@ -12,7 +12,9 @@ window.BLOG_CATEGORIES = [
   { id: "campervan", zh: "露營車與營地", en: "Campervans & Camps" },
   { id: "remote", zh: "遠端旅居", en: "Remote Living" },
   { id: "locals", zh: "在地角落", en: "Locals' Corners" },
-  { id: "dining", zh: "餐桌與酒莊", en: "Dining & Wine" }
+  { id: "dining", zh: "餐桌與酒莊", en: "Dining & Wine" },
+  { id: "self-drive", zh: "自駕攻略", en: "Self-Drive Guides" },
+  { id: "sports", zh: "戶外與健行", en: "Outdoor & Hiking" }
 ];
 
 const B_IMGS = {
@@ -4105,4 +4107,35 @@ EXTRA_FAMILY_41_45.forEach((art, extraIdx) => {
       });
     }
   });
+})();
+
+// Published changes from the local article editor are applied after photo enrichment.
+(function applyEditorialChanges() {
+  const changes = window.NSNZ_EDITORIAL_OVERRIDES || {};
+  const originals = window.BLOG_40_ARTICLES;
+  const articles = new Map(originals.map((article) => [article.slug, article]));
+  for (const [slug, { fields, withdrawn }] of Object.entries(changes)) {
+    if (withdrawn) {
+      articles.delete(slug);
+      continue;
+    }
+    const original = articles.get(slug);
+    if (!fields) continue;
+    const updated = { ...original, ...fields, slug };
+    if (original && (updated.img !== original.img ||
+        updated.altZh !== original.altZh || updated.altEn !== original.altEn)) {
+      for (const key of ["editorialPhotos", "galleryImages"]) {
+        const photos = original[key];
+        if (photos?.length) {
+          const sameImage = updated.img === original.img;
+          updated[key] = [{
+            ...(sameImage ? photos[0] : {}),
+            url: updated.img, altZh: updated.altZh, altEn: updated.altEn
+          }, ...photos.slice(1)];
+        }
+      }
+    }
+    articles.set(slug, updated);
+  }
+  window.BLOG_40_ARTICLES = [...articles.values()];
 })();

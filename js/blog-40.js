@@ -1215,6 +1215,7 @@
           headline: title,
           description: geoFact,
           datePublished: art.date,
+          ...(art.dateModified ? { dateModified: art.dateModified } : {}),
           inLanguage: isZh ? "zh-Hant" : "en",
           mainEntityOfPage: canonicalHref,
           image: photos.map((p) => new URL(p.url, canonicalHref).href),

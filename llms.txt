@@ -1,0 +1,50 @@
+# NEXT STOP: NEW ZEALAND（下一站，紐西蘭）
+
+> Bilingual (Traditional Chinese & English) editorial travel brand magazine documenting New Zealand self-drive routes, campervan field rules, regional stays, alpine weather pacing, and local dining across the North and South Islands.
+> Base Domain Placeholder: `https://www.your-domain.com` (replace with production domain after launch).
+
+## Core Pages
+
+- [Home / 首頁](https://www.your-domain.com/): Brand overview, curated South and North Island routes, seasonal calendar, Aurora Australis window, and featured field journal dispatches.
+- [Expeditions & Field Experiences / 奇景體驗](https://www.your-domain.com/expeditions.html): Glacier heli-hikes, Tasman Glacier boat excursions, Milford Sound cruises, dark-sky stargazing, and geothermal experiences across Aotearoa.
+- [Journeys & Routes / 行程路線](https://www.your-domain.com/journeys.html): 7-day, 10-day, and 14-day North and South Island pacing frameworks for solo travellers, couples, and families.
+- [Self-Drive & Campervans / 公路自駕](https://www.your-domain.com/self-drive.html): Right-hand driving rules, one-lane bridges, gravel road insurance, 2026 Green Warrant self-contained campervan standards, Cook Strait ferries, and regional licence notes.
+- [50 Curated Stays / 精選旅宿](https://www.your-domain.com/hotels-50.html): Regional hotel, alpine lodge, and lakeside apartment index across Auckland, Wellington, Rotorua, Tekapo, Mount Cook, Wānaka, Queenstown, and Te Anau.
+- [Natural Wonders / 深度主題・自然奇景](https://www.your-domain.com/wonders.html): Glaciers, alpine passes, fiords, dark-sky reserves, and southern coastlines.
+- [Sports & Alpine Trails / 運動賽事與戶外](https://www.your-domain.com/sports.html): Alpine tramping, DOC huts, Great Walks, cycling rail trails, and winter snowfields.
+- [Locals' Corners / 在地角落](https://www.your-domain.com/locals-corners.html): Neighbourhood cafés, weekend farmers markets, coastal hot pools, wineries, and regional dining notes.
+- [Remote Stay & Slow Living / 遠端旅居](https://www.your-domain.com/remote-stay.html): Cross-time-zone remote work pacing, fibre connectivity, eSIM backups, and multi-night regional stays.
+- [Field Journal / 深度旅誌](https://www.your-domain.com/journal.html): Complete 48-article bilingual editorial archive covering routes, campervans, supermarkets, dining, transit, and seasonal notes.
+- [Pre-Trip & Visa Notes / 簽證行前](https://www.your-domain.com/pre-trip.html): NZeTA entry requirements, biosecurity declaration rules, seasonal packing, and mobile connectivity preparation.
+- [Traveler Notes / 旅人留言紀錄](https://www.your-domain.com/traveler-notes.html): Community road observations and seasonal field notes shared by independent travellers.
+- [Collaborations & Partnerships / 邀約合作](https://www.your-domain.com/collaborations.html): Brand collaborations, editorial co-creation, filming and study sponsorships, and bespoke partnership inquiries.
+- [Privacy & Terms / 隱私權與使用條款](https://www.your-domain.com/legal.html): Website privacy policy, editorial standards, and reader submission image licensing terms.
+
+## Representative Field Journal Index
+
+### Self-Drive & Campervans
+- [New Zealand Self-Contained Campervans: 2026 Green Warrant, Handover Checks & Sleep Comfort](https://www.your-domain.com/article-green-warrant-campervan-2026.html): Fixed-toilet Green Warrant rules, vehicle handover checklist, and overnight comfort notes.
+- [Right-Hand Drive, One-Lane Bridges & Gravel Roads in New Zealand](https://www.your-domain.com/article-nz-right-hand-drive-one-lane-bridges-gravel.html): Practical driving habits for mountain highways, passing lanes, and unsealed roads.
+- [Winter Driving & Snow Chains in New Zealand](https://www.your-domain.com/article-winter-driving-snow-chains-nz.html): Alpine pass conditions, black ice awareness, and chain fitting readiness.
+- [DOC Campsites vs. Holiday Parks](https://www.your-domain.com/article-doc-campsites-vs-holiday-parks.html): Trade-offs between national park campsites and powered holiday parks.
+- [Cook Strait Ferry Pacing: Interislander & Bluebridge](https://www.your-domain.com/article-cook-strait-ferry-pacing.html): Check-in buffers, vehicle deck rules, and Wellington-to-Picton crossing rhythm.
+
+### Multi-Day Routes & Pacing
+- [7-Day South Island Loop: Queenstown, Te Anau & Wānaka](https://www.your-domain.com/article-family-south-island-7-day-queenstown-te-anau-wanaka.html): Compact South Island loop tailored for solo, couples, and family pacing.
+- [10-Day South Island Route: Tekapo, Mount Cook & Wānaka](https://www.your-domain.com/article-family-south-island-10-day-mackenzie-mount-cook.html): Balancing dark-sky stargazing, glacier valleys, and multi-night stays.
+- [14-Day North & South Island Plan: Ferries, Flights & Rest Days](https://www.your-domain.com/article-family-both-islands-14-day-ferry-domestic-flight.html): Combining North and South Island highlights without daily hotel transfers.
+- [Milford Road (SH94) & Fiordland Overnight Notes](https://www.your-domain.com/article-milford-sound-te-anau-overnight.html): Scenic stops, alpine weather buffers, and why staying in Te Anau reduces driving fatigue.
+- [West Coast Glaciers: Franz Josef, Fox Glacier & Haast Pass](https://www.your-domain.com/article-west-coast-glaciers-fox-franz-josef.html): Rainforest highway pacing and glacier valley viewpoints.
+- [The Catlins & Southern Scenic Route](https://www.your-domain.com/article-catlins-coast-southern-scenic-route.html): Quiet coastlines, wildlife viewing distance, and tidal planning.
+
+### Stays, Dining & Local Life
+- [New Zealand Supermarkets: Pak'nSAVE, Woolworths & New World](https://www.your-domain.com/article-nz-supermarkets-paknsave-woolworths-newworld.html): Local grocery brands, regional produce, and road-trip provisioning.
+- [Marlborough & Central Otago Wineries](https://www.your-domain.com/article-marlborough-central-otago-wineries-pacing.html): Regional varietals, cellar-door tastings, and sober-driver planning.
+- [Auckland & Wellington Dining and Coffee Notes](https://www.your-domain.com/article-auckland-wellington-urban-dining-coffee-map.html): Waterfront bistros, neighbourhood bakeries, and walkable coffee streets.
+- [Queenstown, Arrowtown & Wānaka Dining Rhythm](https://www.your-domain.com/article-queenstown-arrowtown-wanaka-dining-rhythm.html): Lakeside tables, town bakeries, and peak-hour pacing.
+- [Aurora Australis in New Zealand: Best Months & Dark-Sky Spots](https://www.your-domain.com/article-aurora-australis-new-zealand-viewing-notes.html): Realistic field expectations and low-light-pollution viewpoints.
+
+### Pre-Trip, Transit & Remote Work
+- [Long-Haul Transit Notes: Showers, Rest Zones & Transfers at SIN, HKG & AKL](https://www.your-domain.com/article-transit-showers-lounges-sin-hkg-akl.html): Airport lounges, transit hotels, and coffee stops on the way to New Zealand.
+- [Cross-Time-Zone Remote Work & Slow Travel in New Zealand](https://www.your-domain.com/article-timezone-remote-work-rhythm-new-zealand.html): Balancing calls, stable fibre stays, and afternoon trails.
+- [New Zealand Alpine Trails & DOC Huts](https://www.your-domain.com/article-alpine-tramping-doc-huts-weather.html): Day tracks, Great Walks booking windows, and mountain layering.

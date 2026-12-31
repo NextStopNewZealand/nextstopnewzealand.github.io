@@ -288,28 +288,28 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
   ],
   "family-south-island-7-day-queenstown-te-anau-wanaka": [
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/Wa%CC%84naka%20Lavender%20Farm.jpg",
-      "file": "Wānaka Lavender Farm.jpg",
-      "altZh": "Wānaka Lavender Farm — 皇后鎮蒂阿瑙瓦納卡 7 天南島環線｜下一站，紐西蘭",
-      "altEn": "Wānaka Lavender Farm — 7-Day Queenstown Te Anau Wanaka Loop New Zealand | Next Stop: New Zealand",
-      "captionZh": "Wānaka Lavender Farm",
-      "captionEn": "Wānaka Lavender Farm"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/W%C4%81naka%20Lavender%20Farm.jpg",
+      "file": "Wānaka Lavender Farm.jpg",
+      "altZh": "Wānaka Lavender Farm — 皇后鎮蒂阿瑙瓦納卡 7 天南島環線｜下一站，紐西蘭",
+      "altEn": "Wānaka Lavender Farm — 7-Day Queenstown Te Anau Wanaka Loop New Zealand | Next Stop: New Zealand",
+      "captionZh": "Wānaka Lavender Farm",
+      "captionEn": "Wānaka Lavender Farm"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/Wa%CC%84naka%20Lavender%20Farm2.jpg",
-      "file": "Wānaka Lavender Farm2.jpg",
-      "altZh": "Wānaka Lavender Farm — 皇后鎮蒂阿瑙瓦納卡 7 天南島環線｜下一站，紐西蘭",
-      "altEn": "Wānaka Lavender Farm — 7-Day Queenstown Te Anau Wanaka Loop New Zealand | Next Stop: New Zealand",
-      "captionZh": "Wānaka Lavender Farm",
-      "captionEn": "Wānaka Lavender Farm"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/W%C4%81naka%20Lavender%20Farm2.jpg",
+      "file": "Wānaka Lavender Farm2.jpg",
+      "altZh": "Wānaka Lavender Farm — 皇后鎮蒂阿瑙瓦納卡 7 天南島環線｜下一站，紐西蘭",
+      "altEn": "Wānaka Lavender Farm — 7-Day Queenstown Te Anau Wanaka Loop New Zealand | Next Stop: New Zealand",
+      "captionZh": "Wānaka Lavender Farm",
+      "captionEn": "Wānaka Lavender Farm"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/Wa%CC%84naka%20Lavender%20Farm3.jpg",
-      "file": "Wānaka Lavender Farm3.jpg",
-      "altZh": "Wānaka Lavender Farm — 皇后鎮蒂阿瑙瓦納卡 7 天南島環線｜下一站，紐西蘭",
-      "altEn": "Wānaka Lavender Farm — 7-Day Queenstown Te Anau Wanaka Loop New Zealand | Next Stop: New Zealand",
-      "captionZh": "Wānaka Lavender Farm",
-      "captionEn": "Wānaka Lavender Farm"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/W%C4%81naka%20Lavender%20Farm3.jpg",
+      "file": "Wānaka Lavender Farm3.jpg",
+      "altZh": "Wānaka Lavender Farm — 皇后鎮蒂阿瑙瓦納卡 7 天南島環線｜下一站，紐西蘭",
+      "altEn": "Wānaka Lavender Farm — 7-Day Queenstown Te Anau Wanaka Loop New Zealand | Next Stop: New Zealand",
+      "captionZh": "Wānaka Lavender Farm",
+      "captionEn": "Wānaka Lavender Farm"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/7-Day%20South%20Island%20Family%20Loop/%E6%88%AA%E5%9C%96%202026-12-08%20%E4%B8%8A%E5%8D%8810.48.26.jpg",
@@ -532,20 +532,20 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "captionEn": "Glenorchy"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/8-Day%20Queenstown/Lake%20Wa%CC%84naka1.jpg",
-      "file": "Lake Wānaka1.jpg",
-      "altZh": "Lake Wānaka — 皇后鎮與瓦納卡 8 天慢旅｜下一站，紐西蘭",
-      "altEn": "Lake Wānaka — 8-Day Queenstown Wanaka Slow Travel New Zealand | Next Stop: New Zealand",
-      "captionZh": "Lake Wānaka",
-      "captionEn": "Lake Wānaka"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/8-Day%20Queenstown/Lake%20W%C4%81naka1.jpg",
+      "file": "Lake Wānaka1.jpg",
+      "altZh": "Lake Wānaka — 皇后鎮與瓦納卡 8 天慢旅｜下一站，紐西蘭",
+      "altEn": "Lake Wānaka — 8-Day Queenstown Wanaka Slow Travel New Zealand | Next Stop: New Zealand",
+      "captionZh": "Lake Wānaka",
+      "captionEn": "Lake Wānaka"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/8-Day%20Queenstown/Lake%20Wa%CC%84naka2.jpg",
-      "file": "Lake Wānaka2.jpg",
-      "altZh": "Lake Wānaka — 皇后鎮與瓦納卡 8 天慢旅｜下一站，紐西蘭",
-      "altEn": "Lake Wānaka — 8-Day Queenstown Wanaka Slow Travel New Zealand | Next Stop: New Zealand",
-      "captionZh": "Lake Wānaka",
-      "captionEn": "Lake Wānaka"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/8-Day%20Queenstown/Lake%20W%C4%81naka2.jpg",
+      "file": "Lake Wānaka2.jpg",
+      "altZh": "Lake Wānaka — 皇后鎮與瓦納卡 8 天慢旅｜下一站，紐西蘭",
+      "altEn": "Lake Wānaka — 8-Day Queenstown Wanaka Slow Travel New Zealand | Next Stop: New Zealand",
+      "captionZh": "Lake Wānaka",
+      "captionEn": "Lake Wānaka"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/8-Day%20Queenstown/Lookout.jpg",
@@ -2170,20 +2170,20 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "captionEn": "Saturn (Parearau) - Solar System Walk"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge.jpg",
-      "file": "Tūtoko River Bridge.jpg",
-      "altZh": "Tūtoko River Bridge — 紐西蘭米佛公路 SH94 與峽灣高山風景｜下一站，紐西蘭",
-      "altEn": "Tūtoko River Bridge — Milford Road SH94 Fiordland New Zealand | Next Stop: New Zealand",
-      "captionZh": "Tūtoko River Bridge",
-      "captionEn": "Tūtoko River Bridge"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/T%C5%ABtoko%20River%20Bridge.jpg",
+      "file": "Tūtoko River Bridge.jpg",
+      "altZh": "Tūtoko River Bridge — 紐西蘭米佛公路 SH94 與峽灣高山風景｜下一站，紐西蘭",
+      "altEn": "Tūtoko River Bridge — Milford Road SH94 Fiordland New Zealand | Next Stop: New Zealand",
+      "captionZh": "Tūtoko River Bridge",
+      "captionEn": "Tūtoko River Bridge"
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/Tu%CC%84toko%20River%20Bridge5.jpg",
-      "file": "Tūtoko River Bridge5.jpg",
-      "altZh": "Tūtoko River Bridge — 紐西蘭米佛公路 SH94 與峽灣高山風景｜下一站，紐西蘭",
-      "altEn": "Tūtoko River Bridge — Milford Road SH94 Fiordland New Zealand | Next Stop: New Zealand",
-      "captionZh": "Tūtoko River Bridge",
-      "captionEn": "Tūtoko River Bridge"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/T%C5%ABtoko%20River%20Bridge5.jpg",
+      "file": "Tūtoko River Bridge5.jpg",
+      "altZh": "Tūtoko River Bridge — 紐西蘭米佛公路 SH94 與峽灣高山風景｜下一站，紐西蘭",
+      "altEn": "Tūtoko River Bridge — Milford Road SH94 Fiordland New Zealand | Next Stop: New Zealand",
+      "captionZh": "Tūtoko River Bridge",
+      "captionEn": "Tūtoko River Bridge"
     },
     {
       "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/Milford%20Road/%E6%88%AA%E5%9C%96%202026-12-09%20%E4%B8%8A%E5%8D%8810.16.05.jpg",
@@ -2914,60 +2914,60 @@ window.NSNZ_BLOG_FOLDER_PHOTOS = {
       "captionEn": "Huka Falls 2026-12-04 上午10.53."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84%202026-12-04%20%E4%B8%8A%E5%8D%8810.50.36.jpg",
-      "file": "Taupō 2026-12-04 上午10.50.36.jpg",
-      "altZh": "Taupō 2026-12-04 上午10.50. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō 2026-12-04 上午10.50. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō 2026-12-04 上午10.50.",
-      "captionEn": "Taupō 2026-12-04 上午10.50."
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D%202026-12-04%20%E4%B8%8A%E5%8D%8810.50.36.jpg",
+      "file": "Taupō 2026-12-04 上午10.50.36.jpg",
+      "altZh": "Taupō 2026-12-04 上午10.50. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō 2026-12-04 上午10.50. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō 2026-12-04 上午10.50.",
+      "captionEn": "Taupō 2026-12-04 上午10.50."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.28.jpg",
-      "file": "Taupō 2026-12-04 上午10.52.28.jpg",
-      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō 2026-12-04 上午10.52.",
-      "captionEn": "Taupō 2026-12-04 上午10.52."
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.28.jpg",
+      "file": "Taupō 2026-12-04 上午10.52.28.jpg",
+      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō 2026-12-04 上午10.52.",
+      "captionEn": "Taupō 2026-12-04 上午10.52."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.31.jpg",
-      "file": "Taupō 2026-12-04 上午10.52.31.jpg",
-      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō 2026-12-04 上午10.52.",
-      "captionEn": "Taupō 2026-12-04 上午10.52."
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.31.jpg",
+      "file": "Taupō 2026-12-04 上午10.52.31.jpg",
+      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō 2026-12-04 上午10.52.",
+      "captionEn": "Taupō 2026-12-04 上午10.52."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.38.jpg",
-      "file": "Taupō 2026-12-04 上午10.52.38.jpg",
-      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō 2026-12-04 上午10.52.",
-      "captionEn": "Taupō 2026-12-04 上午10.52."
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.38.jpg",
+      "file": "Taupō 2026-12-04 上午10.52.38.jpg",
+      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō 2026-12-04 上午10.52.",
+      "captionEn": "Taupō 2026-12-04 上午10.52."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.42.jpg",
-      "file": "Taupō 2026-12-04 上午10.52.42.jpg",
-      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō 2026-12-04 上午10.52.",
-      "captionEn": "Taupō 2026-12-04 上午10.52."
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.42.jpg",
+      "file": "Taupō 2026-12-04 上午10.52.42.jpg",
+      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō 2026-12-04 上午10.52.",
+      "captionEn": "Taupō 2026-12-04 上午10.52."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.52.jpg",
-      "file": "Taupō 2026-12-04 上午10.52.52.jpg",
-      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō 2026-12-04 上午10.52.",
-      "captionEn": "Taupō 2026-12-04 上午10.52."
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D%202026-12-04%20%E4%B8%8A%E5%8D%8810.52.52.jpg",
+      "file": "Taupō 2026-12-04 上午10.52.52.jpg",
+      "altZh": "Taupō 2026-12-04 上午10.52. — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō 2026-12-04 上午10.52. — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō 2026-12-04 上午10.52.",
+      "captionEn": "Taupō 2026-12-04 上午10.52."
     },
     {
-      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taupo%CC%84.jpg",
-      "file": "Taupō.jpg",
-      "altZh": "Taupō — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
-      "altEn": "Taupō — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
-      "captionZh": "Taupō",
-      "captionEn": "Taupō"
+      "url": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/FIELD%20JOURNAL%20%26%20BLOG/North%20Island%20Geothermal%20/Taup%C5%8D.jpg",
+      "file": "Taupō.jpg",
+      "altZh": "Taupō — 紐西蘭北島羅托魯瓦地熱與陶波湖火山景觀｜下一站，紐西蘭",
+      "altEn": "Taupō — Rotorua Geothermal and Lake Taupo New Zealand | Next Stop: New Zealand",
+      "captionZh": "Taupō",
+      "captionEn": "Taupō"
     }
   ],
   "otago-central-rail-trail-ebike": [

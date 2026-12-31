@@ -154,7 +154,7 @@
   "eagles-nest": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Eagles%20Nest.jpg",
   "puka-park": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Grand%20Mercure%20Puka%20Park%20Resort.jpg",
   "on-the-point": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/On%20The%20Point%20Lake%20Rotorua.jpg",
-  "huka-lodge": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Huka%20Lodge%20Taupo%CC%84.jpg",
+  "huka-lodge": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Huka%20Lodge%20Taup%C5%8D.jpg",
   "hilton-lake-taupo": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Hilton%20Lake%20Taupo.jpg",
   "hilton-taupo": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Hilton%20Lake%20Taupo.jpg",
   "cape-kidnappers": "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/hotel/Rosewood%20Cape%20Kidnappers.jpg",

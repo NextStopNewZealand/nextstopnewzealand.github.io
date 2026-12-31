@@ -333,7 +333,7 @@ window.REMOTE_FEATURES = [
         tagZh: "基督城・市中心",
         tagEn: "Christchurch · Central",
         titleZh: "C1 Espresso & Tūranga 圖書館",
-        titleEn: "C1 Espresso & Tūranga Library", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Remote%20Stay/C1%20Espresso%20%26%20Tu%CC%84ranga%20Library.jpg",
+        titleEn: "C1 Espresso & Tūranga Library", img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Remote%20Stay/C1%20Espresso%20%26%20T%C5%ABranga%20Library.jpg",
         descZh: "早午餐後步行兩分鐘接軌圖書館光纖窗邊長桌。",
         descEn: "Morning coffee paired with Tūranga Library's sunlit fibre desks.",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=Turanga+Christchurch+Central+Library"

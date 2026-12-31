@@ -206,7 +206,7 @@ window.REMOTE_CHAPTERS = [
   {
     id: "wellbeing",
     num: "04",
-    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Remote%20Stay/C1%20Espresso%20%26%20Tu%CC%84ranga%20Library.jpg",
+    img: "%E7%B4%90%E8%A5%BF%E8%98%AD%E7%85%A7%E7%89%87/Remote%20Stay/C1%20Espresso%20%26%20T%C5%ABranga%20Library.jpg",
     eyebrowZh: "CHAPTER 04 / MEETUPS & WELLBEING",
     eyebrowEn: "CHAPTER 04 / MEETUPS & WELLBEING",
     titleZh: "工作聚會與身心靈課程",

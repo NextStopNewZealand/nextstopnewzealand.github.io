@@ -1,50 +1,72 @@
 # NEXT STOP: NEW ZEALAND（下一站，紐西蘭）
 
-> Bilingual (Traditional Chinese & English) editorial travel brand magazine documenting New Zealand self-drive routes, campervan field rules, regional stays, alpine weather pacing, and local dining across the North and South Islands.
-> Base Domain Placeholder: `https://www.your-domain.com` (replace with production domain after launch).
+> Aotearoa 獨立旅遊品牌誌（繁體中文 | English），記錄紐西蘭南北島多日路線、公路自駕與露營車實況、精選旅宿、在地餐飲與行前筆記。
+> Official Website: https://nextstopnewzealand.github.io/
 
-## Core Pages
+## Core Pages（核心分頁）
 
-- [Home / 首頁](https://www.your-domain.com/): Brand overview, curated South and North Island routes, seasonal calendar, Aurora Australis window, and featured field journal dispatches.
-- [Expeditions & Field Experiences / 奇景體驗](https://www.your-domain.com/expeditions.html): Glacier heli-hikes, Tasman Glacier boat excursions, Milford Sound cruises, dark-sky stargazing, and geothermal experiences across Aotearoa.
-- [Journeys & Routes / 行程路線](https://www.your-domain.com/journeys.html): 7-day, 10-day, and 14-day North and South Island pacing frameworks for solo travellers, couples, and families.
-- [Self-Drive & Campervans / 公路自駕](https://www.your-domain.com/self-drive.html): Right-hand driving rules, one-lane bridges, gravel road insurance, 2026 Green Warrant self-contained campervan standards, Cook Strait ferries, and regional licence notes.
-- [50 Curated Stays / 精選旅宿](https://www.your-domain.com/hotels-50.html): Regional hotel, alpine lodge, and lakeside apartment index across Auckland, Wellington, Rotorua, Tekapo, Mount Cook, Wānaka, Queenstown, and Te Anau.
-- [Natural Wonders / 深度主題・自然奇景](https://www.your-domain.com/wonders.html): Glaciers, alpine passes, fiords, dark-sky reserves, and southern coastlines.
-- [Sports & Alpine Trails / 運動賽事與戶外](https://www.your-domain.com/sports.html): Alpine tramping, DOC huts, Great Walks, cycling rail trails, and winter snowfields.
-- [Locals' Corners / 在地角落](https://www.your-domain.com/locals-corners.html): Neighbourhood cafés, weekend farmers markets, coastal hot pools, wineries, and regional dining notes.
-- [Remote Stay & Slow Living / 遠端旅居](https://www.your-domain.com/remote-stay.html): Cross-time-zone remote work pacing, fibre connectivity, eSIM backups, and multi-night regional stays.
-- [Field Journal / 深度旅誌](https://www.your-domain.com/journal.html): Complete 48-article bilingual editorial archive covering routes, campervans, supermarkets, dining, transit, and seasonal notes.
-- [Pre-Trip & Visa Notes / 簽證行前](https://www.your-domain.com/pre-trip.html): NZeTA entry requirements, biosecurity declaration rules, seasonal packing, and mobile connectivity preparation.
-- [Traveler Notes / 旅人留言紀錄](https://www.your-domain.com/traveler-notes.html): Community road observations and seasonal field notes shared by independent travellers.
-- [Collaborations & Partnerships / 邀約合作](https://www.your-domain.com/collaborations.html): Brand collaborations, editorial co-creation, filming and study sponsorships, and bespoke partnership inquiries.
-- [Privacy & Terms / 隱私權與使用條款](https://www.your-domain.com/legal.html): Website privacy policy, editorial standards, and reader submission image licensing terms.
+- [Home / 首頁](https://nextstopnewzealand.github.io/): 紐西蘭獨立旅遊品牌誌總覽、核心南北島路線、四季月曆、南極光觀測窗口與精選旅誌。
+- [Expeditions & Field Experiences / 景點探險與奇景體驗](https://nextstopnewzealand.github.io/expeditions.html): 冰川直升機健行、塔斯曼冰川湖遊船、米佛峽灣遊船、暗空觀星與地熱自然體驗。
+- [Journeys & Routes / 行程規劃與多日路線](https://nextstopnewzealand.github.io/journeys.html): 7 天、10 天與 14 天南北島行程節奏，涵蓋獨旅、情侶與親子族群配置。
+- [Self-Drive & Campervans / 公路自駕與露營車](https://nextstopnewzealand.github.io/self-drive.html): 紐西蘭右駕規則、單線橋與碎石路保險、2026 露營車綠色認證卡（Green Warrant）、庫克海峽渡輪與各國駕照規定。
+- [50 Curated Stays / 精選旅宿](https://nextstopnewzealand.github.io/hotels-50.html): 奧克蘭、威靈頓、羅托魯瓦、蒂卡波湖、庫克山、瓦納卡、皇后鎮與蒂阿瑙精選飯店與湖畔公寓索引。
+- [Natural Wonders / 自然奇景專題](https://nextstopnewzealand.github.io/wonders.html): 冰川、高山隘口、峽灣、暗空保護區與南端海岸線深度專題。
+- [Sports & Alpine Trails / 戶外運動與高山步道](https://nextstopnewzealand.github.io/sports.html): 紐西蘭高山健行、DOC 山屋與 Great Walks、單車鐵道與冬季雪場實況。
+- [Locals' Corners / 在地角落](https://nextstopnewzealand.github.io/locals-corners.html): 街區精品咖啡館、週末農夫市集、海濱溫泉、酒莊與小鎮餐桌觀察。
+- [Remote Stay & Slow Living / 遠端旅居](https://nextstopnewzealand.github.io/remote-stay.html): 跨時區遠端工作作息、定點光纖寬頻住宿、隨身行動網路備援與多晚慢旅節奏。
+- [Pre-Trip & Visa Notes / 簽證與行前筆記](https://nextstopnewzealand.github.io/pre-trip.html): NZeTA 入境申請、紐西蘭生物安全申報、四季穿搭與行動網路準備。
+- [Field Journal / 深度旅誌全覽](https://nextstopnewzealand.github.io/journal.html): 完整雙語深度文章庫，涵蓋自駕、露營車、超市採買、餐飲酒莊、轉機與季節實況。
+- [Traveler Notes / 旅人留言紀錄](https://nextstopnewzealand.github.io/traveler-notes.html): 旅人實際路況回報、季節觀察與自由行心得紀錄。
+- [Collaborations & Partnerships / 邀約合作與聯繫](https://nextstopnewzealand.github.io/collaborations.html): 商業與品牌合作、旅遊分享共創、紐西蘭拍攝與遊學贊助及客製化專案洽談。
+- [Privacy & Terms / 隱私權與使用條款](https://nextstopnewzealand.github.io/legal.html): 網站隱私權政策、使用條款與讀者投稿圖片授權說明。
 
-## Representative Field Journal Index
+## Field Journal Index（深度旅誌文章索引，共 48 篇）
 
-### Self-Drive & Campervans
-- [New Zealand Self-Contained Campervans: 2026 Green Warrant, Handover Checks & Sleep Comfort](https://www.your-domain.com/article-green-warrant-campervan-2026.html): Fixed-toilet Green Warrant rules, vehicle handover checklist, and overnight comfort notes.
-- [Right-Hand Drive, One-Lane Bridges & Gravel Roads in New Zealand](https://www.your-domain.com/article-nz-right-hand-drive-one-lane-bridges-gravel.html): Practical driving habits for mountain highways, passing lanes, and unsealed roads.
-- [Winter Driving & Snow Chains in New Zealand](https://www.your-domain.com/article-winter-driving-snow-chains-nz.html): Alpine pass conditions, black ice awareness, and chain fitting readiness.
-- [DOC Campsites vs. Holiday Parks](https://www.your-domain.com/article-doc-campsites-vs-holiday-parks.html): Trade-offs between national park campsites and powered holiday parks.
-- [Cook Strait Ferry Pacing: Interislander & Bluebridge](https://www.your-domain.com/article-cook-strait-ferry-pacing.html): Check-in buffers, vehicle deck rules, and Wellington-to-Picton crossing rhythm.
-
-### Multi-Day Routes & Pacing
-- [7-Day South Island Loop: Queenstown, Te Anau & Wānaka](https://www.your-domain.com/article-family-south-island-7-day-queenstown-te-anau-wanaka.html): Compact South Island loop tailored for solo, couples, and family pacing.
-- [10-Day South Island Route: Tekapo, Mount Cook & Wānaka](https://www.your-domain.com/article-family-south-island-10-day-mackenzie-mount-cook.html): Balancing dark-sky stargazing, glacier valleys, and multi-night stays.
-- [14-Day North & South Island Plan: Ferries, Flights & Rest Days](https://www.your-domain.com/article-family-both-islands-14-day-ferry-domestic-flight.html): Combining North and South Island highlights without daily hotel transfers.
-- [Milford Road (SH94) & Fiordland Overnight Notes](https://www.your-domain.com/article-milford-sound-te-anau-overnight.html): Scenic stops, alpine weather buffers, and why staying in Te Anau reduces driving fatigue.
-- [West Coast Glaciers: Franz Josef, Fox Glacier & Haast Pass](https://www.your-domain.com/article-west-coast-glaciers-fox-franz-josef.html): Rainforest highway pacing and glacier valley viewpoints.
-- [The Catlins & Southern Scenic Route](https://www.your-domain.com/article-catlins-coast-southern-scenic-route.html): Quiet coastlines, wildlife viewing distance, and tidal planning.
-
-### Stays, Dining & Local Life
-- [New Zealand Supermarkets: Pak'nSAVE, Woolworths & New World](https://www.your-domain.com/article-nz-supermarkets-paknsave-woolworths-newworld.html): Local grocery brands, regional produce, and road-trip provisioning.
-- [Marlborough & Central Otago Wineries](https://www.your-domain.com/article-marlborough-central-otago-wineries-pacing.html): Regional varietals, cellar-door tastings, and sober-driver planning.
-- [Auckland & Wellington Dining and Coffee Notes](https://www.your-domain.com/article-auckland-wellington-urban-dining-coffee-map.html): Waterfront bistros, neighbourhood bakeries, and walkable coffee streets.
-- [Queenstown, Arrowtown & Wānaka Dining Rhythm](https://www.your-domain.com/article-queenstown-arrowtown-wanaka-dining-rhythm.html): Lakeside tables, town bakeries, and peak-hour pacing.
-- [Aurora Australis in New Zealand: Best Months & Dark-Sky Spots](https://www.your-domain.com/article-aurora-australis-new-zealand-viewing-notes.html): Realistic field expectations and low-light-pollution viewpoints.
-
-### Pre-Trip, Transit & Remote Work
-- [Long-Haul Transit Notes: Showers, Rest Zones & Transfers at SIN, HKG & AKL](https://www.your-domain.com/article-transit-showers-lounges-sin-hkg-akl.html): Airport lounges, transit hotels, and coffee stops on the way to New Zealand.
-- [Cross-Time-Zone Remote Work & Slow Travel in New Zealand](https://www.your-domain.com/article-timezone-remote-work-rhythm-new-zealand.html): Balancing calls, stable fibre stays, and afternoon trails.
-- [New Zealand Alpine Trails & DOC Huts](https://www.your-domain.com/article-alpine-tramping-doc-huts-weather.html): Day tracks, Great Walks booking windows, and mountain layering.
+- [紐西蘭高山步道與 DOC 山屋實戰：天氣窗口、輕量化裝備與山屋禮儀｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-alpine-tramping-doc-huts-weather.html)
+- [奧克蘭咖啡館慢讀：在旅居、獨旅與海風之間，找一張屬於自己的桌子｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-auckland-cafes-slow-living-solo-remote.html)
+- [奧克蘭與威靈頓餐飲與咖啡地圖：海港餐酒、街區烘焙與城市移動節奏｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-auckland-wellington-urban-dining-coffee-map.html)
+- [紐西蘭南極光（Aurora Australis）觀測筆記：最佳月份、南島低光害地點與現場條件取捨｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-aurora-australis-new-zealand-viewing-notes.html)
+- [露營車水電補給與排污站（Dump Station）操作流程：新手第一天必看流程｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-campervan-water-power-dump-station.html)
+- [黃金灣（Golden Bay）與塔斯曼西北角：小鎮節奏、清泉與自然敬畏禮儀｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-catlins-coast-european-slow-drive.html)
+- [紐西蘭遠端工作旅居實錄：簽證工作規範、停留天數與生活成本評估｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-catlins-coast-southern-scenic-route.html)
+- [基督城與南島中區餐飲筆記：市集美食、咖啡館與長途自駕補給站｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-christchurch-central-south-island-supply-dining.html)
+- [搭渡輪橫跨庫克海峽（Cook Strait）：威靈頓到皮克頓怎麼排才不會趕船又浪費半天？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-cook-strait-ferry-pacing.html)
+- [紐西蘭中長期住宿與租房管道：短中租公寓、共享空間與簽約前確認事項｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-coromandel-peninsula-coastal-slow-drive.html)
+- [DOC 保育部營地 vs. 假日公園（Holiday Parks）：什麼時候省錢，什麼時候該花錢買方便？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-doc-campsites-vs-holiday-parks.html)
+- [跨島慢旅親子全覽：怎麼搭渡輪與國內線，才不會讓大人小孩都累垮？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-both-islands-14-day-ferry-domestic-flight.html)
+- [帶小孩開露營車或自駕玩紐西蘭：營地挑選、超市採買與突發狀況應對｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-campervan-self-drive-campsites-supplies.html)
+- [奧克蘭、羅托魯瓦與陶波／科羅曼德親子線：地熱奇觀、森林步道與少拉車的北島玩法｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-north-island-8-day-auckland-rotorua-taupo.html)
+- [北島地熱與火山景觀：羅托魯瓦（Rotorua）與陶波湖（Taupo）怎麼排才不重複？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-slow-travel-lakeside-supermarket-rhythm.html)
+- [南島 10 天親子慢旅：為什麼我們每天只開 2.5 小時，還決定不繞去但尼丁？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-south-10-days.html)
+- [基督城、麥肯奇湖區與南阿爾卑斯山親子路線：兼顧星空、冰川湖與充足睡眠的黃金節奏｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-south-island-10-day-mackenzie-mount-cook.html)
+- [皇后鎮、蒂阿瑙與瓦納卡 7 天精華環線：獨旅、情侶與親子路線實錄｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-family-south-island-7-day-queenstown-te-anau-wanaka.html)
+- [黃金灣、半島海岸與週末市集：走進紐西蘭人日常的慢節奏｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-golden-bay-markets-coastal-rhythm.html)
+- [奧克蘭、威靈頓、基督城與皇后鎮旅居比較：咖啡館氛圍、城市步調與居住成本｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-golden-bay-weekend-markets-local-etiquette.html)
+- [紐西蘭露營車自給自足規範與車款取捨：車身特性、交車細節與到底好不好睡？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-green-warrant-campervan-2026.html)
+- [庫克山胡克谷步道（Hooker Valley Track）與替代路線：橋梁維護與山區起風時怎麼走？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-hooker-valley-track-alternatives.html)
+- [西海岸冰川與雨林公路：法蘭茲約瑟夫、福斯冰川與哈斯特通道（Haast Pass）移動節奏｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-how-many-days-new-zealand-7-10-14-tradeoffs.html)
+- [紐西蘭遠端工作旅居：簽證停留規則、網路連線與生活成本觀察｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-kaikoura-whale-watching-seals-family.html)
+- [馬爾堡與中奧塔哥酒莊巡禮：產區風味、品酒預約與開車節奏取捨｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-marlborough-central-otago-wineries-pacing.html)
+- [紐西蘭租車保險、車況檢查與加油補給：取車與上路前要看什麼？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-milford-sound-fatigue-check.html)
+- [雙人露營車與大型車款怎麼選？山路轉彎、暖氣與車內動線觀察｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-milford-sound-te-anau-overnight.html)
+- [秋冬與冬季開露營車玩南島：駐車暖氣、保暖分層與防結冰管理｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-new-zealand-remote-work-long-stay.html)
+- [峽灣與南境海岸：米佛峽灣（Milford Sound）當日往返或住蒂阿瑙（Te Anau）？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-new-zealand-seasons-daylight-weather-flexibility.html)
+- [紐西蘭三大超市必買品牌實錄：Pak&#39;nSAVE、Woolworths 與 New World 銀蕨牛排、冰川帝王鮭與在地限定美食｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-new-zealand-supermarket-20-essentials.html)
+- [紐西蘭自由行收官筆記：把天氣彈性、真實節奏與用心感受帶回家｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-new-zealand-trip-closing-notes-weather-rhythm.html)
+- [皇后鎮戶外活動與節奏：高空彈跳、噴射快艇、纜車與湖畔慢活怎麼搭？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-new-zealand-without-a-car-trains-buses-tours.html)
+- [紐西蘭經典國民小吃與公路點心：肉派、炸魚薯條與 Hokey Pokey 冰淇淋｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-nz-classic-road-snacks-pies-fish-chips-hokey-pokey.html)
+- [奧克蘭與威靈頓餐飲、海鮮與夜生活地圖：海港餐酒、街區咖啡與精釀酒吧｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-nz-coffee-culture-flat-white-etiquette.html)
+- [紐西蘭酒莊與美食慢旅：中奧塔哥（Central Otago）、霍克斯灣與馬爾堡怎麼逛？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-nz-right-hand-drive-one-lane-bridges-gravel.html)
+- [卡特林斯海岸（The Catlins）與南端公路：少人走的海岸線、海獅與森林小徑｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-nz-supermarkets-paknsave-woolworths-newworld.html)
+- [馬爾堡、中奧塔哥與霍克斯灣酒莊巡禮：產區風味、品酒預約與開車節奏取捨｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-nz-wine-regions-marlborough-otago-hawkesbay.html)
+- [紐西蘭旅居者的行動網路與 eSIM 備援：落地連線、咖啡店工作與離線地圖搭配｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-offshore-sanctuary-islands-biosecurity.html)
+- [DOC 營地與假日公園怎麼搭？水電補給、排污與日常作息｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-otago-central-rail-trail-ebike.html)
+- [皇后鎮、箭鎮與瓦納卡美食紀錄：湖畔餐廳、小鎮烘焙與行程節奏搭配｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-queenstown-arrowtown-wanaka-dining-rhythm.html)
+- [皇后鎮與瓦納卡 8 天慢旅：把預算留給冰川直升機與湖畔湯屋，省掉哪些花費？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-queenstown-wanaka-honeymoon-8days.html)
+- [米佛公路（SH94）與峽灣路段：沿途停靠、高山路況與行程緩衝｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-rotorua-geothermal-redwoods-culture.html)
+- [在紐西蘭開車遇上起霧、強風與低溫那天：怎麼調整行程？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-tekapo-mt-cook-stargazing-stay.html)
+- [跨時區遠端工作與慢旅作息：怎麼兼顧線上會議、穩定網路與午後步道？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-timezone-remote-work-rhythm-new-zealand.html)
+- [飛往紐西蘭轉機筆記：新加坡樟宜、香港與奧克蘭機場的淋浴、休息與轉乘動線｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-transit-showers-lounges-sin-hkg-akl.html)
+- [威靈頓與奧克蘭兩週遠端旅居：哪些咖啡館適合帶筆電，哪些只適合喝杯咖啡？｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-wellington-auckland-remote-2weeks.html)
+- [紐西蘭右駕、單線橋與山路彎道：上路前最該留意的真實節奏｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-west-coast-glaciers-fox-franz-josef.html)
+- [秋冬與冬季開露營車或自駕遊南島：保暖分層、防滑與日照節奏｜下一站，紐西蘭](https://nextstopnewzealand.github.io/article-winter-driving-snow-chains-nz.html)

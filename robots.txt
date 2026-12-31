@@ -1,5 +1,5 @@
 # NEXT STOP: NEW ZEALAND — robots.txt
-# Replace https://www.your-domain.com with your production domain after launch.
+# Production Domain: https://nextstopnewzealand.github.io/
 
 # General & Default Crawlers
 User-agent: *
@@ -84,4 +84,4 @@ Disallow: /
 User-agent: ClaudeBot
 Disallow: /
 
-Sitemap: https://www.your-domain.com/sitemap.xml
+Sitemap: https://nextstopnewzealand.github.io/sitemap.xml

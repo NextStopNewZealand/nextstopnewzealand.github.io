@@ -955,7 +955,7 @@
                 Definitive Aotearoa Field &amp; Self-Drive Authority.
               </p>
               <p class="text-xs text-[#A1A6A3] tracking-[0.06em] leading-relaxed">
-                走到南半球純淨之境，踏入冰川、峽灣與星空
+                ${isEn ? "Step into the Southern Hemisphere's glaciers, fiords, and dark skies." : "走到南半球純淨之境，踏入冰川、峽灣與星空"}
               </p>
               <p class="text-xs tracking-[0.14em] text-[#8CC8E8] pt-1">
                 Auckland &bull; Queenstown &bull; Wānaka &bull; Tekapo
@@ -1182,8 +1182,25 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     renderHeader();
+    function applyDataEnTranslations() {
+      const isEn = getLang() === "en";
+      document.querySelectorAll("[data-en]").forEach((el) => {
+        if (!el.hasAttribute("data-zh-orig")) {
+          el.setAttribute("data-zh-orig", el.textContent);
+        }
+        el.textContent = isEn ? el.getAttribute("data-en") : el.getAttribute("data-zh-orig");
+      });
+      document.querySelectorAll("[data-en-html]").forEach((el) => {
+        if (!el.hasAttribute("data-zh-orig-html")) {
+          el.setAttribute("data-zh-orig-html", el.innerHTML);
+        }
+        el.innerHTML = isEn ? el.getAttribute("data-en-html") : el.getAttribute("data-zh-orig-html");
+      });
+    }
+
     renderFooter();
     syncSeoAndGeo();
+    applyDataEnTranslations();
     bindGlobalSavedEvents();
     updateSavedBadgeAndDrawer();
     upgradeGygLinksInDom(document);
@@ -1196,6 +1213,7 @@
     document.addEventListener("nsnz:langchange", () => {
       renderFooter();
       syncSeoAndGeo();
+      applyDataEnTranslations();
       syncAllFavButtons();
       updateSavedBadgeAndDrawer();
       setTimeout(() => upgradeGygLinksInDom(document), 80);

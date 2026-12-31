@@ -303,3 +303,14 @@ body {
 .tracking-options p { margin: .5rem 0; }
 .tracking-options a { text-decoration: underline; }
 .tracking-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+
+/* Strict English-only mode: hide Chinese subtitles and zh-only blocks when lang="en" */
+html[lang="en"] .heading-zh,
+html[lang="en"] [data-lang-only="zh"] {
+  display: none !important;
+}
+html[lang="zh-Hant"] [data-lang-only="en"],
+html[lang="zh"] [data-lang-only="en"],
+html:not([lang="en"]) [data-lang-only="en"] {
+  display: none !important;
+}
